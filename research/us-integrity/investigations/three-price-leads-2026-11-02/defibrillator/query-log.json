@@ -1,0 +1,249 @@
+{
+  "as_of": "2026-11-02",
+  "search_queries": [
+    {
+      "id": "DF-Q01",
+      "engine": "system2",
+      "query": "\"75N98026F00268\""
+    },
+    {
+      "id": "DF-Q02",
+      "engine": "system2",
+      "query": "\"RFQ1821947\""
+    },
+    {
+      "id": "DF-Q03",
+      "engine": "system2",
+      "query": "\"36F79720D0041\" defibrillator"
+    },
+    {
+      "id": "DF-Q04",
+      "engine": "system1",
+      "query": "\"RFQ1821947\""
+    },
+    {
+      "id": "DF-Q05",
+      "engine": "system1",
+      "query": "\"NIH\" \"TrillaMed\" \"defibrillators\""
+    },
+    {
+      "id": "DF-Q06",
+      "engine": "system1",
+      "query": "site.vendorportal.ecms.va.gov \"TrillaMed\" \"defibrillator\""
+    },
+    {
+      "id": "DF-Q07",
+      "engine": "system2",
+      "query": "\"36C25926Q0258\" site:sam.gov"
+    },
+    {
+      "id": "DF-Q08",
+      "engine": "system2",
+      "query": "\"36C25926Q0258\" site:va.gov"
+    },
+    {
+      "id": "DF-Q09",
+      "engine": "system2",
+      "query": "\"NIH\" \"defibrillators\" \"2026\" \"LIFEPAK\""
+    },
+    {
+      "id": "DF-Q10",
+      "engine": "system2",
+      "query": "\"75N98026F00268\" \"quantity\""
+    },
+    {
+      "id": "DF-Q11",
+      "engine": "system1",
+      "query": "\"NIH-OD-SS-26-005413\" site:sam.gov"
+    },
+    {
+      "id": "DF-Q12",
+      "engine": "system1",
+      "query": "\"NOI-OD-26-007444\" site:sam.gov"
+    },
+    {
+      "id": "DF-Q13",
+      "engine": "system2",
+      "query": "\"NIH-OD-SS-26-005413\" \"sam.gov/opp\""
+    },
+    {
+      "id": "DF-Q14",
+      "engine": "system2",
+      "query": "\"NOI-OD-26-007444\" \"sam.gov\""
+    },
+    {
+      "id": "DF-Q15",
+      "engine": "system2",
+      "query": "\"Stryker Life-Pak defibrillators\" site:sam.gov/opp"
+    },
+    {
+      "id": "DF-Q16",
+      "engine": "system2",
+      "query": "\"36C25926Q0258\" \"pdf\""
+    }
+  ],
+  "read_operations": [
+    {
+      "id": "DF-R01",
+      "method": "open",
+      "url": "https://www.gsaadvantage.gov/ref_text/36F79720D0041/1124H2.3WSHBQ_36F79720D0041_TRILLAMEDFSSPRICELIST5152026.PDF",
+      "outcome": "Web indexed/rendered text returned; source ref available"
+    },
+    {
+      "id": "DF-R02",
+      "method": "open",
+      "url": "https://www.trillamed.com/wp-content/uploads/2026/01/Capability-Statement-TrillaMed-01212026.pdf",
+      "outcome": "Web rendered supplier PDF text"
+    },
+    {
+      "id": "DF-R03",
+      "method": "open",
+      "url": "https://www.gsaadvantage.gov/ref_text/36F79720D0041/1124H2.3WSHBQ_36F79720D0041_TRILLAMEDFSSPRICELIST5152026.PDF",
+      "outcome": "Additional PDF line range"
+    },
+    {
+      "id": "DF-R04",
+      "method": "open",
+      "url": "https://www.highergov.com/contract-opportunity/6515-36c25926q0258-request-for-quote-on-lifepak-36c25926q0258-k-c5ba1/",
+      "outcome": "Public summary; source SAM link found"
+    },
+    {
+      "id": "DF-R05",
+      "method": "open",
+      "url": "https://www.highergov.com/contract-opportunity/stryker-life-pak-defibrillators-nih-od-ss-26-005413-r-10c04/",
+      "outcome": "Redirected to pricing page; no use as original"
+    },
+    {
+      "id": "DF-R06",
+      "method": "open",
+      "url": "https://www.cleat.ai/government/contracts/notice-of-intent-to-sole-source-stryker-sales-llc-lifepak-35-defibrillators-high-configuration-21g2",
+      "outcome": "Secondary notice text"
+    },
+    {
+      "id": "DF-R07",
+      "method": "find",
+      "url": "https://www.highergov.com/contract-opportunity/6515-36c25926q0258-request-for-quote-on-lifepak-36c25926q0258-k-c5ba1/",
+      "outcome": "Find sam.gov source link"
+    },
+    {
+      "id": "DF-R08",
+      "method": "find",
+      "url": "https://www.cleat.ai/government/contracts/notice-of-intent-to-sole-source-stryker-sales-llc-lifepak-35-defibrillators-high-configuration-21g2",
+      "outcome": "No sam.gov match"
+    },
+    {
+      "id": "DF-R09",
+      "method": "open",
+      "url": "https://app.govly.com/public/opportunities/16672093",
+      "outcome": "Secondary notice reproduction"
+    },
+    {
+      "id": "DF-R10",
+      "method": "open",
+      "url": "https://www.govcb.com/government-bids/STRYKER-LIFE-PAK-DEFIBRILLATORS-23672057.htm",
+      "outcome": "Secondary reproduction; original link login-gated, not followed"
+    },
+    {
+      "id": "DF-R11",
+      "method": "click",
+      "url": "https://sam.gov/opp/5570d7c59686487e850cf42aac3c5ba1/view",
+      "outcome": "Shell only"
+    },
+    {
+      "id": "DF-R12",
+      "method": "open",
+      "url": "https://sam.gov/opp/30431a1d0a9c4ac8a24eb5a628410c04/view",
+      "outcome": "Shell only"
+    },
+    {
+      "id": "DF-R13",
+      "method": "open",
+      "url": "https://sam.directory/agencies/department-of-health-and-human-services/national-institutes-of-health/national-institutes-of-health-olao?page=9",
+      "outcome": "Dynamic listing differed from search index; no notice joined"
+    },
+    {
+      "id": "DF-R14",
+      "method": "open",
+      "url": "https://sam.gov/workspace/contract/opp/30431a1d0a9c4ac8a24eb5a628410c04/view",
+      "outcome": "No readable lines"
+    },
+    {
+      "id": "DF-R15",
+      "method": "open",
+      "url": "https://sam.gov/workspace/contract/opp/5570d7c59686487e850cf42aac3c5ba1/view",
+      "outcome": "No readable lines"
+    },
+    {
+      "id": "DF-R16",
+      "method": "GET",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_75N98026F00268_7529_36F79720D0041_3600/",
+      "outcome": "Official API success; selected capture"
+    },
+    {
+      "id": "DF-R17",
+      "method": "GET",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_75N98026F00301_7529_36F79721D0021_3600/",
+      "outcome": "Official API success; selected capture"
+    },
+    {
+      "id": "DF-R18",
+      "method": "GET",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_36C25926P0313_3600_-NONE-_-NONE-/",
+      "outcome": "Official API success; selected capture"
+    },
+    {
+      "id": "DF-R19",
+      "method": "GET",
+      "url": "https://sam.gov/api/prod/opps/v3/opportunities/30431a1d0a9c4ac8a24eb5a628410c04",
+      "outcome": "Candidate unauthenticated API route404; no evidence acquired"
+    },
+    {
+      "id": "DF-R20",
+      "method": "GET",
+      "url": "https://sam.gov/api/prod/opps/v3/opportunities/5570d7c59686487e850cf42aac3c5ba1",
+      "outcome": "Candidate unauthenticated API route404; no evidence acquired"
+    },
+    {
+      "id": "DF-R21",
+      "method": "find",
+      "url": "https://www.gsaadvantage.gov/ref_text/36F79720D0041/1124H2.3WSHBQ_36F79720D0041_TRILLAMEDFSSPRICELIST5152026.PDF",
+      "outcome": "LIFEPAK absent from tool-returned indexed text; not full document absence"
+    },
+    {
+      "id": "DF-R22",
+      "method": "find",
+      "url": "https://www.gsaadvantage.gov/ref_text/36F79720D0041/1124H2.3WSHBQ_36F79720D0041_TRILLAMEDFSSPRICELIST5152026.PDF",
+      "outcome": "245 textual search no match"
+    },
+    {
+      "id": "DF-R23",
+      "method": "open",
+      "url": "https://www.gsaadvantage.gov/ref_text/36F79720D0041/1124H2.3WSHBQ_36F79720D0041_TRILLAMEDFSSPRICELIST5152026.PDF",
+      "outcome": "Lower product/price rows read; unrelated products"
+    },
+    {
+      "id": "DF-R24",
+      "method": "GET",
+      "url": "https://www.gsaadvantage.gov/ref_text/36F79720D0041/1124H2.3WSHBQ_36F79720D0041_TRILLAMEDFSSPRICELIST5152026.PDF",
+      "outcome": "Original PDF404; no complete PDF acquired"
+    }
+  ],
+  "counts": {
+    "search_queries": 16,
+    "web_open_or_click_operations": 14,
+    "in_document_find_operations": 4,
+    "direct_urllib_GET_attempts": 6,
+    "direct_urllib_successful_award_acquisitions": 3,
+    "read_operations_including_finds_and_direct_GET": 24
+  },
+  "budget_note": "Initial12queries/24reads; coordinator authorized4additional targetedqueries after new NIH and VA peer paths. Counts are logical tool/GET operations, not a complete redirect-level HTTP count. Search engines may retrieve multiple results.",
+  "not_performed": [
+    "contact",
+    "quote request",
+    "login",
+    "account creation",
+    "paid access",
+    "access-control bypass",
+    "transaction or claim submission"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-11-02",
+  "older_orders": [
+    {
+      "piid": "SPE4A623F244T",
+      "reported_date": "2023-06-22",
+      "reported_quantity": "104",
+      "source_scope": "NSNLookup search index; repeated identical row not counted as two purchases",
+      "price": null
+    },
+    {
+      "piid": "SPE4A623F212Y",
+      "reported_date": "2023-06-20",
+      "source_scope": "NSNLookup search index",
+      "price": null
+    }
+  ],
+  "rfq_pointer": {
+    "piid": "SPE4A625T41QH",
+    "nsn": "5306004457358",
+    "reported_quantity": "743",
+    "separate_test_line_reported": true,
+    "scope": "HigherGov visible text; original not acquired"
+  },
+  "excluded_price_labels": {
+    "highergov_index_standard_unit_price": "139.19",
+    "highergov_opened_page_standard_unit_price": "175.35",
+    "reason": "Secondary administrative/catalog labels with inconsistent observed versions; neither is a verified purchase line or a qualified benchmark."
+  },
+  "sam_current_solicitation": {
+    "notice_id": "SPE4A626Q0688",
+    "nsn": "5306004457358",
+    "quantity": "2243",
+    "secondary_line_quantity": "1",
+    "source_scope": "Official SAM indexed text; direct open returned application shell"
+  }
+}

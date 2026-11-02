@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "scope": "Case-specific offline evidence and arithmetic checks, not proof of fraud or payment",
+  "checks": [
+    "Four producer manifests and all declared prior inputs match exact local bytes",
+    "Seven reused common-bolt rows match retained RFQ; products, totals and exclusions preserved",
+    "Two specialty award API projections independently agree; secondary price arithmetic remains unqualified",
+    "Medical target is retained refresh; two new API peers agree; no invented awarded units or price division",
+    "Three municipal quote pairs match independent transcription; six extensions, exact ratios, dates and full Fairview total reconcile"
+  ],
+  "counts": {
+    "producer_artifact_pins": 48,
+    "prior_input_pins": 27
+  },
+  "receipt_artifact_pins_verified": 0,
+  "same_sku_quotation_pairs": 3,
+  "fully_qualified_paid_price_comparators": 0
+}

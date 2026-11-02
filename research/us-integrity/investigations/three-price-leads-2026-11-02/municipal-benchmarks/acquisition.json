@@ -1,0 +1,29 @@
+{
+  "scope": "Two ordinary GET attempts; redirect hops not separately instrumented. Raw bodies outside public repository. No contact or form submission.",
+  "records": [
+    {
+      "name": "cedar-lake.html",
+      "url": "https://cedarlakein.gov/Documents/Agenda_Minutes/Town_Council/2026/2026-04-21_Town_Council_Packet.html",
+      "attempted_at_utc": "2026-11-02T12:20:18Z",
+      "method": "ordinary_public_GET",
+      "original_body_published_in_repo": false,
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 141608,
+      "sha256": "603ce17cdf9838c82d74a33ecc2d79fdfdebf9047e173c7a12125f34bcae9c8d",
+      "pdf_signature": false
+    },
+    {
+      "name": "fairview-park.pdf",
+      "url": "https://www.fairviewparkohio.gov/AgendaCenter/ViewFile/ArchivedAgenda/_05192025-318",
+      "attempted_at_utc": "2026-11-02T12:20:24Z",
+      "method": "ordinary_public_GET",
+      "original_body_published_in_repo": false,
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 11156860,
+      "sha256": "3d213de14532c8f1925ddb56f5bd035e43c0b0d945ddea09c8f7bd59ed25d7ac",
+      "pdf_signature": true
+    }
+  ]
+}

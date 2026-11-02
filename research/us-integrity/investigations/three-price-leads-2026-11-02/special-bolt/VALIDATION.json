@@ -1,0 +1,17 @@
+{
+  "as_of": "2026-11-02",
+  "arithmetic_checks": 4,
+  "checks": [
+    "38*169=6422 matches primary aggregate obligation only",
+    "3*300=900 matches primary aggregate obligation only",
+    "2243*272.99=612316.57 original production line",
+    "612316.57+3500=615816.57 original order total"
+  ],
+  "new_primary_awards": 2,
+  "new_primary_item_price_rows": 0,
+  "qualified_comparators": 0,
+  "new_fraud_established": false,
+  "independent_review": "pending separate reviewer",
+  "original_html_exported": false,
+  "private_contact_fields_exported": false
+}

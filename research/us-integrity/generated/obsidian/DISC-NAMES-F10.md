@@ -4,7 +4,7 @@ type: "finding"
 title: "The captured dot query includes eleven Amazon.com Services awards and one AWS award with no terminal period in its displayed name."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

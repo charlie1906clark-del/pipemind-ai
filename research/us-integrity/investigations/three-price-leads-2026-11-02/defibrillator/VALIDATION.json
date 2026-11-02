@@ -1,0 +1,23 @@
+{
+  "as_of": "2026-11-02",
+  "exact_award_ids_checked": 3,
+  "selected_capture_hashes_checked": 3,
+  "current_obligation_matches_prior": "1928503.77",
+  "new_peer_obligations": [
+    "121009.40",
+    "78133.29"
+  ],
+  "unit_price_divisions_performed": 0,
+  "qualified_comparisons": 0,
+  "scope": "Source/type/amount-basis and selected-capture checks; no original CLIN or paid-price verification",
+  "unknown_preservation_checks": [
+    "source-sought not awarded quantity",
+    "no 49-device inferred denominator",
+    "no 2-device or3-device unit-price calculation",
+    "no parent-as-beneficial-owner",
+    "no general OEM partnership-as-transaction",
+    "no quantity-discount-label-as-no-negotiation",
+    "no maximum-order-field-as-illegal-order"
+  ],
+  "test_execution": "Assertions in package builder and source/capture checks; no new unit-test suite added"
+}

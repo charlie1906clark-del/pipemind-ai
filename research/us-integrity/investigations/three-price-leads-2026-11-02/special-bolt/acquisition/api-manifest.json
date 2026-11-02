@@ -1,0 +1,40 @@
+[
+  {
+    "id": "SPETA618P1329",
+    "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_SPETA618P1329_9700_-NONE-_-NONE-/",
+    "method": "GET",
+    "observed_at": "2026-11-02T12:15:23.843497+00:00",
+    "timeout_seconds": 20,
+    "max_response_bytes": 4194304,
+    "success": true,
+    "wire_bytes_archived": false,
+    "http_status": 200,
+    "final_url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_SPETA618P1329_9700_-NONE-_-NONE-/",
+    "response_date_header": "Mon, 02 Nov 2026 12:15:28 GMT",
+    "wire_sha256": "df4671bbe80f4e06a6120a20e0de0ecae8c4fe02f73c83a8e2f0d1d9d5146289",
+    "wire_bytes": 6271,
+    "snapshot_path": "SPETA618P1329.json",
+    "snapshot_sha256": "1d8ecea1165cbbe0f7dc1fd52a3252d1ea7988185edec55b825971051086e5b0",
+    "snapshot_bytes": 2442,
+    "snapshot_scope": "selected public business-award fields, reformatted; not original response bytes"
+  },
+  {
+    "id": "SPETA618P0906",
+    "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_SPETA618P0906_9700_-NONE-_-NONE-/",
+    "method": "GET",
+    "observed_at": "2026-11-02T12:15:28.815403+00:00",
+    "timeout_seconds": 20,
+    "max_response_bytes": 4194304,
+    "success": true,
+    "wire_bytes_archived": false,
+    "http_status": 200,
+    "final_url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_SPETA618P0906_9700_-NONE-_-NONE-/",
+    "response_date_header": "Mon, 02 Nov 2026 12:15:33 GMT",
+    "wire_sha256": "c8e251bf9ce82acb3292ce855c988543197a71ef81e3aebd3a24e36f9d07828b",
+    "wire_bytes": 6228,
+    "snapshot_path": "SPETA618P0906.json",
+    "snapshot_sha256": "2ae0649cc938ee0e0b0a609c4f168b2723d9f9334001ab0a2ce2fff627caefab",
+    "snapshot_bytes": 2441,
+    "snapshot_scope": "selected public business-award fields, reformatted; not original response bytes"
+  }
+]

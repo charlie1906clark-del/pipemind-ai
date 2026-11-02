@@ -4,7 +4,7 @@ type: "source"
 title: "CMS approved enrollment snapshot Q4_2026"
 status: "source"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

@@ -1,0 +1,60 @@
+{
+  "records": [
+    {
+      "id": "award-SPETA618P1329",
+      "source_url": "https://www.dibbs.bsm.dla.mil/Awards/AwdRec.aspx?contract=SPETA618P1329&dlv=",
+      "url_lineage": "Exact PIID verified by USAspending; standard observed DIBBS award-record URL pattern",
+      "observed_at": "2026-11-02T12:16:42.082837+00:00",
+      "operations": [
+        {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.dibbs.bsm.dla.mil/dodwarning.aspx?goto=/awards/awdrec.aspx?contract=speta618p1329&dlv=",
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "method": "POST ordinary public notice consent",
+          "status": 200,
+          "final_url": "https://www.dibbs.bsm.dla.mil//awards/awdrec.aspx?contract=speta618p1329",
+          "content_type": "text/html; charset=utf-8"
+        }
+      ],
+      "max_operations": 2,
+      "hidden_form_values_retained": false,
+      "original_body_archived_publicly": false,
+      "outcome": "html_acquired",
+      "original_sha256": "95fbdb7d1d7fb68c05f7377fb4dfb42f77b7f1fc788cc62ccd4f7b8e6f1e6407",
+      "original_bytes": 39224,
+      "scratch_filename": "award-SPETA618P1329.html"
+    },
+    {
+      "id": "award-SPETA618P0906",
+      "source_url": "https://www.dibbs.bsm.dla.mil/Awards/AwdRec.aspx?contract=SPETA618P0906&dlv=",
+      "url_lineage": "Exact PIID verified by USAspending; standard observed DIBBS award-record URL pattern",
+      "observed_at": "2026-11-02T12:17:00.652024+00:00",
+      "operations": [
+        {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.dibbs.bsm.dla.mil/dodwarning.aspx?goto=/awards/awdrec.aspx?contract=speta618p0906&dlv=",
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "method": "POST ordinary public notice consent",
+          "status": 200,
+          "final_url": "https://www.dibbs.bsm.dla.mil//awards/awdrec.aspx?contract=speta618p0906",
+          "content_type": "text/html; charset=utf-8"
+        }
+      ],
+      "max_operations": 2,
+      "hidden_form_values_retained": false,
+      "original_body_archived_publicly": false,
+      "outcome": "html_acquired",
+      "original_sha256": "1c1ad8d6efd321bbb8151a26ae4e27f32603a6331bac243195e0c74a329df83b",
+      "original_bytes": 39224,
+      "scratch_filename": "award-SPETA618P0906.html"
+    }
+  ],
+  "operation_count": 4,
+  "counter_scope": "urllib opener operations; redirects may issue additional HTTP requests; no hidden form values retained"
+}

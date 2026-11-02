@@ -4,7 +4,7 @@ type: "finding"
 title: "Recipient profile amounts use a trailing-12-month transaction basis; award-search amounts have a different award-level basis."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

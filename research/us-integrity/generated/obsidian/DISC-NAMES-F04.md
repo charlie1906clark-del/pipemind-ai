@@ -4,7 +4,7 @@ type: "finding"
 title: "All three child-level profiles report parent UEI G5F2C46HBCM3, labelled AMAZON.COM, INC."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

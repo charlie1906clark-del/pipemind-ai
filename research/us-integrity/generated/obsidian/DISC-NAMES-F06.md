@@ -4,7 +4,7 @@ type: "finding"
 title: "The broad award capture has 150 unique award identifiers, three raw recipient names, three UEIs and no missing UEIs."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

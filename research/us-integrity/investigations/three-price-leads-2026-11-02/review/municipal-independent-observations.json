@@ -1,0 +1,80 @@
+{
+  "as_of": "2026-11-02",
+  "scope": "Reviewer selected transcription of source-supported quote fields; not original bytes and not invoice/payment evidence",
+  "sources": {
+    "fairview": {
+      "url": "https://www.fairviewparkohio.gov/AgendaCenter/ViewFile/ArchivedAgenda/_05192025-318",
+      "source_ref": "turn338view0",
+      "locator": "physical PDFpages104-105; printed quote pages1-2",
+      "quote": "11063850",
+      "quote_date": "2025-03-07",
+      "buyer": "Fairview Park Fire Department, Ohio",
+      "supplier_as_printed": "Stryker Sales, LLC",
+      "pricing_context": "2025 pricing schedule applied; different main deviceSKU70335-000042;trade-in$7000, modemline$2100,freight$745.55"
+    },
+    "cedar": {
+      "url": "https://cedarlakein.gov/Documents/Agenda_Minutes/Town_Council/2026/2026-04-21_Town_Council_Packet.html",
+      "source_ref": "turn337view0",
+      "locator": "quote11244904 table rows11-13,web lines640-642;terms647-681",
+      "quote": "11244904",
+      "quote_date": "2026-04-16",
+      "buyer": "Cedar Lake Fire Department, Indiana",
+      "supplier_brand": "Stryker",
+      "pricing_context": "EMS+finance quote;differentmaindeviceSKU70335-000043;bundleincludesProCare,DataSolutions,trade-ins;subjecttofinalapproval;notinvoice"
+    }
+  },
+  "pairs": [
+    {
+      "sku": "11335-000001",
+      "fairview_unit_price": "700.00",
+      "fairview_quantity": 2,
+      "fairview_extended": "1400.00",
+      "cedar_unit_price": "600.00",
+      "cedar_quantity": 3,
+      "cedar_extended": "1800.00"
+    },
+    {
+      "sku": "11140-000102",
+      "fairview_unit_price": "2100.00",
+      "fairview_quantity": 1,
+      "fairview_extended": "2100.00",
+      "cedar_unit_price": "1800.00",
+      "cedar_quantity": 2,
+      "cedar_extended": "3600.00"
+    },
+    {
+      "sku": "11140-000131",
+      "fairview_unit_price": "75.60",
+      "fairview_quantity": 1,
+      "fairview_extended": "75.60",
+      "cedar_unit_price": "64.80",
+      "cedar_quantity": 2,
+      "cedar_extended": "129.60"
+    }
+  ],
+  "fairview_full_equipment_extended_values": [
+    "90464.00",
+    "1400.00",
+    "2100.00",
+    "75.60",
+    "1244.60",
+    "693.00",
+    "43.40",
+    "49.00",
+    "56.00",
+    "68.60",
+    "105.00",
+    "840.00",
+    "2100.00",
+    "168.00"
+  ],
+  "fairview_data_solution": "2100.00",
+  "fairview_trade_in": "-7000.00",
+  "fairview_freight": "745.55",
+  "fairview_quote_total": "95252.75",
+  "fully_matched_paid_transaction_comparators": 0,
+  "fraud_probability": null,
+  "loss": null,
+  "supplier_cost": null,
+  "buyer_benefit": null
+}

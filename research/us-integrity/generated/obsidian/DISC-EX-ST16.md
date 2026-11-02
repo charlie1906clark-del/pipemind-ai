@@ -4,7 +4,7 @@ type: "policy_observation"
 title: "Independent analysis may combine public information and collaborators, but must reveal non-general information and materially add to government knowledge."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

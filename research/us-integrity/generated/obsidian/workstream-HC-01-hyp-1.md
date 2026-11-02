@@ -4,7 +4,7 @@ type: "hypothesis"
 title: "Abrupt rise in units or paid amount for a narrow HCPCS family"
 status: "hypothesis"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

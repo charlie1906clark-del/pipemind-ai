@@ -4,7 +4,7 @@ type: "historical_price_observation"
 title: "SPE4A625V252D: printed history unit cost 1.10000"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 
@@ -56,4 +56,5 @@ This note records supplied sources; it does not independently establish fraud.
 
 ## Backlinks
 
+- [[BOLT-RECONCILIATION-SPE4A625V252D]]: checks_prior_history_row — documented_fact (BOLT-E-d5cc712773a58d7c658f)
 - [[DISC-20261030]]: records_observation — documented_fact (DISC-E-42bc762d88a23b1bc169)

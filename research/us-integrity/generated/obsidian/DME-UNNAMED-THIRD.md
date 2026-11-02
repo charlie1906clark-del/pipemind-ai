@@ -4,7 +4,7 @@ type: "published_unidentified_entity"
 title: "Third unnamed DME counterparty in Danelia affidavit"
 status: "allegation"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

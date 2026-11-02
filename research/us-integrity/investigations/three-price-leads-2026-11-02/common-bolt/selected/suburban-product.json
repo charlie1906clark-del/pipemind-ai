@@ -1,0 +1,21 @@
+{
+  "source_url": "https://shop.suburbanbolt.com/category/psearch/18?webdesc=grade-8",
+  "capture_sha256": "6eff2972e0cb6c408e2387cfde106dfc82c896efaae7c7577ef74100b7c79feb",
+  "selected_source_fields": {
+    "iitm_item": "A0060240048",
+    "iweb_description": "3/8-24 X 3/4 HEX HEAD CAP SCREW GRADE #8",
+    "unit_price": 0.4948,
+    "iitm_priceum": "EA        ",
+    "iitm_mfg": "ZORO      ",
+    "xavail": 0.0,
+    "prefavail": 0.0
+  },
+  "visible_price_text": "$0.49480 / EA",
+  "finish_from_rendered_spec_table": "Plain",
+  "selection_scope": "One catalog item from publicly delivered HTML; no account/session data retained",
+  "field_interpretation": {
+    "iitm_mfg": "Literal catalog field ZORO; does not prove manufacturer or a supply transaction.",
+    "xavail_prefavail": "Both0.0 in embedded data; semantics and inventory scope not verified; no fulfillable quantity claimed."
+  },
+  "not_a_qualified_government_comparator": true
+}

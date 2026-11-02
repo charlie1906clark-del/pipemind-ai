@@ -1,0 +1,17 @@
+{
+  "as_of": "2026-11-02",
+  "baseline_commit": "66e42c07a72eda7b5b8a1cca322540cff4411610",
+  "selection_basis": "Three retained pricing paths with exact award or item identifiers and concrete public-record follow-up; not a probability-of-fraud ranking or exhaustive national search.",
+  "leads": [
+    {"id": "medical", "anchor": "75N98026F00268", "scope": "Federal device awards plus separately sourced municipal accessory quotation comparisons", "next_priority": 1, "reason": "Three exact accessory-SKU quoted-price pairs provide a concrete repeated ratio to explain; their relationship to the target federal CLINs is unverified."},
+    {"id": "specialty_bolt", "anchor": "5306004457358", "scope": "SPE4A626PW775, intended supply chain and historical exact-item pointers", "next_priority": 2, "reason": "Original current priced line exists; two newly captured historical award totals await primary line identity and terms."},
+    {"id": "common_bolt", "anchor": "5306016864912", "scope": "SPE4A627F0588, seven retained history rows, supplier identities and seller offers", "next_priority": 3, "reason": "Good historical identity map but no new exact technical match or qualified price comparator; further generic seller searches have diminishing value."}
+  ],
+  "new_same_sku_quote_pairs": 3,
+  "new_qualified_excessive_price_comparators": 0,
+  "novel_fraud_established": false,
+  "paid_loss_estimate": null,
+  "supplier_margin_estimate": null,
+  "buyer_benefit_established": false,
+  "reopen_policy": "Use newly accessible primary lines, exact specifications, accepted invoices or applicable pricing schedules. Do not repeat exhausted endpoints without a changed route, identifier or availability signal. Record evidence that narrows or closes each hypothesis."
+}

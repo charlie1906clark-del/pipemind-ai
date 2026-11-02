@@ -4,7 +4,7 @@ type: "finding"
 title: "Use a declared 30-RFQ commodity cohort, verify original award/order/CLIN terms and separate alternatives and novelty review. This is a feasibility judgment, not a statistical fraud-probability estimate."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

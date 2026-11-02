@@ -1,0 +1,104 @@
+{
+  "sources": [
+    {
+      "id": "DF-S01",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_75N98026F00268_7529_36F79720D0041_3600/",
+      "source_class": "official_award_api",
+      "observed_at": "2026-11-02T12:15:16.316444+00:00",
+      "snapshot_path": "award-capture/detail-75N98026F00268.json",
+      "content_sha256": "533fd57d983ca645a533502f48df537134ba6bad969a3dbcf063a7c03ea9e2e2",
+      "original_wire_sha256": "54e998915e36ac54f306f01b1a71d78d26e503a76193c952e302de069b2168fb",
+      "original_wire_archived": false,
+      "archive_scope": "selected public business-award fields, reformatted; not original response bytes",
+      "locator": "piid/date_signed/total_obligation/recipient/parent_award/latest_transaction_contract_data"
+    },
+    {
+      "id": "DF-S02",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_75N98026F00301_7529_36F79721D0021_3600/",
+      "source_class": "official_award_api",
+      "observed_at": "2026-11-02T12:15:21.690017+00:00",
+      "snapshot_path": "award-capture/detail-75N98026F00301.json",
+      "content_sha256": "9b5afbe904b8d660bafcfbe5148f3888f6d1c33b7fb482ffed23d043981e278c",
+      "original_wire_sha256": "ba4283a6b824363abe5d898dc067759c2a519b1fcec0c38af76e59b5f28b8c97",
+      "original_wire_archived": false,
+      "archive_scope": "selected public business-award fields, reformatted; not original response bytes",
+      "locator": "piid/date_signed/total_obligation/recipient/parent_award/latest_transaction_contract_data"
+    },
+    {
+      "id": "DF-S03",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_36C25926P0313_3600_-NONE-_-NONE-/",
+      "source_class": "official_award_api",
+      "observed_at": "2026-11-02T12:15:25.598542+00:00",
+      "snapshot_path": "award-capture/detail-36C25926P0313.json",
+      "content_sha256": "e1b52dae998a0cff447a61c7eae61be747ccd98cde5cad1df335fa0702b968e3",
+      "original_wire_sha256": "d2397b0016fd2f63708c6b08de40943a5569a306474baaf5d26e5017f564656b",
+      "original_wire_archived": false,
+      "archive_scope": "selected public business-award fields, reformatted; not original response bytes",
+      "locator": "piid/date_signed/total_obligation/recipient/parent_award/latest_transaction_contract_data"
+    },
+    {
+      "id": "DF-S04",
+      "url": "https://www.gsaadvantage.gov/ref_text/36F79720D0041/1124H2.3WSHBQ_36F79720D0041_TRILLAMEDFSSPRICELIST5152026.PDF",
+      "source_class": "government_hosted_contractor_schedule",
+      "observed_on": "2026-11-02",
+      "snapshot_path": "selected/web-observations.json",
+      "content_sha256": "10d0ea4764d9df04ad9ca5e26e9c5ae4f0b160d17e591995351aec4098defb73",
+      "archive_scope": "Selected factual transcription/paraphrase, not original source body",
+      "locator": "turn308view0 lines8-10,57-105; turn332view0 lines242-251",
+      "original_bytes_archived": false
+    },
+    {
+      "id": "DF-S05",
+      "url": "https://www.trillamed.com/wp-content/uploads/2026/01/Capability-Statement-TrillaMed-01212026.pdf",
+      "source_class": "supplier_self_description",
+      "observed_on": "2026-11-02",
+      "snapshot_path": "selected/web-observations.json",
+      "content_sha256": "10d0ea4764d9df04ad9ca5e26e9c5ae4f0b160d17e591995351aec4098defb73",
+      "archive_scope": "Selected factual transcription/paraphrase, not original source body",
+      "locator": "turn308view1 lines2-12,26-35,144-159",
+      "original_bytes_archived": false
+    },
+    {
+      "id": "DF-S06",
+      "url": "https://app.govly.com/public/opportunities/16672093",
+      "source_class": "secondary_notice_reproduction_unverified_against_primary",
+      "observed_on": "2026-11-02",
+      "snapshot_path": "selected/web-observations.json",
+      "content_sha256": "10d0ea4764d9df04ad9ca5e26e9c5ae4f0b160d17e591995351aec4098defb73",
+      "archive_scope": "Selected factual transcription/paraphrase, not original source body",
+      "locator": "turn316view0 lines32-56",
+      "original_bytes_archived": false
+    },
+    {
+      "id": "DF-S07",
+      "url": "https://www.highergov.com/contract-opportunity/6515-36c25926q0258-request-for-quote-on-lifepak-36c25926q0258-k-c5ba1/",
+      "source_class": "secondary_notice_summary",
+      "observed_on": "2026-11-02",
+      "snapshot_path": "selected/web-observations.json",
+      "content_sha256": "10d0ea4764d9df04ad9ca5e26e9c5ae4f0b160d17e591995351aec4098defb73",
+      "archive_scope": "Selected factual transcription/paraphrase, not original source body",
+      "locator": "turn314view0 lines89-110; turn316view2 lines140-142",
+      "original_bytes_archived": false
+    },
+    {
+      "id": "DF-S08",
+      "url": "https://www.cleat.ai/government/contracts/notice-of-intent-to-sole-source-stryker-sales-llc-lifepak-35-defibrillators-high-configuration-21g2",
+      "source_class": "secondary_notice_reproduction",
+      "observed_on": "2026-11-02",
+      "snapshot_path": "selected/web-observations.json",
+      "content_sha256": "10d0ea4764d9df04ad9ca5e26e9c5ae4f0b160d17e591995351aec4098defb73",
+      "archive_scope": "Selected factual transcription/paraphrase, not original source body",
+      "locator": "turn314view2 lines168-184",
+      "original_bytes_archived": false
+    }
+  ],
+  "secondary_rule": "Source-reported pointers only; do not promote models, quantities or original-notice joins to primary-verified facts",
+  "web_source_references": [
+    "turn308view0",
+    "turn308view1",
+    "turn316view0",
+    "turn316view2",
+    "turn314view2",
+    "turn332view0"
+  ]
+}

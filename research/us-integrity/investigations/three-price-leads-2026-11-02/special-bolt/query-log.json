@@ -1,0 +1,117 @@
+{
+  "as_of": "2026-11-02",
+  "search_queries": [
+    {
+      "engine": "system1",
+      "query": "\"5306004457358\" price contract",
+      "representative_result_ref": "turn302search0"
+    },
+    {
+      "engine": "system1",
+      "query": "\"SPE4A626Q0688\"",
+      "representative_result_ref": "turn302search2"
+    },
+    {
+      "engine": "system2",
+      "query": "\"5306004457358\" \"SPE\" price quantity",
+      "representative_result_ref": "turn306search0"
+    },
+    {
+      "engine": "system2",
+      "query": "\"39-8820-501\" contract price government",
+      "representative_result_ref": "turn306search11"
+    },
+    {
+      "engine": "system1",
+      "query": "\"5306004457358\" \"SPE4A6\" \"price\"",
+      "representative_result_ref": "turn313search2"
+    },
+    {
+      "engine": "system1",
+      "query": "\"5306004457358\" \"procurement history\"",
+      "representative_result_ref": "turn313search0"
+    },
+    {
+      "engine": "system1",
+      "query": "\"SPE4A625T41QH\" \"pdf\"",
+      "representative_result_ref": "turn313search1"
+    },
+    {
+      "engine": "system1",
+      "query": "\"SPE4A623F244T\"",
+      "representative_result_ref": "turn315search0"
+    },
+    {
+      "engine": "system1",
+      "query": "\"SPE4A623F212Y\"",
+      "representative_result_ref": "turn315search1"
+    },
+    {
+      "engine": "system1",
+      "query": "\"5306-00-445-7358\" contract price",
+      "representative_result_ref": "turn323search5"
+    },
+    {
+      "engine": "system1",
+      "query": "\"004457358\" \"SPE4A6\"",
+      "representative_result_ref": "turn323search1"
+    },
+    {
+      "engine": "system1",
+      "query": "\"SPETA618P1329\" OR \"SPETA618P0906\"",
+      "representative_result_ref": "turn326search0"
+    }
+  ],
+  "web_reads": [
+    {
+      "ref": "turn304view0",
+      "target": "SAM current notice",
+      "outcome": "shell"
+    },
+    {
+      "ref": "turn304view1",
+      "target": "HigherGov RFQ pointer",
+      "outcome": "visible metadata"
+    },
+    {
+      "ref": "turn304view2",
+      "target": "NSNLookup exactNSN",
+      "outcome": "403"
+    },
+    {
+      "ref": "turn306view0",
+      "target": "Official DIBBS RFQ link",
+      "outcome": "notice only"
+    },
+    {
+      "ref": "turn306view1",
+      "target": "SAM older notice",
+      "outcome": "shell"
+    },
+    {
+      "ref": "turn319view0",
+      "target": "HigherGov DIBBS pointer",
+      "outcome": "visible metadata"
+    },
+    {
+      "ref": "turn321view0",
+      "target": "HigherGov document pointer",
+      "outcome": "metadata, no PDF body"
+    }
+  ],
+  "counts": {
+    "search_queries": 12,
+    "web_open_click_operations": 7,
+    "direct_opener_operations": 16,
+    "declared_read_operations_total": 23,
+    "counter_scope": "7 web open/click operations plus16 urllib opener operations; redirects/tool internal HTTP requests not separately counted. Search queries excluded from read count."
+  },
+  "budgets": {
+    "search_queries": 12,
+    "read_operations": 24,
+    "per_route_failure_limit": 2
+  },
+  "local_processing_note": "bs4 unavailable during optional local HTML inspection; used Python standard-library parser/regex instead. This was not a source-access failure.",
+  "execution": "Native specialist in this session, no live external-model dispatch or background schedule",
+  "external_contacts": 0
+}

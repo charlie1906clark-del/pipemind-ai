@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-11-02",
+  "baseline_commit": "66e42c07a72eda7b5b8a1cca322540cff4411610",
+  "lead": "NIH defibrillator order75N98026F00268 and two newly traced peer awards",
+  "selection_basis": "Public record tractability, not estimated fraud probability",
+  "award_observations": [
+    {
+      "id": "DF-AWARD-75N98026F00268",
+      "source_id": "DF-S01",
+      "piid": "75N98026F00268",
+      "description": "DEFIBRILLATORS",
+      "date_signed": "2026-07-27",
+      "performance_start": "2026-07-27",
+      "performance_end": "2026-09-30",
+      "obligation_usd": "1928503.77",
+      "amount_basis": "reported_award_obligation_not_unit_price_or_paid_cash",
+      "recipient_name": "TRILLAMED LLC",
+      "recipient_uei": "GW9FLBWB5625",
+      "source_reported_parent_name": "TRILLAMED LLC",
+      "source_reported_parent_uei": "GW9FLBWB5625",
+      "awarding_office": "NATIONAL INSTITUTES OF HEALTH OLAO",
+      "funding_office": "NATIONAL INSTITUTES OF HEALTH - CC",
+      "parent_piid": "36F79720D0041",
+      "solicitation": "RFQ1821947",
+      "reported_offers": "1",
+      "original_order_lines_acquired": false,
+      "paid_cash_verified": false,
+      "unit_price_usd": null,
+      "awarded_quantity": null
+    },
+    {
+      "id": "DF-AWARD-75N98026F00301",
+      "source_id": "DF-S02",
+      "piid": "75N98026F00301",
+      "description": "LIFEPAK 35 DEFIBRILLATORS - HIGH CONFIGURATION",
+      "date_signed": "2026-08-14",
+      "performance_start": "2026-08-17",
+      "performance_end": "2027-08-16",
+      "obligation_usd": "121009.40",
+      "amount_basis": "reported_award_obligation_not_unit_price_or_paid_cash",
+      "recipient_name": "STRYKER SALES, LLC",
+      "recipient_uei": "UJPNLN1M18B3",
+      "source_reported_parent_name": "STRYKER CORPORATION",
+      "source_reported_parent_uei": "LUKNHKAUQG65",
+      "awarding_office": "NATIONAL INSTITUTES OF HEALTH OLAO",
+      "funding_office": "NATIONAL INSTITUTES OF HEALTH - CC",
+      "parent_piid": "36F79721D0021",
+      "solicitation": null,
+      "reported_offers": "1",
+      "original_order_lines_acquired": false,
+      "paid_cash_verified": false,
+      "unit_price_usd": null,
+      "awarded_quantity": null
+    },
+    {
+      "id": "DF-AWARD-36C25926P0313",
+      "source_id": "DF-S03",
+      "piid": "36C25926P0313",
+      "description": "LIFEPAK DEFIBRILLATORS FOR RMR",
+      "date_signed": "2026-03-13",
+      "performance_start": "2026-03-13",
+      "performance_end": "2026-04-30",
+      "obligation_usd": "78133.29",
+      "amount_basis": "reported_award_obligation_not_unit_price_or_paid_cash",
+      "recipient_name": "TRILLAMED LLC",
+      "recipient_uei": "GW9FLBWB5625",
+      "source_reported_parent_name": "TRILLAMED LLC",
+      "source_reported_parent_uei": "GW9FLBWB5625",
+      "awarding_office": "NETWORK CONTRACT OFFICE 19 (36C259)",
+      "funding_office": "554-DENVER (00554)",
+      "parent_piid": null,
+      "solicitation": "36C25926Q0258",
+      "reported_offers": "1",
+      "original_order_lines_acquired": false,
+      "paid_cash_verified": false,
+      "unit_price_usd": null,
+      "awarded_quantity": null
+    }
+  ],
+  "new_primary_awards": 2,
+  "refreshed_primary_awards": 1,
+  "no_original_order_clins_acquired": true,
+  "possible_requirement": {
+    "notice_id": "NIH-OD-SS-26-005413",
+    "notice_type": "sources_sought",
+    "reported_posted_date": "2026-06-08",
+    "reported_buyer": "NIH Clinical Center",
+    "reported_low_configuration_quantity": 36,
+    "reported_low_configuration_part_literal": "70335000046",
+    "reported_high_configuration_quantity": 13,
+    "reported_high_configuration_part_literal": "70335000035",
+    "reported_related_scope": [
+      "accessories",
+      "test instruments",
+      "training",
+      "trade-in/promotional terms"
+    ],
+    "explicit_target_award_join": false,
+    "source_ids": [
+      "DF-S06"
+    ],
+    "evidence_kind": "secondary_requirement_pointer",
+    "access_scope": "Public secondary reproduction or summary; original notice attachment not acquired",
+    "original_requirement_content_verified": false,
+    "requirement_content_as_awarded_verified": false
+  },
+  "possible_peer_va_requirement": {
+    "solicitation": "36C25926Q0258",
+    "reported_quantity": 3,
+    "reported_model": "LIFEPAK35",
+    "reported_part_literals": [
+      "70335-00046",
+      "41335-000001"
+    ],
+    "reported_accessory_scope": "AC power adapters",
+    "source_link": "https://sam.gov/opp/5570d7c59686487e850cf42aac3c5ba1/view",
+    "source_ids": [
+      "DF-S07"
+    ],
+    "evidence_kind": "secondary_requirement_pointer",
+    "access_scope": "Public secondary reproduction or summary; original notice attachment not acquired",
+    "original_requirement_content_verified": false,
+    "requirement_content_as_awarded_verified": false,
+    "official_award_to_solicitation_id_link": true
+  },
+  "possible_peer_nih_requirement": {
+    "notice_id": "NOI-OD-26-007444",
+    "reported_posted_date": "2026-07-30",
+    "reported_quantity": 2,
+    "reported_model": "LIFEPAK35highconfiguration",
+    "reported_intended_supplier": "Stryker Sales, LLC",
+    "reported_purpose": "Clinical Center PICU",
+    "explicit_award_join": false,
+    "source_ids": [
+      "DF-S08"
+    ],
+    "evidence_kind": "secondary_requirement_pointer",
+    "access_scope": "Public secondary reproduction or summary; original notice attachment not acquired",
+    "original_requirement_content_verified": false,
+    "requirement_content_as_awarded_verified": false
+  },
+  "comparison_gate": {
+    "qualified_price_pairs": 0,
+    "actual_target_unit_price": null,
+    "price_premium": null,
+    "recoverable_loss": null,
+    "benefit_evidence": null,
+    "blocked_reasons": [
+      "No target signed order CLINs/model/quantity/accessory bundle",
+      "NIH June sources-sought has no verified join to target award",
+      "No original peer line prices or complete contemporaneous terms",
+      "Zero-padding differences in secondary part numbers unresolved",
+      "Posted obligation totals do not identify paid cash or actual supplier costs"
+    ]
+  },
+  "source_independence": "API records are separate government awards; repeated aggregator summaries do not create independent evidence of their contents",
+  "source_reported_supplier_relationships": [
+    {
+      "from": "TrillaMed LLC",
+      "to": "Stryker",
+      "relationship": "general OEM partner named in supplier capability statement",
+      "transaction_specific": false,
+      "source_id": "DF-S05"
+    },
+    {
+      "from": "STRYKER SALES, LLC",
+      "to": "STRYKER CORPORATION",
+      "relationship": "parent reported in official award API",
+      "beneficial_ownership_verified": false,
+      "source_id": "DF-S02"
+    }
+  ],
+  "next_records": [
+    "Signed target order75N98026F00268 CLIN schedule and awarded quoteRFQ1821947",
+    "Official original NIH-OD-SS-26-005413 and an explicit link or exclusion to the target award",
+    "Original VA36C25926Q0258 RFQ and36C25926P0313 award line prices",
+    "Original Stryker75N98026F00301 lines and any link toNOI-OD-26-007444",
+    "Dated FSS exact-model price rows, applicable options/services and actual net paid/credit records before loss analysis"
+  ],
+  "current_disposition": "More precise buyer/seller comparison paths; no qualified mismatch or fraud finding"
+}

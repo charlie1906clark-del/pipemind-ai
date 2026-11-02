@@ -4,7 +4,7 @@ type: "historical_price_observation"
 title: "SPE4A626V138W: printed history unit cost 0.93000"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 
@@ -56,4 +56,5 @@ This note records supplied sources; it does not independently establish fraud.
 
 ## Backlinks
 
+- [[BOLT-RECONCILIATION-SPE4A626V138W]]: checks_prior_history_row — documented_fact (BOLT-E-eeedfd677ca07ca6b6c8)
 - [[DISC-20261030]]: records_observation — documented_fact (DISC-E-315c09564dd022c0d201)

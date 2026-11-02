@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://sam.gov/api/prod/opps/v3/opportunities/30431a1d0a9c4ac8a24eb5a628410c04",
+    "observed_at": "2026-11-02T12:16:38.964035+00:00",
+    "method": "GET",
+    "route_basis": "Candidate unauthenticated public-notice API route using observed official notice UUID; route not established by a successful response",
+    "max_bytes": 2000000,
+    "error_type": "HTTPError",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://sam.gov/api/prod/opps/v3/opportunities/5570d7c59686487e850cf42aac3c5ba1",
+    "observed_at": "2026-11-02T12:16:43.141892+00:00",
+    "method": "GET",
+    "route_basis": "Candidate unauthenticated public-notice API route using observed official notice UUID; route not established by a successful response",
+    "max_bytes": 2000000,
+    "error_type": "HTTPError",
+    "error": "HTTP Error 404: Not Found"
+  }
+]

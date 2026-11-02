@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "observed_at": "2026-11-02",
+  "scope": "Local-government buyer quotations related to the medical lead; no demonstrated join to federal target order",
+  "buyer_quote_count": 2,
+  "accessory_pairs": [
+    {
+      "sku": "11335-000001",
+      "item": "LIFEPAK FLEX battery",
+      "fairview_qty": 2,
+      "fairview_unit_usd": "700.00",
+      "fairview_line_usd": "1400.00",
+      "cedar_qty": 3,
+      "cedar_unit_usd": "600.00",
+      "cedar_line_usd": "1800.00"
+    },
+    {
+      "sku": "11140-000102",
+      "item": "LIFEPAK FLEX charger",
+      "fairview_qty": 1,
+      "fairview_unit_usd": "2100.00",
+      "fairview_line_usd": "2100.00",
+      "cedar_qty": 2,
+      "cedar_unit_usd": "1800.00",
+      "cedar_line_usd": "3600.00"
+    },
+    {
+      "sku": "11140-000131",
+      "item": "North America hospital-grade power cord",
+      "fairview_qty": 1,
+      "fairview_unit_usd": "75.60",
+      "fairview_line_usd": "75.60",
+      "cedar_qty": 2,
+      "cedar_unit_usd": "64.80",
+      "cedar_line_usd": "129.60"
+    }
+  ],
+  "fairview": {
+    "buyer": "Fairview Park Fire Department",
+    "state": "Ohio",
+    "seller_as_printed": "Stryker Sales, LLC",
+    "quote": "11063850",
+    "quote_date": "2025-03-07",
+    "expiration_date": "2025-06-05",
+    "contract_start": "2025-02-06",
+    "contract_end": "2026-02-05",
+    "printed_price_validity": "30 days",
+    "price_schedule_label": "2025 pricing schedule applied",
+    "record_kind": "quotation in meeting agenda; acceptance and cash unverified",
+    "base_model": "70335-000042",
+    "base_qty": 2,
+    "base_unit_usd": "45232.00",
+    "quote_total_usd": "95252.75",
+    "trade_in_credit_usd": "-7000.00",
+    "freight_usd": "745.55",
+    "separate_modem_line_usd": "2100.00",
+    "zero_tax": true,
+    "original_pdf_physical_pages": [
+      104,
+      105
+    ]
+  },
+  "cedar": {
+    "buyer": "Cedar Lake Fire Department",
+    "state": "Indiana",
+    "seller_brand_as_printed": "Stryker",
+    "seller_legal_entity_independently_resolved": false,
+    "quote": "11244904",
+    "quote_date": "2026-04-16",
+    "expiration_date": "2026-07-15",
+    "printed_price_validity": "30 days",
+    "record_kind": "EMS+ finance quotation in official accessible HTML; acceptance and cash unverified",
+    "base_model": "70335-000043",
+    "base_qty": 3,
+    "base_unit_usd": "44620.00",
+    "quote_total_usd": "436071.64",
+    "scope": "Mixed EMS equipment, ProCare, data, trade-in credits and freight; not a three-defibrillator price denominator",
+    "specific_accessory_discount_schedule_acquired": false
+  },
+  "comparison": {
+    "same_printed_accessory_skus": true,
+    "manufacturer_identity_corroborated": true,
+    "unit_quote_ratio_fairview_to_cedar": "7/6",
+    "percentage_higher_using_cedar_denominator": "50/3",
+    "percentage_lower_using_fairview_denominator": "100/7",
+    "temporal_gap_days": 405,
+    "verified_paid_purchasing_events": 0,
+    "fully_qualified_overpricing_comparators": 0,
+    "same_scope_price_premium": null,
+    "actual_overpayment": null,
+    "benefit": null,
+    "fraud": null,
+    "restrictions": [
+      "Different dates and quantities",
+      "Different packages and credit/service allocation",
+      "EMS+finance versus2025pricing schedule",
+      "No verified signedorder invoice or cash",
+      "Main device SKU042 differs043",
+      "No authenticated NIH order line join"
+    ]
+  },
+  "next_records": [
+    "Accepted orders and net invoices for quotes11063850 and11244904",
+    "Applicable2025/2026 price and discount schedules and bundle pricing rules",
+    "Exact NIH75N98026F00268 CLINs and effective TrillaMed schedule"
+  ]
+}

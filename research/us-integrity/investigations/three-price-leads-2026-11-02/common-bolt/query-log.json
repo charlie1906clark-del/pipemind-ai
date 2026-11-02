@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-02",
+  "queries": [
+    {
+      "id": "CB-Q01",
+      "engine": "system2",
+      "query": "\"5306016864912\" price contract"
+    },
+    {
+      "id": "CB-Q02",
+      "engine": "system2",
+      "query": "\"016864912\" \"SPE4A6\""
+    },
+    {
+      "id": "CB-Q03",
+      "engine": "system2",
+      "query": "\"5306-01-686-4912\" procurement history"
+    },
+    {
+      "id": "CB-Q04",
+      "engine": "system1",
+      "query": "\"5306016864912\" site:mil"
+    },
+    {
+      "id": "CB-Q05",
+      "engine": "system1",
+      "query": "\"SPE4A625T131Y\" OR \"SPE4A626T8303\""
+    },
+    {
+      "id": "CB-Q06",
+      "engine": "system1",
+      "query": "\"5306016864912\" \"SPE4A6\" -site:sam.directory -site:nsnexplorer.com"
+    },
+    {
+      "id": "CB-Q07",
+      "engine": "system2",
+      "query": "\"SPE4A626T52U3\" OR \"SPE4A625T99L1\""
+    },
+    {
+      "id": "CB-Q08",
+      "engine": "system2",
+      "query": "\"Suburban Bolt\" acquisition company"
+    },
+    {
+      "id": "CB-Q09",
+      "engine": "system2",
+      "query": "\"Cascade Nut & Bolt\" acquired"
+    },
+    {
+      "id": "CB-Q10",
+      "engine": "system2",
+      "query": "\"8A1E8\" \"B & K\""
+    },
+    {
+      "id": "CB-Q11",
+      "engine": "system1",
+      "query": "site.fieldfastener.com \"Cascade\" acquisition"
+    },
+    {
+      "id": "CB-Q12",
+      "engine": "system1",
+      "query": "\"5306016864912\" \"SPE4A6\" \"2025\" \"PDF\""
+    }
+  ],
+  "search_query_count": 12,
+  "search_result_scope": "No acquirednewexactNSNgovernmentpricedrow. SecondarysamePIIDsplitquantitiesdonotaddawards. Corporateacquisitionpointerfollowedtoprimaryissuer.",
+  "web_document_open_click_operations": 12,
+  "web_in_document_find_operations": 1,
+  "urllib_opener_operations": 11,
+  "declared_read_operations": 24,
+  "counter_limit": "Differentlogicaloperationtypes; notacompleteHTTPrequesttotal. Automaticredirecthopsnotcounted.",
+  "new_account_or_quote_or_contact_submissions": 0,
+  "failed_local_analysis_attempts": [
+    {
+      "operation": "HTMLtextparser",
+      "outcome": "bs4notinstalled; usedstdlibHTMLParser,nonewnetwork"
+    },
+    {
+      "operation": "searchbatchconstruction",
+      "outcome": "JavaScriptSyntaxErrorbeforetoolcall; corrected; noqueriesexecutedbyfailedcall"
+    }
+  ],
+  "derived_historical_routes_receipt": "rfq-acquisition.json",
+  "company_bytes_receipt": "company-acquisition.json"
+}

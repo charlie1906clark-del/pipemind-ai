@@ -4,7 +4,7 @@ type: "neutral_trace_agencyoffice"
 title: "U.S. Army Contracting Command, Redstone Arsenal"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

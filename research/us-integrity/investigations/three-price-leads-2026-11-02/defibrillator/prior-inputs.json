@@ -1,0 +1,34 @@
+{
+  "baseline_commit": "66e42c07a72eda7b5b8a1cca322540cff4411610",
+  "inputs": [
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/REPORT.md",
+      "sha256": "366a10e2c65cbd5a7346e3af192c74367d566d4227dc9709811ae9308c43d9ab"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/missingness.json",
+      "sha256": "30012f14df6cd907dbc3a5ba917b9674414bde0e37273443eee152e48113f66f"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/rejected_comparators.json",
+      "sha256": "88de962fb4bf609a9549746ac6341a63b96b20fe06d5a24890ed040590df3aa6"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/request_ledger.json",
+      "sha256": "9c2668941111446e23f1f6fbdbbe8052cc0e02081e01cf6dcea067b6f7ba2894"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/sources.json",
+      "sha256": "705d5deb265e77bbc5ec18c69e90deb309f4f5b175662dbf3e7b1dd20d7e448c"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/detail-capture/detail-75N98026F00268.json",
+      "sha256": "533fd57d983ca645a533502f48df537134ba6bad969a3dbcf063a7c03ea9e2e2"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/acquire.py",
+      "sha256": "34afaa31917d79161198a955112569e3a564852493c7b4861a89079fcb634e7f"
+    }
+  ],
+  "reuse_note": "Prior acquire.py Capture/select_detail used for3newGETs; prior capture is not misdated as new."
+}

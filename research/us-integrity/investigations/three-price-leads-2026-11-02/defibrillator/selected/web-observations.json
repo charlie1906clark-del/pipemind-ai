@@ -1,0 +1,130 @@
+{
+  "observed_on": "2026-11-02",
+  "archive_scope": "Selected factual transcription/paraphrase from returned tool text, not original website/PDF bytes",
+  "records": [
+    {
+      "source_id": "DF-S04",
+      "url": "https://www.gsaadvantage.gov/ref_text/36F79720D0041/1124H2.3WSHBQ_36F79720D0041_TRILLAMEDFSSPRICELIST5152026.PDF",
+      "source_class": "government_hosted_contractor_schedule",
+      "retrieval_scope": "Web-rendered/indexed PDF text, 300 reported lines, including product rows after line249; complete original PDF not acquired",
+      "locator": "turn308view0 lines8-10,57-105; turn332view0 lines242-251",
+      "observations": {
+        "contract": "36F79720D0041",
+        "contract_period": [
+          "2020-01-01",
+          "2029-12-31"
+        ],
+        "printed_update_date": "2026-05-15",
+        "modification": "25",
+        "uei": "GW9FLBWB5625",
+        "price_rows_present": true,
+        "matched_defibrillator_price_acquired": false,
+        "quantity_discount_display": "None",
+        "payment_terms_display": "Net30",
+        "fob_display": "Destination to48statesandDC; exportpointAKHIandPR"
+      },
+      "limitations": [
+        "Original direct GET returned404",
+        "No complete-catalog absence conclusion from extracted text",
+        "Schedule quantity-discount label does not preclude negotiated order discounts",
+        "Maximum-order field does not by itself establish an unlawful order ceiling",
+        "Terms not automatically proven applicable to every target line"
+      ]
+    },
+    {
+      "source_id": "DF-S05",
+      "url": "https://www.trillamed.com/wp-content/uploads/2026/01/Capability-Statement-TrillaMed-01212026.pdf",
+      "source_class": "supplier_self_description",
+      "retrieval_scope": "Web-rendered PDF text; selected public business identifiers and general role only",
+      "locator": "turn308view1 lines2-12,26-35,144-159",
+      "observations": {
+        "company": "TrillaMed, LLC",
+        "business_role_self_reported": "medical distribution company",
+        "cage": "56FN2",
+        "uei": "GW9FLBWB5625",
+        "fss": "36F79720D0041",
+        "listed_oem_partners_selected": [
+          "GE HealthCare",
+          "Stryker"
+        ]
+      },
+      "limitations": [
+        "Self-reported general partnership does not establish an actual manufacturer invoice, cost, delivery or payment for target order",
+        "No beneficial ownership assertion"
+      ]
+    },
+    {
+      "source_id": "DF-S06",
+      "url": "https://app.govly.com/public/opportunities/16672093",
+      "source_class": "secondary_notice_reproduction_unverified_against_primary",
+      "retrieval_scope": "Selected paraphrase and identifiers from publicly readable notice reproduction; not original SAM document",
+      "locator": "turn316view0 lines32-56",
+      "observations": {
+        "notice_id": "NIH-OD-SS-26-005413",
+        "notice_type": "sources_sought",
+        "reported_posted_date": "2026-06-08",
+        "reported_buyer": "NIH Clinical Center",
+        "reported_low_configuration_quantity": 36,
+        "reported_low_configuration_part_literal": "70335000046",
+        "reported_high_configuration_quantity": 13,
+        "reported_high_configuration_part_literal": "70335000035",
+        "reported_related_scope": [
+          "accessories",
+          "test instruments",
+          "training",
+          "trade-in/promotional terms"
+        ],
+        "explicit_target_award_join": false
+      },
+      "limitations": [
+        "Market-research requirement does not establish a purchase",
+        "Target order quantity and model remain unknown",
+        "Primary SAM links returned shells; copied notice not independently authenticated"
+      ]
+    },
+    {
+      "source_id": "DF-S07",
+      "url": "https://www.highergov.com/contract-opportunity/6515-36c25926q0258-request-for-quote-on-lifepak-36c25926q0258-k-c5ba1/",
+      "source_class": "secondary_notice_summary",
+      "retrieval_scope": "Public page summary and observed original-SAM link; not original RFQ attachment",
+      "locator": "turn314view0 lines89-110; turn316view2 lines140-142",
+      "observations": {
+        "solicitation": "36C25926Q0258",
+        "reported_quantity": 3,
+        "reported_model": "LIFEPAK35",
+        "reported_part_literals": [
+          "70335-00046",
+          "41335-000001"
+        ],
+        "reported_accessory_scope": "AC power adapters",
+        "source_link": "https://sam.gov/opp/5570d7c59686487e850cf42aac3c5ba1/view"
+      },
+      "limitations": [
+        "Part spelling differs from NIH mirror including zero padding; exact identity unverified",
+        "Official award confirms solicitation linkage but original RFQ quantities and unit prices are not acquired",
+        "Public page displayed free-view notice; no login/paywall interaction occurred"
+      ]
+    },
+    {
+      "source_id": "DF-S08",
+      "url": "https://www.cleat.ai/government/contracts/notice-of-intent-to-sole-source-stryker-sales-llc-lifepak-35-defibrillators-high-configuration-21g2",
+      "source_class": "secondary_notice_reproduction",
+      "retrieval_scope": "Selected public notice wording/identifier; no original attachment acquired",
+      "locator": "turn314view2 lines168-184",
+      "observations": {
+        "notice_id": "NOI-OD-26-007444",
+        "reported_posted_date": "2026-07-30",
+        "reported_quantity": 2,
+        "reported_model": "LIFEPAK35highconfiguration",
+        "reported_intended_supplier": "Stryker Sales, LLC",
+        "reported_purpose": "Clinical Center PICU",
+        "explicit_award_join": false
+      },
+      "limitations": [
+        "Official Stryker award has null solicitation identifier",
+        "Matching subject, agency and chronology are a candidate relationship, not a confirmed link",
+        "No awarded quantities, original line prices or net payment acquired"
+      ]
+    }
+  ]
+}

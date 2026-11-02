@@ -4,7 +4,7 @@ type: "source_access_observation"
 title: "contract award/action metadata: documentation public; API call not attempted without API key"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

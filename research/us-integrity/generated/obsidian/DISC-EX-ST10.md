@@ -4,7 +4,7 @@ type: "policy_observation"
 title: "Three-year pilot invokes 28 U.S.C. §530C(b)(1)(L); rewards remain discretionary."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

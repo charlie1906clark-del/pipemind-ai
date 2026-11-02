@@ -4,7 +4,7 @@ type: "finding"
 title: "Two literal keyword searches returned 150 and 12 unique FY2026-window prime contract awards; all 12 occur within the 150."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

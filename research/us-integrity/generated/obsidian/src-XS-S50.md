@@ -4,7 +4,7 @@ type: "source"
 title: "Focused Review of State CCDF Program Integrity Efforts"
 status: "source"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

@@ -4,7 +4,7 @@ type: "name_comparison_group"
 title: "Comparison key: amazon com services llc"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

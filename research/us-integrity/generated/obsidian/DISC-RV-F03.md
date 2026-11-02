@@ -4,7 +4,7 @@ type: "finding"
 title: "Seven history rows reproduced; missing historical units and terms block comparability. Blank current quote prevents a price comparison; ceiling divided by estimate is not a price."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

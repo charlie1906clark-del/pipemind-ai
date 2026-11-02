@@ -4,7 +4,7 @@ type: "congressional_statement"
 title: "Pressed DoD on August18 supplier cost/pricing transparency directive, vendor refusal, subcontracts, and threshold changes; requested answers by November3."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

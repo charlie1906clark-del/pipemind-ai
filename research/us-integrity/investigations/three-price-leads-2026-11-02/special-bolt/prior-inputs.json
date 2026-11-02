@@ -1,0 +1,37 @@
+{
+  "base_commit": "66e42c07a72eda7b5b8a1cca322540cff4411610",
+  "files": [
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/selected/dla-award-page2.txt",
+      "sha256": "817827da5cf774defca599bd9432fb012427eb95ebbcabc1759ea127334e06ff"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/selected/dla-award-page3.txt",
+      "sha256": "ea890b6d25f7ff983162d71de16b265ba4fa88ea9c627b673d7e41ae99e95beb"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/selected/dla-award-page4.txt",
+      "sha256": "2a4198fba2fed895b47fa557d763af8beb819f915b8ed875fd849ea2e6500d9b"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/parties/REPORT.md",
+      "sha256": "306d89544144c3fac6d13d8a6af1ee5771d7a2a8d768b190d82388642ceba191"
+    },
+    {
+      "path": "research/us-integrity/price-agents/research-market/REPORT.md",
+      "sha256": "1fe1d9958bf11fa29026af655a53132340f426331596defdb28877751a6a5cd4"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/acquire.py",
+      "sha256": "34afaa31917d79161198a955112569e3a564852493c7b4861a89079fcb634e7f"
+    },
+    {
+      "path": "research/us-integrity/investigations/single-case-followup-2026-10-30/bids/acquire_public_records.py",
+      "sha256": "1e0b8342a34eda02eb8bf9e17b4f34cc613d06835fa2267dc246c82c40d3a48e"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/selected/dla-award-page5-selected.txt",
+      "sha256": "264772e6c86d41d608cf76c57c11cd3cb7344ad55ef80dc0f8b8a54791fbb857"
+    }
+  ]
+}

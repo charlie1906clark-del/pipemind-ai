@@ -1,0 +1,21 @@
+{
+  "as_of": "2026-11-02",
+  "scope": "Offline producer checks against retained prior inputs and new selected observations; independent review separate",
+  "prior_input_pins_verified": 12,
+  "historical_row_arithmetic_checks": 7,
+  "historical_distinct_piids": 7,
+  "current_order_arithmetic_checks": 1,
+  "history_currency_caveat_present": true,
+  "new_catalog_original_html_verified": true,
+  "new_catalog_observation_scope": "current advertised price, excluded comparator",
+  "historical_rfq_attempts": 4,
+  "historical_rfq_opener_operations": 8,
+  "new_historical_originals_acquired": 0,
+  "company_body_gets": 3,
+  "company_bodies_acquired": 2,
+  "old_qsl_pdf_direct_get": "404; web-tool historical text consulted",
+  "relative_report_links": "pass",
+  "new_qualified_comparators": 0,
+  "new_actual_payment_evidence": 0,
+  "new_fraud_established": false
+}

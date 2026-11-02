@@ -1,0 +1,155 @@
+{
+  "as_of": "2026-11-02",
+  "sources": [
+    {
+      "id": "N2SB-S-SPETA618P1329",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_SPETA618P1329_9700_-NONE-_-NONE-/",
+      "title": "USAspending exact award SPETA618P1329",
+      "accessed_at": "2026-11-02",
+      "source_kind": "official_award_detail",
+      "locator": "piid; date_signed; total_obligation; total_outlay; recipient; awarding_agency; latest_transaction_contract_data",
+      "snapshot_path": "acquisition/api-SPETA618P1329.json",
+      "content_sha256": "1d8ecea1165cbbe0f7dc1fd52a3252d1ea7988185edec55b825971051086e5b0",
+      "source_bytes_archived": true,
+      "archive_scope": "Selected reformatted public business-award fields; original wire bytes hashed in acquisition manifest but not archived",
+      "limits": "No item-level NSN, purchased quantity or unit price in selected API fields"
+    },
+    {
+      "id": "N2SB-S-SPETA618P0906",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_SPETA618P0906_9700_-NONE-_-NONE-/",
+      "title": "USAspending exact award SPETA618P0906",
+      "accessed_at": "2026-11-02",
+      "source_kind": "official_award_detail",
+      "locator": "piid; date_signed; total_obligation; total_outlay; recipient; awarding_agency; latest_transaction_contract_data",
+      "snapshot_path": "acquisition/api-SPETA618P0906.json",
+      "content_sha256": "2ae0649cc938ee0e0b0a609c4f168b2723d9f9334001ab0a2ce2fff627caefab",
+      "source_bytes_archived": true,
+      "archive_scope": "Selected reformatted public business-award fields; original wire bytes hashed in acquisition manifest but not archived",
+      "limits": "No item-level NSN, purchased quantity or unit price in selected API fields"
+    },
+    {
+      "id": "N2SB-S-SECONDARY-2018",
+      "url": "https://sam.directory/contractors/freedom-military-supply-and-service-company-pxbxks1w38l3",
+      "accessed_at": "2026-11-02",
+      "retrieval_scope": "secondary search-index text only; discovery pointer",
+      "source_bytes_archived": false,
+      "web_ref": "turn326search0"
+    },
+    {
+      "id": "N2SB-S-SECONDARY-2023",
+      "url": "https://www.nsnlookup.com/fsg-53/fsc-5306/us/5306-00-445-7358-bolt-externally-relieved-body-5306004457358-004457358-39-8820-501",
+      "accessed_at": "2026-11-02",
+      "retrieval_scope": "secondary search-index text; direct403",
+      "source_bytes_archived": false,
+      "web_ref": "turn315search0"
+    },
+    {
+      "id": "N2SB-S-SECONDARY-RFQ",
+      "url": "https://www.highergov.com/contract-opportunity/53-bolt-externally-rel-spe4a625t41qh-k-c8df4/",
+      "accessed_at": "2026-11-02",
+      "retrieval_scope": "secondary open and indexed text, no original file",
+      "source_bytes_archived": false,
+      "web_ref": "turn304view1"
+    },
+    {
+      "id": "N2SB-S-SAM-Q0688",
+      "url": "https://sam.gov/opp/608918984f884356a70aa205469ea738/view",
+      "accessed_at": "2026-11-02",
+      "retrieval_scope": "official indexed text; direct application shell",
+      "source_bytes_archived": false,
+      "web_ref": "turn302search2"
+    },
+    {
+      "id": "N2SB-S-ACCESS-rfq-Q0688",
+      "url": "https://www.dibbs.bsm.dla.mil/rfq/rfqrec.aspx?sn=SPE4A626Q0688",
+      "accessed_at": "2026-11-02",
+      "source_kind": "official_endpoint_access_result",
+      "source_bytes_archived": true,
+      "snapshot_path": "selected/dibbs-access-results.json",
+      "content_sha256": "683e5d622943ef3cb14e0b16a36214c7ad32514eb1d23a7de6cbd9df48854916",
+      "archive_scope": "Selected endpoint messages for six observations, not original HTML",
+      "locator": "rfq-Q0688",
+      "original_body_sha256": "1f7c074087989938c2eb1ae8b8fac7c7a5dd3e49c9bc37d0222322cdafa7216a",
+      "original_body_archived": false
+    },
+    {
+      "id": "N2SB-S-ACCESS-rfq-T41QH",
+      "url": "https://www.dibbs.bsm.dla.mil/rfq/rfqrec.aspx?sn=SPE4A625T41QH",
+      "accessed_at": "2026-11-02",
+      "source_kind": "official_endpoint_access_result",
+      "source_bytes_archived": true,
+      "snapshot_path": "selected/dibbs-access-results.json",
+      "content_sha256": "683e5d622943ef3cb14e0b16a36214c7ad32514eb1d23a7de6cbd9df48854916",
+      "archive_scope": "Selected endpoint messages for six observations, not original HTML",
+      "locator": "rfq-T41QH",
+      "original_body_sha256": "59e1aeaa116a97fc3c198de40b5259d7d0e96b99f6c78e7b066a49d07171bd03",
+      "original_body_archived": false
+    },
+    {
+      "id": "N2SB-S-ACCESS-RFQ-Q0688",
+      "url": "https://dibbs2.bsm.dla.mil/Downloads/RFQ/8/SPE4A626Q0688.PDF",
+      "accessed_at": "2026-11-02",
+      "source_kind": "official_endpoint_access_result",
+      "source_bytes_archived": true,
+      "snapshot_path": "selected/dibbs-access-results.json",
+      "content_sha256": "683e5d622943ef3cb14e0b16a36214c7ad32514eb1d23a7de6cbd9df48854916",
+      "archive_scope": "Selected endpoint messages for six observations, not original HTML",
+      "locator": "RFQ-Q0688",
+      "original_body_sha256": "7b076851b9f7c85b0922766abefd713499f0cfaeed5609a3c801fb3114ef7705",
+      "original_body_archived": false
+    },
+    {
+      "id": "N2SB-S-ACCESS-RFQ-T41QH",
+      "url": "https://dibbs2.bsm.dla.mil/Downloads/RFQ/H/SPE4A625T41QH.PDF",
+      "accessed_at": "2026-11-02",
+      "source_kind": "official_endpoint_access_result",
+      "source_bytes_archived": true,
+      "snapshot_path": "selected/dibbs-access-results.json",
+      "content_sha256": "683e5d622943ef3cb14e0b16a36214c7ad32514eb1d23a7de6cbd9df48854916",
+      "archive_scope": "Selected endpoint messages for six observations, not original HTML",
+      "locator": "RFQ-T41QH",
+      "original_body_sha256": "8f89844407f898aa1eb99ca89c0e34b1909ccaeac531adf3197b7fb5ac0b8a91",
+      "original_body_archived": false
+    },
+    {
+      "id": "N2SB-S-ACCESS-award-SPETA618P1329",
+      "url": "https://www.dibbs.bsm.dla.mil/Awards/AwdRec.aspx?contract=SPETA618P1329&dlv=",
+      "accessed_at": "2026-11-02",
+      "source_kind": "official_endpoint_access_result",
+      "source_bytes_archived": true,
+      "snapshot_path": "selected/dibbs-access-results.json",
+      "content_sha256": "683e5d622943ef3cb14e0b16a36214c7ad32514eb1d23a7de6cbd9df48854916",
+      "archive_scope": "Selected endpoint messages for six observations, not original HTML",
+      "locator": "award-SPETA618P1329",
+      "original_body_sha256": "95fbdb7d1d7fb68c05f7377fb4dfb42f77b7f1fc788cc62ccd4f7b8e6f1e6407",
+      "original_body_archived": false
+    },
+    {
+      "id": "N2SB-S-ACCESS-award-SPETA618P0906",
+      "url": "https://www.dibbs.bsm.dla.mil/Awards/AwdRec.aspx?contract=SPETA618P0906&dlv=",
+      "accessed_at": "2026-11-02",
+      "source_kind": "official_endpoint_access_result",
+      "source_bytes_archived": true,
+      "snapshot_path": "selected/dibbs-access-results.json",
+      "content_sha256": "683e5d622943ef3cb14e0b16a36214c7ad32514eb1d23a7de6cbd9df48854916",
+      "archive_scope": "Selected endpoint messages for six observations, not original HTML",
+      "locator": "award-SPETA618P0906",
+      "original_body_sha256": "1c1ad8d6efd321bbb8151a26ae4e27f32603a6331bac243195e0c74a329df83b",
+      "original_body_archived": false
+    },
+    {
+      "id": "N2SB-S-PRIOR-ORDER",
+      "url": "https://dibbs2.bsm.dla.mil/Downloads/Awards/09JUL26/SPE4A626PW775.PDF",
+      "accessed_at": "2026-10-30",
+      "reused_at": "2026-11-02",
+      "retrieval_scope": "Local reinspection of previously retained selected pages2–4; zero fresh requests",
+      "source_bytes_archived": false,
+      "selected_input_paths": [
+        "research/us-integrity/investigations/federal-price-pilot-2026-10-30/selected/dla-award-page2.txt",
+        "research/us-integrity/investigations/federal-price-pilot-2026-10-30/selected/dla-award-page3.txt",
+        "research/us-integrity/investigations/federal-price-pilot-2026-10-30/selected/dla-award-page4.txt"
+      ],
+      "limits": "Full original PDF is not newly acquired or publicly archived by this package."
+    }
+  ]
+}

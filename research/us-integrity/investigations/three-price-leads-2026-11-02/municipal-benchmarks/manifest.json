@@ -1,0 +1,38 @@
+{
+  "as_of": "2026-11-02",
+  "scope": "Public selected facts, selected HTML rows, cropped PDF table, exact arithmetic and acquisition receipts; original full bodies outside Git",
+  "artifacts": [
+    {
+      "path": "REPORT.md",
+      "sha256": "238945ad73840db88d6bf2a5c9d794b737f5247a5113739e3c3d71316efe994c"
+    },
+    {
+      "path": "observations.json",
+      "sha256": "967a689008dcd179210332392b6ac68f6599d2b33385ae2d1e84d8fae209273c"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "4ff618a441cf37e0f5324c19463a1071c86ecaf5f446b27a62e5f7d26dbf60fa"
+    },
+    {
+      "path": "query-log.json",
+      "sha256": "3d3dfce5c4f336c80180e566bcbdd79267afc914f3bce1e02915672bdc4d036d"
+    },
+    {
+      "path": "acquisition.json",
+      "sha256": "19e8cffd4dc0ce340def81385db557e75ea4779607c64d8e063aa33115a1563a"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "a606d82b53e59b012b7e0b095ac8c867a06a4c90c5cfb5959521f4d75a3ca7fc"
+    },
+    {
+      "path": "selected/cedar-accessory-rows.txt",
+      "sha256": "175130365f2dc44676f1cb0a475f1e862b8b73e61463cb751e1160a56701fd9d"
+    },
+    {
+      "path": "selected/fairview-quote-accessory-table.png",
+      "sha256": "db14d2987b86099c3829b856dfb5d395b95e52b990e74a7add15ce5fa1b9744b"
+    }
+  ]
+}

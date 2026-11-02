@@ -1,0 +1,60 @@
+{
+  "records": [
+    {
+      "id": "RFQ-Q0688",
+      "source_url": "https://dibbs2.bsm.dla.mil/Downloads/RFQ/8/SPE4A626Q0688.PDF",
+      "url_lineage": "Derived exact identifier and published DIBBS RFQ archive convention; candidate, not followed attachment",
+      "observed_at": "2026-11-02T12:14:54.213616+00:00",
+      "operations": [
+        {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://dibbs2.bsm.dla.mil/Downloads/RFQ/8/SPE4A626Q0688.PDF",
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "method": "POST ordinary public notice consent",
+          "status": 200,
+          "final_url": "https://dibbs2.bsm.dla.mil/dodwarning.aspx?goto=%2fdownloads%2frfq%2f8%2fspe4a626q0688.pdf",
+          "content_type": "text/html; charset=utf-8"
+        }
+      ],
+      "max_operations": 2,
+      "hidden_form_values_retained": false,
+      "original_body_archived_publicly": false,
+      "outcome": "html_acquired",
+      "original_sha256": "7b076851b9f7c85b0922766abefd713499f0cfaeed5609a3c801fb3114ef7705",
+      "original_bytes": 5570,
+      "scratch_filename": "RFQ-Q0688.html"
+    },
+    {
+      "id": "RFQ-T41QH",
+      "source_url": "https://dibbs2.bsm.dla.mil/Downloads/RFQ/H/SPE4A625T41QH.PDF",
+      "url_lineage": "Derived exact identifier and published DIBBS RFQ archive convention; candidate, not followed attachment",
+      "observed_at": "2026-11-02T12:15:04.267524+00:00",
+      "operations": [
+        {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://dibbs2.bsm.dla.mil/Downloads/RFQ/H/SPE4A625T41QH.PDF",
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "method": "POST ordinary public notice consent",
+          "status": 200,
+          "final_url": "https://dibbs2.bsm.dla.mil/dodwarning.aspx?goto=%2fdownloads%2frfq%2fh%2fspe4a625t41qh.pdf",
+          "content_type": "text/html; charset=utf-8"
+        }
+      ],
+      "max_operations": 2,
+      "hidden_form_values_retained": false,
+      "original_body_archived_publicly": false,
+      "outcome": "html_acquired",
+      "original_sha256": "8f89844407f898aa1eb99ca89c0e34b1909ccaeac531adf3197b7fb5ac0b8a91",
+      "original_bytes": 5570,
+      "scratch_filename": "RFQ-T41QH.html"
+    }
+  ],
+  "operation_count": 4,
+  "counter_scope": "urllib opener operations; redirects may issue additional HTTP requests; no hidden form values retained"
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://sam.directory/contractors/freedom-military-supply-and-service-company-pxbxks1w38l3",
+  "retrieval_scope": "Search-index text, not direct original page bytes",
+  "observed_on": "2026-11-02",
+  "reported_recipient": "FREEDOM MILITARY SUPPLY AND SERVICE COMPANY",
+  "reported_cage": "7QDA7",
+  "reported_uei": "PXBXKS1W38L3",
+  "rows": [
+    {
+      "piid": "SPETA618P1329",
+      "date": "2018-07-12",
+      "nsn": "5306004457358",
+      "quantity": "38",
+      "unit_price_usd": "169.00000",
+      "source_id": "N2SB-S-SECONDARY-2018",
+      "status": "secondary_index_pointer_not_primary_line",
+      "unit_of_issue": "not independently verified from original line",
+      "cash_paid": null
+    },
+    {
+      "piid": "SPETA618P0906",
+      "date": "2018-04-11",
+      "nsn": "5306004457358",
+      "quantity": "3",
+      "unit_price_usd": "300.00000",
+      "source_id": "N2SB-S-SECONDARY-2018",
+      "status": "secondary_index_pointer_not_primary_line",
+      "unit_of_issue": "not independently verified from original line",
+      "cash_paid": null
+    }
+  ]
+}

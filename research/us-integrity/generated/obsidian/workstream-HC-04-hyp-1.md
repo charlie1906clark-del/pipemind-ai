@@ -4,7 +4,7 @@ type: "hypothesis"
 title: "Very high brand share or spend per standardized fill in matched peers"
 status: "hypothesis"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

@@ -4,7 +4,7 @@ type: "policy_observation"
 title: "DOJ decides awards; the guidance describes determinations as non-appealable and non-reviewable."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 
