@@ -4,7 +4,7 @@ type: "policy_observation"
 title: "Order creates task force, promotes preventative controls and private False Claims Act actions."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

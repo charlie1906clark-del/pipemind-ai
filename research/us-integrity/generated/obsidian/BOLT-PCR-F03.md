@@ -4,7 +4,7 @@ type: "review_assessment"
 title: "Fastener SuperStore's carton prices and pack arithmetic are supported, but the product is only a provisional comparator."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

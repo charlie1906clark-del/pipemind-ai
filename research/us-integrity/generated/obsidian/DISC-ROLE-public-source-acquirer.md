@@ -4,7 +4,7 @@ type: "agent_specification"
 title: "public source acquirer"
 status: "planned"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

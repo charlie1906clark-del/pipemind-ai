@@ -4,7 +4,7 @@ type: "organization"
 title: "SPS TECHNOLOGIES LLC"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 
@@ -51,3 +51,4 @@ This note records supplied sources; it does not independently establish fraud.
 
 - [[FPP-TP-ORG-DON]]: contractually_intended_supply_from — documented_fact (PA-E-55d641f03c9871b1c39a3376)
 - [[FPP-TP-AWARD-W775]]: contractually_intended_manufacturer — documented_fact (PA-E-be8a554c8aa8f66a2d626702)
+- [[TL-20261102-SPECIAL-APPROVED-SOURCES]]: qualifies_existing_supplier_trace — documented_fact (TL-20261102-E-4d42f9228b266e24ecc1)

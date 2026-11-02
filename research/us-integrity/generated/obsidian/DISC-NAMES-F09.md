@@ -4,7 +4,7 @@ type: "finding"
 title: "SAM permits an entity to obtain a UEI without completing registration."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

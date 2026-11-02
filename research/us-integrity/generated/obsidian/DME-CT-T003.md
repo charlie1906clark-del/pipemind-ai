@@ -4,7 +4,7 @@ type: "case_timeline_event"
 title: "CMS prevented-payment snapshot exceeds4.2bn."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "as_of": "2026-10-30",
+  "as_of": "2026-11-02",
   "nodes": [
     {
       "id": "BOLT-ALIAS-0NFB8-01",
@@ -28969,6 +28969,1303 @@
       }
     },
     {
+      "id": "TL-20261102-AWARD-36C25926P0313",
+      "type": "award_observation",
+      "title": "36C25926P0313: official defibrillator-related aggregate award",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S03"
+      ],
+      "properties": {
+        "visibility": "public",
+        "piid": "36C25926P0313",
+        "description": "LIFEPAK DEFIBRILLATORS FOR RMR",
+        "signed_date": "2026-03-13",
+        "performance_start": "2026-03-13",
+        "performance_end": "2026-04-30",
+        "cumulative_obligation_usd": "78133.29",
+        "amount_basis": "reported_award_obligation_not_unit_price_or_paid_cash",
+        "awarding_office": "NETWORK CONTRACT OFFICE 19 (36C259)",
+        "funding_office": "554-DENVER (00554)",
+        "parent_piid": null,
+        "solicitation": "36C25926Q0258",
+        "reported_offer_count": "1",
+        "offer_independence_verified": false,
+        "original_order_lines_acquired": false,
+        "paid_cash_verified": false,
+        "unit_price_usd": null,
+        "awarded_quantity": null,
+        "qualified_comparator": false
+      }
+    },
+    {
+      "id": "TL-20261102-AWARD-75N98026F00301",
+      "type": "award_observation",
+      "title": "75N98026F00301: official defibrillator-related aggregate award",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S02"
+      ],
+      "properties": {
+        "visibility": "public",
+        "piid": "75N98026F00301",
+        "description": "LIFEPAK 35 DEFIBRILLATORS - HIGH CONFIGURATION",
+        "signed_date": "2026-08-14",
+        "performance_start": "2026-08-17",
+        "performance_end": "2027-08-16",
+        "cumulative_obligation_usd": "121009.40",
+        "amount_basis": "reported_award_obligation_not_unit_price_or_paid_cash",
+        "awarding_office": "NATIONAL INSTITUTES OF HEALTH OLAO",
+        "funding_office": "NATIONAL INSTITUTES OF HEALTH - CC",
+        "parent_piid": "36F79721D0021",
+        "solicitation": null,
+        "reported_offer_count": "1",
+        "offer_independence_verified": false,
+        "original_order_lines_acquired": false,
+        "paid_cash_verified": false,
+        "unit_price_usd": null,
+        "awarded_quantity": null,
+        "qualified_comparator": false
+      }
+    },
+    {
+      "id": "TL-20261102-AWARD-SPETA618P0906",
+      "type": "award_observation",
+      "title": "SPETA618P0906: official aggregate award, item price not verified",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-SPETA618P0906"
+      ],
+      "properties": {
+        "visibility": "public",
+        "piid": "SPETA618P0906",
+        "signed_date": "2018-04-11",
+        "awarding_office": "DLA OKLAHOMA CITY",
+        "recipient_name": "FREEDOM MILITARY SUPPLY AND SERVICE COMPANY",
+        "recipient_uei": "PXBXKS1W38L3",
+        "cumulative_obligation_usd": "900.0",
+        "amount_basis": "Official aggregate award obligation, not a purchased unit price or cash payment",
+        "total_outlay": null,
+        "target_nsn_match": "unverified",
+        "purchased_quantity": "unverified",
+        "purchased_unit_price": "unverified",
+        "secondary_pointer_arithmetic_does_not_verify_line": true,
+        "qualified_benchmark": false
+      }
+    },
+    {
+      "id": "TL-20261102-AWARD-SPETA618P1329",
+      "type": "award_observation",
+      "title": "SPETA618P1329: official aggregate award, item price not verified",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-SPETA618P1329"
+      ],
+      "properties": {
+        "visibility": "public",
+        "piid": "SPETA618P1329",
+        "signed_date": "2018-07-12",
+        "awarding_office": "DLA OKLAHOMA CITY",
+        "recipient_name": "FREEDOM MILITARY SUPPLY AND SERVICE COMPANY",
+        "recipient_uei": "PXBXKS1W38L3",
+        "cumulative_obligation_usd": "6422.0",
+        "amount_basis": "Official aggregate award obligation, not a purchased unit price or cash payment",
+        "total_outlay": null,
+        "target_nsn_match": "unverified",
+        "purchased_quantity": "unverified",
+        "purchased_unit_price": "unverified",
+        "secondary_pointer_arithmetic_does_not_verify_line": true,
+        "qualified_benchmark": false
+      }
+    },
+    {
+      "id": "TL-20261102-CASCADE-ACQUISITION",
+      "type": "corporate_relationship_observation",
+      "title": "Field reports acquisition of Cascade before its retained 2025 award",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-FIELD"
+      ],
+      "properties": {
+        "visibility": "public",
+        "reported_event_date": "2024-09-01",
+        "acquirer": "Field Fastener",
+        "target": "Cascade Nut and Bolt, Inc.",
+        "target_location": "Salem, Oregon",
+        "statement": "Field published an announcement of its acquisition of Cascade; its About Field passage states Derry Enterprises acquired Field in 1990.",
+        "award_link_basis": "Same named Cascade business in Salem as previously verified CAGE 51Y73 / UEI US4BABY42KV8; release itself does not state CAGE or UEI.",
+        "acquisition_structure_verified": false,
+        "purchase_price": null,
+        "current_beneficial_ownership_verified": false,
+        "government_money_transfer_verified": false,
+        "scope": "company-issued announcement, not acquisition closing instrument or bank trail"
+      }
+    },
+    {
+      "id": "TL-20261102-COLLECTION",
+      "type": "research_collection",
+      "title": "Three procurement price and company-chain follow-ups",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-REVIEW"
+      ],
+      "properties": {
+        "visibility": "public",
+        "base_commit": "66e42c07a72eda7b5b8a1cca322540cff4411610",
+        "observation_date": "2026-11-02",
+        "selection_basis": "Record tractability within the retained corpus, not fraud probability",
+        "newly_established_fraud": false,
+        "paid_loss": null,
+        "buyer_benefit": null,
+        "complete_market_coverage": false,
+        "external_model_execution": false
+      }
+    },
+    {
+      "id": "TL-20261102-COMMON",
+      "type": "research_collection",
+      "title": "Common bolt: historical price reuse and new business records",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "nsn": "5306016864912",
+        "new_government_priced_lines_acquired": 0,
+        "qualified_comparators": 0,
+        "distinct_buying_offices_in_retained_history": 1,
+        "historical_price_source_date": "2026-10-30",
+        "actual_cash_traces_acquired": 0,
+        "next_record": "Authoritative NSN technical package and original dated historical CLIN, quote and evaluation records; a current retail advertisement alone cannot qualify a price comparison."
+      }
+    },
+    {
+      "id": "TL-20261102-DEFIB",
+      "type": "research_collection",
+      "title": "NIH defibrillator purchase: peer awards and unresolved line comparison",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "target_piid": "75N98026F00268",
+        "new_primary_peer_awards": 2,
+        "refreshed_target_awards": 1,
+        "original_order_clins_acquired": false,
+        "qualified_price_pairs": 0,
+        "actual_target_unit_price": null,
+        "next_records": [
+          "Signed target order75N98026F00268 CLIN schedule and awarded quoteRFQ1821947",
+          "Official original NIH-OD-SS-26-005413 and an explicit link or exclusion to the target award",
+          "Original VA36C25926Q0258 RFQ and36C25926P0313 award line prices",
+          "Original Stryker75N98026F00301 lines and any link toNOI-OD-26-007444",
+          "Dated FSS exact-model price rows, applicable options/services and actual net paid/credit records before loss analysis"
+        ],
+        "current_disposition": "More precise buyer/seller comparison paths; no qualified mismatch or fraud finding"
+      }
+    },
+    {
+      "id": "TL-20261102-DEFIB-COMPARISON-BOUNDARY",
+      "type": "comparison_gate",
+      "title": "Secondary requirement quantities are not verified awarded quantities",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S06",
+        "TL-20261102-SRC-DEFIB-DF-S07",
+        "TL-20261102-SRC-DEFIB-DF-S08",
+        "TL-20261102-SRC-DEFIB-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "evidence_kind": "Secondary discovery pointers, not original awarded line evidence",
+        "requirement_pointers": [
+          {
+            "notice_id": "NIH-OD-SS-26-005413",
+            "notice_type": "sources_sought",
+            "reported_posted_date": "2026-06-08",
+            "reported_buyer": "NIH Clinical Center",
+            "reported_low_configuration_quantity": 36,
+            "reported_low_configuration_part_literal": "70335000046",
+            "reported_high_configuration_quantity": 13,
+            "reported_high_configuration_part_literal": "70335000035",
+            "reported_related_scope": [
+              "accessories",
+              "test instruments",
+              "training",
+              "trade-in/promotional terms"
+            ],
+            "explicit_target_award_join": false,
+            "evidence_kind": "secondary_requirement_pointer",
+            "access_scope": "Public secondary reproduction or summary; original notice attachment not acquired",
+            "original_requirement_content_verified": false,
+            "requirement_content_as_awarded_verified": false
+          },
+          {
+            "solicitation": "36C25926Q0258",
+            "reported_quantity": 3,
+            "reported_model": "LIFEPAK35",
+            "reported_part_literals": [
+              "70335-00046",
+              "41335-000001"
+            ],
+            "reported_accessory_scope": "AC power adapters",
+            "source_link": "https://sam.gov/opp/5570d7c59686487e850cf42aac3c5ba1/view",
+            "evidence_kind": "secondary_requirement_pointer",
+            "access_scope": "Public secondary reproduction or summary; original notice attachment not acquired",
+            "original_requirement_content_verified": false,
+            "requirement_content_as_awarded_verified": false,
+            "official_award_to_solicitation_id_link": true
+          },
+          {
+            "notice_id": "NOI-OD-26-007444",
+            "reported_posted_date": "2026-07-30",
+            "reported_quantity": 2,
+            "reported_model": "LIFEPAK35highconfiguration",
+            "reported_intended_supplier": "Stryker Sales, LLC",
+            "reported_purpose": "Clinical Center PICU",
+            "explicit_award_join": false,
+            "evidence_kind": "secondary_requirement_pointer",
+            "access_scope": "Public secondary reproduction or summary; original notice attachment not acquired",
+            "original_requirement_content_verified": false,
+            "requirement_content_as_awarded_verified": false
+          }
+        ],
+        "target_49_units_join_status": "unverified",
+        "target_total_divided_by_49_permitted": false,
+        "peer_totals_divided_by_pointer_quantities_permitted": false,
+        "blocked_reasons": [
+          "No target signed order CLINs/model/quantity/accessory bundle",
+          "NIH June sources-sought has no verified join to target award",
+          "No original peer line prices or complete contemporaneous terms",
+          "Zero-padding differences in secondary part numbers unresolved",
+          "Posted obligation totals do not identify paid cash or actual supplier costs"
+        ],
+        "qualified_price_pairs": 0,
+        "price_premium": null,
+        "recoverable_loss": null,
+        "benefit_evidence": null
+      }
+    },
+    {
+      "id": "TL-20261102-DERRY",
+      "type": "organization",
+      "title": "Derry Enterprises — historically reported acquirer of Field",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-FIELD"
+      ],
+      "properties": {
+        "visibility": "public",
+        "identity_scope": "Named in Field's issuer announcement; current beneficial ownership not established"
+      }
+    },
+    {
+      "id": "TL-20261102-DLA-OKLAHOMA",
+      "type": "government_office_observation",
+      "title": "DLA Oklahoma City — recorded awarding office",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-SPETA618P0906",
+        "TL-20261102-SRC-SPECIAL-SPETA618P1329"
+      ],
+      "properties": {
+        "visibility": "public",
+        "role": "Awarding office in two acquired official 2018 summaries",
+        "actual_payment_verified": false
+      }
+    },
+    {
+      "id": "TL-20261102-FIELD",
+      "type": "organization",
+      "title": "Field Fastener — acquisition announcement issuer",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-FIELD"
+      ],
+      "properties": {
+        "visibility": "public",
+        "identity_scope": "Company-issued name and website; no independent registration key acquired"
+      }
+    },
+    {
+      "id": "TL-20261102-FREEDOM",
+      "type": "reported_business_recipient",
+      "title": "Freedom Military Supply and Service Company — two official 2018 award recipients",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-SPETA618P0906",
+        "TL-20261102-SRC-SPECIAL-SPETA618P1329"
+      ],
+      "properties": {
+        "visibility": "public",
+        "uei": "PXBXKS1W38L3",
+        "upstream_supplier": null,
+        "cash_transfers_verified": false,
+        "beneficial_owner_established": false
+      }
+    },
+    {
+      "id": "TL-20261102-MUNICIPAL-QUOTE-PATTERN",
+      "type": "analytical_result",
+      "title": "Three accessory quote pairs share a 7:6 ratio; pricing basis remains unresolved",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "same_printed_accessory_skus": true,
+        "manufacturer_identity_corroborated": true,
+        "unit_quote_ratio_fairview_to_cedar": "7/6",
+        "percentage_higher_using_cedar_denominator": "50/3",
+        "percentage_lower_using_fairview_denominator": "100/7",
+        "temporal_gap_days": 405,
+        "verified_paid_purchasing_events": 0,
+        "fully_qualified_overpricing_comparators": 0,
+        "same_scope_price_premium": null,
+        "actual_overpayment": null,
+        "benefit": null,
+        "fraud": null,
+        "restrictions": [
+          "Different dates and quantities",
+          "Different packages and credit/service allocation",
+          "EMS+finance versus2025pricing schedule",
+          "No verified signedorder invoice or cash",
+          "Main device SKU042 differs043",
+          "No authenticated NIH order line join"
+        ],
+        "fairview_main_device_sku": "70335-000042",
+        "cedar_main_device_sku": "70335-000043",
+        "different_main_device_skus_not_compared": true,
+        "quote_totals_not_used_as_device_unit_price": true,
+        "recurring_concealed_markup_established": false,
+        "next_records": [
+          "Accepted orders and net invoices for quotes11063850 and11244904",
+          "Applicable2025/2026 price and discount schedules and bundle pricing rules",
+          "Exact NIH75N98026F00268 CLINs and effective TrillaMed schedule"
+        ]
+      }
+    },
+    {
+      "id": "TL-20261102-QUOTE-11063850",
+      "type": "market_product_observation",
+      "title": "Fairview Park Fire Department: Stryker quotation 11063850",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "buyer": "Fairview Park Fire Department",
+        "state": "Ohio",
+        "seller_as_printed": "Stryker Sales, LLC",
+        "quote": "11063850",
+        "quote_date": "2025-03-07",
+        "expiration_date": "2025-06-05",
+        "contract_start": "2025-02-06",
+        "contract_end": "2026-02-05",
+        "printed_price_validity": "30 days",
+        "price_schedule_label": "2025 pricing schedule applied",
+        "record_kind": "quotation in meeting agenda; acceptance and cash unverified",
+        "base_model": "70335-000042",
+        "base_qty": 2,
+        "base_unit_usd": "45232.00",
+        "quote_total_usd": "95252.75",
+        "trade_in_credit_usd": "-7000.00",
+        "freight_usd": "745.55",
+        "separate_modem_line_usd": "2100.00",
+        "zero_tax": true,
+        "original_pdf_physical_pages": [
+          104,
+          105
+        ],
+        "source_state": "Quoted terms in a public government meeting packet",
+        "accepted_order_verified": false,
+        "invoice_verified": false,
+        "paid_cash_verified": false,
+        "quoted_seller_name_is_not_verified_money_flow": true,
+        "actual_federal_target_order_join": false
+      }
+    },
+    {
+      "id": "TL-20261102-QUOTE-11244904",
+      "type": "market_product_observation",
+      "title": "Cedar Lake Fire Department: Stryker quotation 11244904",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "buyer": "Cedar Lake Fire Department",
+        "state": "Indiana",
+        "seller_brand_as_printed": "Stryker",
+        "seller_legal_entity_independently_resolved": false,
+        "quote": "11244904",
+        "quote_date": "2026-04-16",
+        "expiration_date": "2026-07-15",
+        "printed_price_validity": "30 days",
+        "record_kind": "EMS+ finance quotation in official accessible HTML; acceptance and cash unverified",
+        "base_model": "70335-000043",
+        "base_qty": 3,
+        "base_unit_usd": "44620.00",
+        "quote_total_usd": "436071.64",
+        "scope": "Mixed EMS equipment, ProCare, data, trade-in credits and freight; not a three-defibrillator price denominator",
+        "specific_accessory_discount_schedule_acquired": false,
+        "source_state": "Quoted terms in a public government meeting packet",
+        "accepted_order_verified": false,
+        "invoice_verified": false,
+        "paid_cash_verified": false,
+        "quoted_seller_name_is_not_verified_money_flow": true,
+        "actual_federal_target_order_join": false
+      }
+    },
+    {
+      "id": "TL-20261102-QUOTE-PAIR-11140-000102",
+      "type": "comparison_gate",
+      "title": "LIFEPAK FLEX charger: same printed SKU, different quoted unit prices",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+        "TL-20261102-SRC-MUNICIPAL-MUN-S03",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "sku": "11140-000102",
+        "item": "LIFEPAK FLEX charger",
+        "fairview_qty": 1,
+        "fairview_unit_usd": "2100.00",
+        "fairview_line_usd": "2100.00",
+        "cedar_qty": 2,
+        "cedar_unit_usd": "1800.00",
+        "cedar_line_usd": "3600.00",
+        "same_printed_sku": true,
+        "manufacturer_identity_corroborated": true,
+        "observation_basis": "Two quoted unit prices; not verified actual paid prices",
+        "price_ratio_fairview_to_cedar": "7/6",
+        "fully_matched_overpricing_comparator": false,
+        "applicable_quantity_date_and_bundle_terms_match": "unverified",
+        "federal_target_order_line_join": "unverified",
+        "price_excess": null,
+        "supplier_cost": null,
+        "paid_loss": null,
+        "buyer_benefit": null
+      }
+    },
+    {
+      "id": "TL-20261102-QUOTE-PAIR-11140-000131",
+      "type": "comparison_gate",
+      "title": "North America hospital-grade power cord: same printed SKU, different quoted unit prices",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+        "TL-20261102-SRC-MUNICIPAL-MUN-S03",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "sku": "11140-000131",
+        "item": "North America hospital-grade power cord",
+        "fairview_qty": 1,
+        "fairview_unit_usd": "75.60",
+        "fairview_line_usd": "75.60",
+        "cedar_qty": 2,
+        "cedar_unit_usd": "64.80",
+        "cedar_line_usd": "129.60",
+        "same_printed_sku": true,
+        "manufacturer_identity_corroborated": true,
+        "observation_basis": "Two quoted unit prices; not verified actual paid prices",
+        "price_ratio_fairview_to_cedar": "7/6",
+        "fully_matched_overpricing_comparator": false,
+        "applicable_quantity_date_and_bundle_terms_match": "unverified",
+        "federal_target_order_line_join": "unverified",
+        "price_excess": null,
+        "supplier_cost": null,
+        "paid_loss": null,
+        "buyer_benefit": null
+      }
+    },
+    {
+      "id": "TL-20261102-QUOTE-PAIR-11335-000001",
+      "type": "comparison_gate",
+      "title": "LIFEPAK FLEX battery: same printed SKU, different quoted unit prices",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+        "TL-20261102-SRC-MUNICIPAL-MUN-S03",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "sku": "11335-000001",
+        "item": "LIFEPAK FLEX battery",
+        "fairview_qty": 2,
+        "fairview_unit_usd": "700.00",
+        "fairview_line_usd": "1400.00",
+        "cedar_qty": 3,
+        "cedar_unit_usd": "600.00",
+        "cedar_line_usd": "1800.00",
+        "same_printed_sku": true,
+        "manufacturer_identity_corroborated": true,
+        "observation_basis": "Two quoted unit prices; not verified actual paid prices",
+        "price_ratio_fairview_to_cedar": "7/6",
+        "fully_matched_overpricing_comparator": false,
+        "applicable_quantity_date_and_bundle_terms_match": "unverified",
+        "federal_target_order_line_join": "unverified",
+        "price_excess": null,
+        "supplier_cost": null,
+        "paid_loss": null,
+        "buyer_benefit": null
+      }
+    },
+    {
+      "id": "TL-20261102-SPECIAL",
+      "type": "research_collection",
+      "title": "Specialty bolt: two historical award identities with unverified item-price joins",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "target_nsn": "5306004457358",
+        "target_part": "39-8820-501",
+        "qualified_comparators": 0,
+        "actual_payment_verified": false,
+        "next_records": [
+          "Original 2018 SPETA618P1329 and SPETA618P0906 CLINs with NSN, condition, source and terms",
+          "Accessible exact-NSN historical RFQ with purchase-history rows and original award terms",
+          "Current SPE4A626Q0688 actual quotes and price-reasonableness record",
+          "Dealer supplier invoice, credits and accepted-delivery/payment records when available"
+        ],
+        "comparison_disposition": "No newly qualified price comparator. Secondary 2018 price rows remain pointers despite exact aggregate obligation reconciliation."
+      }
+    },
+    {
+      "id": "TL-20261102-SPECIAL-APPROVED-SOURCES",
+      "type": "contract_term_observation",
+      "title": "Original specialty-bolt order lists eight approved source CAGEs and an intended SPS source",
+      "status": "documented_fact",
+      "source_ids": [
+        "FPP-TP-S-ORDER",
+        "TL-20261102-SRC-SPECIAL-APPROVED-SOURCES",
+        "TL-20261102-SRC-SPECIAL-APPROVED-SOURCES-CONTINUED"
+      ],
+      "properties": {
+        "visibility": "public",
+        "part": "39-8820-501",
+        "approved_source_entries": [
+          {
+            "cage": "06950",
+            "source_name": "HOWMET GLOBAL FASTENING SYSTEMS INC"
+          },
+          {
+            "cage": "17446",
+            "source_name": "HUCK INTERNATIONAL, INC"
+          },
+          {
+            "cage": "27624",
+            "source_name": "SPS TECHNOLOGIES LLC"
+          },
+          {
+            "cage": "56878",
+            "source_name": "SPS TECHNOLOGIES, LLC"
+          },
+          {
+            "cage": "81205",
+            "source_name": "THE BOEING COMPANY"
+          },
+          {
+            "cage": "82918",
+            "source_name": "THE BOEING COMPANY"
+          },
+          {
+            "cage": "0E0Z8",
+            "source_name": "AEROSPACE MANUFACTURING CORPORATION"
+          },
+          {
+            "cage": "0HDW7",
+            "source_name": "HUCK INTERNATIONAL, INC."
+          }
+        ],
+        "intended_manufacturer_cage": "27624",
+        "dealer_cage": "745V4",
+        "scope": "Contract-designated dealer and intended source, not evidence of actual delivery, payment or eight bidders.",
+        "approved_sources_are_actual_bidders": false,
+        "actual_origin_delivery_or_payment_verified": false
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-COMMON-N2-CB-S-CAPABILITY",
+      "type": "source",
+      "title": "Suburban Bolt company capability statement",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://www.suburbanbolt.com/hubfs/Website/Defense/Suburban%20Bolt%20Capabilities%20Statement%2010-15-2026.pdf",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": false,
+        "publisher": "Suburban Bolt and Supply",
+        "source_class": null,
+        "locator": "Page1 CAGE,UEI,CoreCompetencies,Differentiators",
+        "retrieval_scope": "issuerPDFread",
+        "snapshot_scope": "Paraphrasedselectedobservations and locators; originalbodiesnotpublished",
+        "source_limitations": "Companyidentityanddescribedservices; filenameversionnotverifiedpublicationdate",
+        "original_source_bytes_archived": false
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-COMMON-N2-CB-S-CATALOG",
+      "type": "source",
+      "title": "Suburban Bolt current grade-8 product advertisement",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://shop.suburbanbolt.com/category/psearch/18?webdesc=grade-8",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": false,
+        "publisher": "Suburban Bolt and Supply",
+        "source_class": null,
+        "locator": "SKU A0060240048; webextractionlines10995–11010",
+        "retrieval_scope": "sellercategorypageread",
+        "snapshot_scope": "Paraphrasedselectedobservations and locators; originalbodiesnotpublished",
+        "source_limitations": "Currentcatalogadvertisement, not invoice or qualifiedcomparison",
+        "original_source_bytes_archived": false
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-COMMON-N2-CB-S-DEFENSE",
+      "type": "source",
+      "title": "Suburban Bolt's public defence-supply description",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://www.suburbanbolt.com/military-fasteners",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": false,
+        "publisher": "Suburban Bolt and Supply",
+        "source_class": null,
+        "locator": "Sourcingandcertificationsections,lines43–52,89–103",
+        "retrieval_scope": "issuerpageopened",
+        "snapshot_scope": "Paraphrasedselectedobservations and locators; originalbodiesnotpublished",
+        "source_limitations": "Genericserviceoffering, not targetorderprovenance",
+        "original_source_bytes_archived": false
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-COMMON-N2-CB-S-FIELD",
+      "type": "source",
+      "title": "Field Fastener's Cascade acquisition announcement",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://www.fieldfastener.com/blog/field-acquires-cascade-nut-and-bolt-inc",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": false,
+        "publisher": "Field Fastener",
+        "source_class": null,
+        "locator": "Announcementparagraph1; AboutFieldparagraph",
+        "retrieval_scope": "issuer_page_opened",
+        "snapshot_scope": "Paraphrasedselectedobservations and locators; originalbodiesnotpublished",
+        "source_limitations": "Issuerreportedacquisition and historical parentstatement, no directownershipfiling",
+        "original_source_bytes_archived": false
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-COMMON-N2-CB-S-QSL",
+      "type": "source",
+      "title": "Supplier-hosted DLA qualified-distributor letter",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://www.suburbanbolt.com/images/pdf/Approval%20-%20ReApp%20Suburban%20Bolt%20and%20Supply%207W108.pdf",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": false,
+        "publisher": "DLAletter hostedbySuburbanBolt",
+        "source_class": null,
+        "locator": "Singlepageletter dated26July2022,approvalandexpirationparagraphs",
+        "retrieval_scope": "web-tool historical PDF extraction; separate direct GET returned404",
+        "snapshot_scope": "Paraphrasedselectedobservations and locators; originalbodiesnotpublished",
+        "source_limitations": "Historical letter text consulted via web service; no fresh original PDF acquired. Not current qualification proof.",
+        "original_source_bytes_archived": false
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-COMMON-PACKET",
+      "type": "source",
+      "title": "Common-bolt follow-up observations",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://github.com/charlie1906clark-del/pipemind-ai",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": true,
+        "source_origin": "locally_authored_repository_artifact",
+        "snapshot_scope": "Exact retained local analysis or review receipt; not original webpage bytes",
+        "network_retrieval_inferred": false,
+        "snapshot_path": "investigations/three-price-leads-2026-11-02/common-bolt/observations.json",
+        "content_sha256": "ee1ef0a5bb438822151d948be5889557fea3d5632cbc4a851b17de0ff5fd0c62"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-DEFIB-DF-S01",
+      "type": "source",
+      "title": "Defibrillator follow-up source: DF-S01",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_75N98026F00268_7529_36F79720D0041_3600/",
+        "accessed_at": "2026-11-02T12:15:16.316444+00:00",
+        "source_bytes_archived": true,
+        "publisher": null,
+        "source_class": "official_award_api",
+        "locator": "piid/date_signed/total_obligation/recipient/parent_award/latest_transaction_contract_data",
+        "retrieval_scope": null,
+        "snapshot_scope": "selected public business-award fields, reformatted; not original response bytes",
+        "source_limitations": null,
+        "original_source_bytes_archived": false,
+        "snapshot_path": "investigations/three-price-leads-2026-11-02/defibrillator/award-capture/detail-75N98026F00268.json",
+        "content_sha256": "533fd57d983ca645a533502f48df537134ba6bad969a3dbcf063a7c03ea9e2e2"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-DEFIB-DF-S02",
+      "type": "source",
+      "title": "Defibrillator follow-up source: DF-S02",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_75N98026F00301_7529_36F79721D0021_3600/",
+        "accessed_at": "2026-11-02T12:15:21.690017+00:00",
+        "source_bytes_archived": true,
+        "publisher": null,
+        "source_class": "official_award_api",
+        "locator": "piid/date_signed/total_obligation/recipient/parent_award/latest_transaction_contract_data",
+        "retrieval_scope": null,
+        "snapshot_scope": "selected public business-award fields, reformatted; not original response bytes",
+        "source_limitations": null,
+        "original_source_bytes_archived": false,
+        "snapshot_path": "investigations/three-price-leads-2026-11-02/defibrillator/award-capture/detail-75N98026F00301.json",
+        "content_sha256": "9b5afbe904b8d660bafcfbe5148f3888f6d1c33b7fb482ffed23d043981e278c"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-DEFIB-DF-S03",
+      "type": "source",
+      "title": "Defibrillator follow-up source: DF-S03",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_36C25926P0313_3600_-NONE-_-NONE-/",
+        "accessed_at": "2026-11-02T12:15:25.598542+00:00",
+        "source_bytes_archived": true,
+        "publisher": null,
+        "source_class": "official_award_api",
+        "locator": "piid/date_signed/total_obligation/recipient/parent_award/latest_transaction_contract_data",
+        "retrieval_scope": null,
+        "snapshot_scope": "selected public business-award fields, reformatted; not original response bytes",
+        "source_limitations": null,
+        "original_source_bytes_archived": false,
+        "snapshot_path": "investigations/three-price-leads-2026-11-02/defibrillator/award-capture/detail-36C25926P0313.json",
+        "content_sha256": "e1b52dae998a0cff447a61c7eae61be747ccd98cde5cad1df335fa0702b968e3"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-DEFIB-DF-S04",
+      "type": "source",
+      "title": "Defibrillator follow-up source: DF-S04",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://www.gsaadvantage.gov/ref_text/36F79720D0041/1124H2.3WSHBQ_36F79720D0041_TRILLAMEDFSSPRICELIST5152026.PDF",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": true,
+        "publisher": null,
+        "source_class": "government_hosted_contractor_schedule",
+        "locator": "turn308view0 lines8-10,57-105; turn332view0 lines242-251",
+        "retrieval_scope": null,
+        "snapshot_scope": "Selected factual transcription/paraphrase, not original source body",
+        "source_limitations": null,
+        "original_source_bytes_archived": false,
+        "snapshot_path": "investigations/three-price-leads-2026-11-02/defibrillator/selected/web-observations.json",
+        "content_sha256": "10d0ea4764d9df04ad9ca5e26e9c5ae4f0b160d17e591995351aec4098defb73"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-DEFIB-DF-S05",
+      "type": "source",
+      "title": "Defibrillator follow-up source: DF-S05",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://www.trillamed.com/wp-content/uploads/2026/01/Capability-Statement-TrillaMed-01212026.pdf",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": true,
+        "publisher": null,
+        "source_class": "supplier_self_description",
+        "locator": "turn308view1 lines2-12,26-35,144-159",
+        "retrieval_scope": null,
+        "snapshot_scope": "Selected factual transcription/paraphrase, not original source body",
+        "source_limitations": null,
+        "original_source_bytes_archived": false,
+        "snapshot_path": "investigations/three-price-leads-2026-11-02/defibrillator/selected/web-observations.json",
+        "content_sha256": "10d0ea4764d9df04ad9ca5e26e9c5ae4f0b160d17e591995351aec4098defb73"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-DEFIB-DF-S06",
+      "type": "source",
+      "title": "Defibrillator follow-up source: DF-S06",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://app.govly.com/public/opportunities/16672093",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": true,
+        "publisher": null,
+        "source_class": "secondary_notice_reproduction_unverified_against_primary",
+        "locator": "turn316view0 lines32-56",
+        "retrieval_scope": null,
+        "snapshot_scope": "Selected factual transcription/paraphrase, not original source body",
+        "source_limitations": null,
+        "original_source_bytes_archived": false,
+        "snapshot_path": "investigations/three-price-leads-2026-11-02/defibrillator/selected/web-observations.json",
+        "content_sha256": "10d0ea4764d9df04ad9ca5e26e9c5ae4f0b160d17e591995351aec4098defb73"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-DEFIB-DF-S07",
+      "type": "source",
+      "title": "Defibrillator follow-up source: DF-S07",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://www.highergov.com/contract-opportunity/6515-36c25926q0258-request-for-quote-on-lifepak-36c25926q0258-k-c5ba1/",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": true,
+        "publisher": null,
+        "source_class": "secondary_notice_summary",
+        "locator": "turn314view0 lines89-110; turn316view2 lines140-142",
+        "retrieval_scope": null,
+        "snapshot_scope": "Selected factual transcription/paraphrase, not original source body",
+        "source_limitations": null,
+        "original_source_bytes_archived": false,
+        "snapshot_path": "investigations/three-price-leads-2026-11-02/defibrillator/selected/web-observations.json",
+        "content_sha256": "10d0ea4764d9df04ad9ca5e26e9c5ae4f0b160d17e591995351aec4098defb73"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-DEFIB-DF-S08",
+      "type": "source",
+      "title": "Defibrillator follow-up source: DF-S08",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://www.cleat.ai/government/contracts/notice-of-intent-to-sole-source-stryker-sales-llc-lifepak-35-defibrillators-high-configuration-21g2",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": true,
+        "publisher": null,
+        "source_class": "secondary_notice_reproduction",
+        "locator": "turn314view2 lines168-184",
+        "retrieval_scope": null,
+        "snapshot_scope": "Selected factual transcription/paraphrase, not original source body",
+        "source_limitations": null,
+        "original_source_bytes_archived": false,
+        "snapshot_path": "investigations/three-price-leads-2026-11-02/defibrillator/selected/web-observations.json",
+        "content_sha256": "10d0ea4764d9df04ad9ca5e26e9c5ae4f0b160d17e591995351aec4098defb73"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-DEFIB-PACKET",
+      "type": "source",
+      "title": "Defibrillator follow-up observations",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://github.com/charlie1906clark-del/pipemind-ai",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": true,
+        "source_origin": "locally_authored_repository_artifact",
+        "snapshot_scope": "Exact retained local analysis or review receipt; not original webpage bytes",
+        "network_retrieval_inferred": false,
+        "snapshot_path": "investigations/three-price-leads-2026-11-02/defibrillator/observations.json",
+        "content_sha256": "2d71d1a46cafee7ce4fca3faa2ef32ddb37cc53ec3111917b928646e2f89b39f"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+      "type": "source",
+      "title": "Fairview Park public agenda and Stryker quotation11063850",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://www.fairviewparkohio.gov/AgendaCenter/ViewFile/ArchivedAgenda/_05192025-318",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": true,
+        "publisher": "City of Fairview Park",
+        "source_kind": "government-hosted seller quotation",
+        "source_event_date": "2025-03-07",
+        "locator": "PhysicalPDFpages104–105; accessorylines2–4page104",
+        "snapshot_scope": "Rendered crop physicalpage104 rectangle[45,448,582,545]scale2; not fullPDF",
+        "original_body_sha256": "3d213de14532c8f1925ddb56f5bd035e43c0b0d945ddea09c8f7bd59ed25d7ac",
+        "original_source_bytes_archived": false,
+        "archived_selection_covers_entire_source": false,
+        "scope": "Quoted prices; no verified signedacceptance/payment",
+        "snapshot_path": "investigations/three-price-leads-2026-11-02/municipal-benchmarks/selected/fairview-quote-accessory-table.png",
+        "content_sha256": "db14d2987b86099c3829b856dfb5d395b95e52b990e74a7add15ce5fa1b9744b"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+      "type": "source",
+      "title": "Cedar Lake official accessible packet and quote11244904",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://cedarlakein.gov/Documents/Agenda_Minutes/Town_Council/2026/2026-04-21_Town_Council_Packet.html",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": true,
+        "publisher": "Town of Cedar Lake",
+        "source_kind": "government-owned accessibleHTML conversion",
+        "source_event_date": "2026-04-16",
+        "locator": "Stryker EMS+Finance Quote section equipmentlines11–13",
+        "snapshot_scope": "Three HTML table rows stripped totext, entitiesdecoded, whitespacecollapsed, cellsjoined; not wholeHTML or originalPDF",
+        "original_body_sha256": "603ce17cdf9838c82d74a33ecc2d79fdfdebf9047e173c7a12125f34bcae9c8d",
+        "original_source_bytes_archived": false,
+        "archived_selection_covers_entire_source": false,
+        "scope": "Quoted prices; originalunderlyingPDF notacquired; signedorder/paymentunverified",
+        "snapshot_path": "investigations/three-price-leads-2026-11-02/municipal-benchmarks/selected/cedar-accessory-rows.txt",
+        "content_sha256": "175130365f2dc44676f1cb0a475f1e862b8b73e61463cb751e1160a56701fd9d"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-MUNICIPAL-MUN-S03",
+      "type": "source",
+      "title": "Stryker LIFEPAK35 accessory guide",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://www.stryker.com/content/dam/stryker/ems/resources/accessory-catalogs/LIFEPAK%2035%20Accessory%20Catalogue.pdf",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": false,
+        "publisher": "Stryker",
+        "source_kind": "manufacturer publication",
+        "source_event_date": null,
+        "locator": "Power options section",
+        "snapshot_scope": null,
+        "original_body_sha256": null,
+        "original_source_bytes_archived": false,
+        "archived_selection_covers_entire_source": false,
+        "scope": "ThreeSKUidentities; chargerexcludescord; no price"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-MUNICIPAL-PACKET",
+      "type": "source",
+      "title": "Municipal quotation selections and comparison boundaries",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://github.com/charlie1906clark-del/pipemind-ai",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": true,
+        "source_origin": "locally_authored_repository_artifact",
+        "snapshot_scope": "Exact retained local analysis or review receipt; not original webpage bytes",
+        "network_retrieval_inferred": false,
+        "snapshot_path": "investigations/three-price-leads-2026-11-02/municipal-benchmarks/observations.json",
+        "content_sha256": "967a689008dcd179210332392b6ac68f6599d2b33385ae2d1e84d8fae209273c"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-REVIEW",
+      "type": "source",
+      "title": "Independent three-lead evidence review receipt",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://github.com/charlie1906clark-del/pipemind-ai",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": true,
+        "source_origin": "locally_authored_repository_artifact",
+        "snapshot_scope": "Exact retained local analysis or review receipt; not original webpage bytes",
+        "network_retrieval_inferred": false,
+        "snapshot_path": "investigations/three-price-leads-2026-11-02/review/review.json",
+        "content_sha256": "604449f9656d9d722113b4bfd1d2f5c935a9602ae7e64c0c89177132b7e9ee5e"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-SPECIAL-APPROVED-SOURCES",
+      "type": "source",
+      "title": "Retained original specialty-bolt approved-source page",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://dibbs2.bsm.dla.mil/Downloads/Awards/09JUL26/SPE4A626PW775.PDF",
+        "accessed_at": "2026-10-30",
+        "source_bytes_archived": true,
+        "revalidated_at": "2026-11-02",
+        "retrieval_scope": "Local reinspection; no new original-document request",
+        "snapshot_scope": "Selected original order page 3 text; not the entire PDF",
+        "original_source_bytes_archived": false,
+        "snapshot_path": "investigations/federal-price-pilot-2026-10-30/selected/dla-award-page3.txt",
+        "content_sha256": "ea890b6d25f7ff983162d71de16b265ba4fa88ea9c627b673d7e41ae99e95beb"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-SPECIAL-APPROVED-SOURCES-CONTINUED",
+      "type": "source",
+      "title": "Retained original specialty-bolt approved-source continuation page",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://dibbs2.bsm.dla.mil/Downloads/Awards/09JUL26/SPE4A626PW775.PDF",
+        "accessed_at": "2026-10-30",
+        "source_bytes_archived": true,
+        "revalidated_at": "2026-11-02",
+        "retrieval_scope": "Local reinspection; no new original-document request",
+        "snapshot_scope": "Selected original order page 4 text with seven continued approved source entries; not the entire PDF",
+        "original_source_bytes_archived": false,
+        "snapshot_path": "investigations/federal-price-pilot-2026-10-30/selected/dla-award-page4.txt",
+        "content_sha256": "2a4198fba2fed895b47fa557d763af8beb819f915b8ed875fd849ea2e6500d9b"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-SPECIAL-PACKET",
+      "type": "source",
+      "title": "Specialty-bolt follow-up observations",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://github.com/charlie1906clark-del/pipemind-ai",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": true,
+        "source_origin": "locally_authored_repository_artifact",
+        "snapshot_scope": "Exact retained local analysis or review receipt; not original webpage bytes",
+        "network_retrieval_inferred": false,
+        "snapshot_path": "investigations/three-price-leads-2026-11-02/special-bolt/observations.json",
+        "content_sha256": "8215f800171d170c3cf94992333c3367cea736ee6c9bac7d3836738d62b44783"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-SPECIAL-SPETA618P0906",
+      "type": "source",
+      "title": "USAspending exact award SPETA618P0906",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_SPETA618P0906_9700_-NONE-_-NONE-/",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": true,
+        "publisher": null,
+        "source_class": "official_award_detail",
+        "locator": "piid; date_signed; total_obligation; total_outlay; recipient; awarding_agency; latest_transaction_contract_data",
+        "retrieval_scope": "official_award_detail",
+        "snapshot_scope": "Selected reformatted public business-award fields; original wire bytes hashed in acquisition manifest but not archived",
+        "source_limitations": "No item-level NSN, purchased quantity or unit price in selected API fields",
+        "original_source_bytes_archived": false,
+        "snapshot_path": "investigations/three-price-leads-2026-11-02/special-bolt/acquisition/api-SPETA618P0906.json",
+        "content_sha256": "2ae0649cc938ee0e0b0a609c4f168b2723d9f9334001ab0a2ce2fff627caefab"
+      }
+    },
+    {
+      "id": "TL-20261102-SRC-SPECIAL-SPETA618P1329",
+      "type": "source",
+      "title": "USAspending exact award SPETA618P1329",
+      "status": "source",
+      "source_ids": [],
+      "properties": {
+        "visibility": "public",
+        "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_SPETA618P1329_9700_-NONE-_-NONE-/",
+        "accessed_at": "2026-11-02",
+        "source_bytes_archived": true,
+        "publisher": null,
+        "source_class": "official_award_detail",
+        "locator": "piid; date_signed; total_obligation; total_outlay; recipient; awarding_agency; latest_transaction_contract_data",
+        "retrieval_scope": "official_award_detail",
+        "snapshot_scope": "Selected reformatted public business-award fields; original wire bytes hashed in acquisition manifest but not archived",
+        "source_limitations": "No item-level NSN, purchased quantity or unit price in selected API fields",
+        "original_source_bytes_archived": false,
+        "snapshot_path": "investigations/three-price-leads-2026-11-02/special-bolt/acquisition/api-SPETA618P1329.json",
+        "content_sha256": "1d8ecea1165cbbe0f7dc1fd52a3252d1ea7988185edec55b825971051086e5b0"
+      }
+    },
+    {
+      "id": "TL-20261102-STRYKER-CORPORATION",
+      "type": "source_reported_parent_reference",
+      "title": "Stryker Corporation — award-reported parent",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S02"
+      ],
+      "properties": {
+        "visibility": "public",
+        "uei": "LUKNHKAUQG65",
+        "beneficial_ownership_verified": false,
+        "source_scope": "Reported parent on this official award summary"
+      }
+    },
+    {
+      "id": "TL-20261102-STRYKER-OEM-LABEL",
+      "type": "organization_identifier_reference",
+      "title": "Stryker — OEM name in TrillaMed capability statement",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S05"
+      ],
+      "properties": {
+        "visibility": "public",
+        "exact_legal_entity_id_not_supplied_by_statement": true,
+        "current_transaction_specific_supplier_not_established": true
+      }
+    },
+    {
+      "id": "TL-20261102-STRYKER-SALES",
+      "type": "reported_business_recipient",
+      "title": "Stryker Sales, LLC — NIH award recipient",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S02"
+      ],
+      "properties": {
+        "visibility": "public",
+        "uei": "UJPNLN1M18B3",
+        "source_scope": "Official award recipient field",
+        "actual_cash_receipt_verified": false
+      }
+    },
+    {
+      "id": "TL-20261102-SUBURBAN-OFFER-REJECTED",
+      "type": "excluded_price_comparator",
+      "title": "Suburban's plain-finish advertisement is not a qualified government comparator",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-CATALOG"
+      ],
+      "properties": {
+        "visibility": "public",
+        "seller": "Suburban Bolt and Supply Co.",
+        "sku": "A0060240048",
+        "description": "3/8-24 × 3/4 hex-head cap screw, Grade 8 steel, plain finish",
+        "advertised_unit": "EA",
+        "advertised_unit_price": "0.49480",
+        "currency": "USD inferred from US merchant dollar symbol",
+        "observed_on": "2026-11-02",
+        "availability_quantity": null,
+        "pack_quantity": null,
+        "government_nsn_equivalence": "unverified",
+        "comparison_status": "rejected_as_a_qualified_benchmark",
+        "reasons": [
+          "Plain finish differs from the zinc-yellow provisional commercial description already researched.",
+          "Authoritative NSN technical bridge remains missing.",
+          "Current post-date offer does not establish historical 2025 or October 2026 price.",
+          "Available quantity, applicable quantity tier, certification, packaging, freight and accepted terms are not verified."
+        ],
+        "price_excess": null,
+        "actual_supplier_cost": null,
+        "actual_other_customer_payment": null,
+        "embedded_catalog_vendor_label": {
+          "field": "iitm_mfg",
+          "value": "ZORO",
+          "interpretation": "Unresolved catalog label, not proof of manufacturing origin or a supplier transaction."
+        }
+      }
+    },
+    {
+      "id": "TL-20261102-SUBURBAN-QUALIFICATION",
+      "type": "source_reported_qualification",
+      "title": "A 2022 letter states a qualification term covering the retained June 2025 award date",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-QSL"
+      ],
+      "properties": {
+        "visibility": "public",
+        "letter_date": "2022-07-26",
+        "cage": "7W108",
+        "approved_class": "Class 2 Threaded Fasteners, Qualified Suppliers List for Distributors",
+        "stated_expiration": "2025-07-26",
+        "historical_award_within_stated_interval": "SPE4A625V346U,2025-06-16",
+        "qualification_contingent_on_compliance": true,
+        "current_status": "unknown_from_this_letter",
+        "contract_specific_qsld_requirement_verified": false,
+        "interpretation": "Letter supports a dated qualified-distributor role. It does not establish a present lapse, all intermediate compliance, or this NSN lot origin.",
+        "direct_pdf_retrieval": "404 on separate direct GET; historical letter text consulted through web tool, no new original PDF acquired"
+      }
+    },
+    {
+      "id": "TL-20261102-SUBURBAN-SERVICES",
+      "type": "supplier_identity_record",
+      "title": "Suburban identifies itself as a distributor with certification and inventory services",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-CAPABILITY",
+        "TL-20261102-SRC-COMMON-N2-CB-S-DEFENSE"
+      ],
+      "properties": {
+        "visibility": "public",
+        "company": "Suburban Bolt and Supply Co.",
+        "cage": "7W108",
+        "uei": "JE5NG1MWNU77",
+        "capability_filename_date": "2026-10-15",
+        "publication_date_verified": false,
+        "role": "Company describes industrial distribution, stock and special-order supply, certifications and inventory services",
+        "scope": "Current issuer claims, not proof those services or a particular manufacturer supplied the2025DLAorder",
+        "claimed_specific_upstream_manufacturer_for_target_nsn": null
+      }
+    },
+    {
+      "id": "TL-20261102-TRILLAMED-SCHEDULE",
+      "type": "source_access_observation",
+      "title": "TrillaMed schedule includes product prices; no relevant defibrillator line acquired",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S04"
+      ],
+      "properties": {
+        "visibility": "public",
+        "contract": "36F79720D0041",
+        "source_scope": "Government-hosted supplier schedule",
+        "pdf_is_terms_only": false,
+        "relevant_defibrillator_line_acquired": false,
+        "dated_target_model_price_verified": false,
+        "no_benchmark_inferred_from_other_products": true
+      }
+    },
+    {
       "id": "XS-C01",
       "type": "case",
       "title": "Genoverde NSF grants and PPP",
@@ -56128,6 +57425,685 @@
       }
     },
     {
+      "id": "TL-20261102-E-08b76184a761fe34d5d3",
+      "type": "concerns_supplier_record",
+      "source": "TL-20261102-SUBURBAN-SERVICES",
+      "target": "BOLT-SUPPLIER-7W108",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-CAPABILITY",
+        "TL-20261102-SRC-COMMON-N2-CB-S-DEFENSE"
+      ],
+      "properties": {
+        "visibility": "public",
+        "government_order_supplier_cost_unknown": true
+      }
+    },
+    {
+      "id": "TL-20261102-E-09d862b2174804eef5c6",
+      "type": "includes_observation",
+      "source": "TL-20261102-DEFIB",
+      "target": "TL-20261102-DEFIB-COMPARISON-BOUNDARY",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S06",
+        "TL-20261102-SRC-DEFIB-DF-S07",
+        "TL-20261102-SRC-DEFIB-DF-S08",
+        "TL-20261102-SRC-DEFIB-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-0c095070a4cc4cb65a55",
+      "type": "adds_dated_corporate_evidence",
+      "source": "TL-20261102-CASCADE-ACQUISITION",
+      "target": "BOLT-OWNERSHIP-LIMIT",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-FIELD"
+      ],
+      "properties": {
+        "visibility": "public",
+        "prior_registry_observation_not_overwritten": true,
+        "current_beneficial_ownership_still_unverified": true
+      }
+    },
+    {
+      "id": "TL-20261102-E-0e7b0c09aced66991abc",
+      "type": "includes_observation",
+      "source": "TL-20261102-COLLECTION",
+      "target": "TL-20261102-SPECIAL",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-0f2bcf8e52f5a8809c70",
+      "type": "includes_observation",
+      "source": "TL-20261102-COMMON",
+      "target": "TL-20261102-SUBURBAN-SERVICES",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-CAPABILITY",
+        "TL-20261102-SRC-COMMON-N2-CB-S-DEFENSE"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-16b62507d50c7a62a590",
+      "type": "reported_recipient",
+      "source": "TL-20261102-AWARD-SPETA618P0906",
+      "target": "TL-20261102-FREEDOM",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-SPETA618P0906"
+      ],
+      "properties": {
+        "visibility": "public",
+        "relationship_is_cash_transfer": false
+      }
+    },
+    {
+      "id": "TL-20261102-E-1c2754808fdb189b5660",
+      "type": "examines_documented_line",
+      "source": "TL-20261102-SPECIAL",
+      "target": "FPP-LINE-SPE4A626PW775-0001",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-2502e0a8457f8341162b",
+      "type": "reported_awarding_office",
+      "source": "TL-20261102-AWARD-SPETA618P0906",
+      "target": "TL-20261102-DLA-OKLAHOMA",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-SPETA618P0906"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-268735ad05db00a64f32",
+      "type": "names_general_oem_partner",
+      "source": "FPP-UEI-GW9FLBWB5625",
+      "target": "TL-20261102-STRYKER-OEM-LABEL",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S05"
+      ],
+      "properties": {
+        "visibility": "public",
+        "source_scope": "Supplier self-description",
+        "transaction_specific": false,
+        "actual_money_transfer_verified": false
+      }
+    },
+    {
+      "id": "TL-20261102-E-2859274c3f88418bb00b",
+      "type": "adds_external_buyer_quote_context",
+      "source": "TL-20261102-DEFIB",
+      "target": "TL-20261102-QUOTE-11244904",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "qualified_target_comparator": false
+      }
+    },
+    {
+      "id": "TL-20261102-E-351dd63a08eedb715e94",
+      "type": "includes_observation",
+      "source": "TL-20261102-DEFIB",
+      "target": "TL-20261102-TRILLAMED-SCHEDULE",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S04"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-414a866e0f96c3795a40",
+      "type": "includes_observation",
+      "source": "TL-20261102-DEFIB",
+      "target": "TL-20261102-AWARD-36C25926P0313",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S03"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-41c22949602808ee4b5e",
+      "type": "includes_observation",
+      "source": "TL-20261102-DEFIB",
+      "target": "TL-20261102-MUNICIPAL-QUOTE-PATTERN",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-4518246965a6a2dcc25f",
+      "type": "reported_awarding_office",
+      "source": "TL-20261102-AWARD-SPETA618P1329",
+      "target": "TL-20261102-DLA-OKLAHOMA",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-SPETA618P1329"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-4d42f9228b266e24ecc1",
+      "type": "qualifies_existing_supplier_trace",
+      "source": "TL-20261102-SPECIAL-APPROVED-SOURCES",
+      "target": "FPP-TP-ORG-SPS",
+      "status": "documented_fact",
+      "source_ids": [
+        "FPP-TP-S-ORDER",
+        "TL-20261102-SRC-SPECIAL-APPROVED-SOURCES",
+        "TL-20261102-SRC-SPECIAL-APPROVED-SOURCES-CONTINUED"
+      ],
+      "properties": {
+        "visibility": "public",
+        "actual_money_transfer_verified": false
+      }
+    },
+    {
+      "id": "TL-20261102-E-5b9cc8bfa0de945530f0",
+      "type": "includes_observation",
+      "source": "TL-20261102-SPECIAL",
+      "target": "TL-20261102-SPECIAL-APPROVED-SOURCES",
+      "status": "documented_fact",
+      "source_ids": [
+        "FPP-TP-S-ORDER",
+        "TL-20261102-SRC-SPECIAL-APPROVED-SOURCES",
+        "TL-20261102-SRC-SPECIAL-APPROVED-SOURCES-CONTINUED"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-5ff9f5eb1eacdf4fe89e",
+      "type": "uses_quoted_line",
+      "source": "TL-20261102-QUOTE-PAIR-11335-000001",
+      "target": "TL-20261102-QUOTE-11244904",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "source_sku": "11335-000001",
+        "record_kind": "quotation"
+      }
+    },
+    {
+      "id": "TL-20261102-E-6130fe85b4b2a3fe5765",
+      "type": "reuses_prior_history",
+      "source": "TL-20261102-COMMON",
+      "target": "BOLT-TRACE-20261030",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "newly_acquired_history_rows": 0
+      }
+    },
+    {
+      "id": "TL-20261102-E-64476afb1dd7b395a899",
+      "type": "includes_observation",
+      "source": "TL-20261102-DEFIB",
+      "target": "TL-20261102-AWARD-75N98026F00301",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S02"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-6652b682a3a0fe5645bb",
+      "type": "uses_quoted_line",
+      "source": "TL-20261102-QUOTE-PAIR-11335-000001",
+      "target": "TL-20261102-QUOTE-11063850",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "source_sku": "11335-000001",
+        "record_kind": "quotation"
+      }
+    },
+    {
+      "id": "TL-20261102-E-6aae7fc9a381e1635240",
+      "type": "reported_recipient",
+      "source": "TL-20261102-AWARD-36C25926P0313",
+      "target": "FPP-UEI-GW9FLBWB5625",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S03"
+      ],
+      "properties": {
+        "visibility": "public",
+        "relationship_is_cash_transfer": false
+      }
+    },
+    {
+      "id": "TL-20261102-E-6c30f0911ba570024d18",
+      "type": "includes_observation",
+      "source": "TL-20261102-DEFIB",
+      "target": "TL-20261102-QUOTE-PAIR-11140-000131",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+        "TL-20261102-SRC-MUNICIPAL-MUN-S03",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-72ac484ff27f50bed711",
+      "type": "issuer_reports_acquisition",
+      "source": "TL-20261102-FIELD",
+      "target": "BOLT-SUPPLIER-51Y73",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-FIELD"
+      ],
+      "properties": {
+        "visibility": "public",
+        "announcement_date": "2024-09-01",
+        "identity_link_basis": "Same named Cascade business in Salem as previously verified CAGE 51Y73 / UEI US4BABY42KV8; release itself does not state CAGE or UEI.",
+        "acquisition_structure_verified": false,
+        "actual_money_transfer_verified": false
+      }
+    },
+    {
+      "id": "TL-20261102-E-748c89a79aaff649312a",
+      "type": "issuer_reports_historical_acquisition",
+      "source": "TL-20261102-DERRY",
+      "target": "TL-20261102-FIELD",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-FIELD"
+      ],
+      "properties": {
+        "visibility": "public",
+        "reported_event_year": "1990",
+        "current_control_verified": false,
+        "actual_money_transfer_verified": false
+      }
+    },
+    {
+      "id": "TL-20261102-E-760d2606742aafb27a68",
+      "type": "includes_observation",
+      "source": "TL-20261102-SPECIAL",
+      "target": "TL-20261102-AWARD-SPETA618P1329",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-SPETA618P1329"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-8c33ec2c5bdbc8a577d3",
+      "type": "concerns_supplier_record",
+      "source": "TL-20261102-SUBURBAN-OFFER-REJECTED",
+      "target": "BOLT-SUPPLIER-7W108",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-CATALOG"
+      ],
+      "properties": {
+        "visibility": "public",
+        "government_order_supplier_cost_unknown": true
+      }
+    },
+    {
+      "id": "TL-20261102-E-9001234574dfaa3a55d1",
+      "type": "reported_recipient",
+      "source": "TL-20261102-AWARD-SPETA618P1329",
+      "target": "TL-20261102-FREEDOM",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-SPETA618P1329"
+      ],
+      "properties": {
+        "visibility": "public",
+        "relationship_is_cash_transfer": false
+      }
+    },
+    {
+      "id": "TL-20261102-E-9963698fe8fb8aeb37f4",
+      "type": "concerns_supplier_record",
+      "source": "TL-20261102-SUBURBAN-QUALIFICATION",
+      "target": "BOLT-SUPPLIER-7W108",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-QSL"
+      ],
+      "properties": {
+        "visibility": "public",
+        "government_order_supplier_cost_unknown": true
+      }
+    },
+    {
+      "id": "TL-20261102-E-aee2a57481a9d646d28e",
+      "type": "reported_recipient",
+      "source": "TL-20261102-AWARD-75N98026F00301",
+      "target": "TL-20261102-STRYKER-SALES",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S02"
+      ],
+      "properties": {
+        "visibility": "public",
+        "relationship_is_cash_transfer": false
+      }
+    },
+    {
+      "id": "TL-20261102-E-af857928460ad5653d6c",
+      "type": "uses_quoted_line",
+      "source": "TL-20261102-QUOTE-PAIR-11140-000131",
+      "target": "TL-20261102-QUOTE-11063850",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "source_sku": "11140-000131",
+        "record_kind": "quotation"
+      }
+    },
+    {
+      "id": "TL-20261102-E-b0400c5081682e813862",
+      "type": "uses_quoted_line",
+      "source": "TL-20261102-QUOTE-PAIR-11140-000102",
+      "target": "TL-20261102-QUOTE-11244904",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "source_sku": "11140-000102",
+        "record_kind": "quotation"
+      }
+    },
+    {
+      "id": "TL-20261102-E-b15b933ad9ab2e45964a",
+      "type": "includes_observation",
+      "source": "TL-20261102-COMMON",
+      "target": "TL-20261102-SUBURBAN-OFFER-REJECTED",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-CATALOG"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-b86ee6e9165329712087",
+      "type": "uses_quoted_line",
+      "source": "TL-20261102-QUOTE-PAIR-11140-000102",
+      "target": "TL-20261102-QUOTE-11063850",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "source_sku": "11140-000102",
+        "record_kind": "quotation"
+      }
+    },
+    {
+      "id": "TL-20261102-E-be21f9611f4a17c31c34",
+      "type": "records_corporate_relationship",
+      "source": "TL-20261102-CASCADE-ACQUISITION",
+      "target": "TL-20261102-FIELD",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-FIELD"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-c41408c54af0d591d250",
+      "type": "includes_observation",
+      "source": "TL-20261102-DEFIB",
+      "target": "TL-20261102-QUOTE-PAIR-11335-000001",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+        "TL-20261102-SRC-MUNICIPAL-MUN-S03",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-c929f7a619c30bbdc9a5",
+      "type": "follows_existing_case",
+      "source": "TL-20261102-COMMON",
+      "target": "SC-20261030-CASE",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-d078217b26864e443276",
+      "type": "includes_observation",
+      "source": "TL-20261102-COLLECTION",
+      "target": "TL-20261102-DEFIB",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-d0be830a70a447593db8",
+      "type": "includes_observation",
+      "source": "TL-20261102-SPECIAL",
+      "target": "TL-20261102-AWARD-SPETA618P0906",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-SPETA618P0906"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-d76bae47dae00167267b",
+      "type": "includes_observation",
+      "source": "TL-20261102-COLLECTION",
+      "target": "TL-20261102-COMMON",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-e3a26036196be22742dd",
+      "type": "examines_item_identifier",
+      "source": "TL-20261102-SPECIAL",
+      "target": "FPP-NSN-5306004457358",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-e57b5fa62194ecaf1b37",
+      "type": "uses_quoted_line",
+      "source": "TL-20261102-QUOTE-PAIR-11140-000131",
+      "target": "TL-20261102-QUOTE-11244904",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "source_sku": "11140-000131",
+        "record_kind": "quotation"
+      }
+    },
+    {
+      "id": "TL-20261102-E-ea581328e0ba66aaf7bd",
+      "type": "includes_observation",
+      "source": "TL-20261102-COMMON",
+      "target": "TL-20261102-SUBURBAN-QUALIFICATION",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-QSL"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-ec71e6e72386c7f298d9",
+      "type": "adds_external_buyer_quote_context",
+      "source": "TL-20261102-DEFIB",
+      "target": "TL-20261102-QUOTE-11063850",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public",
+        "qualified_target_comparator": false
+      }
+    },
+    {
+      "id": "TL-20261102-E-ee0c2311b0ff84677c2c",
+      "type": "includes_observation",
+      "source": "TL-20261102-DEFIB",
+      "target": "TL-20261102-QUOTE-PAIR-11140-000102",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+        "TL-20261102-SRC-MUNICIPAL-MUN-S03",
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "TL-20261102-E-f1fd8c8d0df81c63b04b",
+      "type": "source_reports_parent",
+      "source": "TL-20261102-STRYKER-SALES",
+      "target": "TL-20261102-STRYKER-CORPORATION",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S02"
+      ],
+      "properties": {
+        "visibility": "public",
+        "beneficial_ownership_verified": false,
+        "actual_money_transfer_verified": false
+      }
+    },
+    {
+      "id": "TL-20261102-E-f79379dba0bf174b1991",
+      "type": "refreshes_existing_award",
+      "source": "TL-20261102-DEFIB",
+      "target": "FPP-AWARD-CONT_AWD_75N98026F00268_7529_36F79720D0041_3600",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S01"
+      ],
+      "properties": {
+        "visibility": "public",
+        "refreshed_fields": "Same exact award; no acquired CLIN, quantity or purchased unit price",
+        "paid_cash_verified": false,
+        "previous_amount_not_added_again": true
+      }
+    },
+    {
+      "id": "TL-20261102-E-fa4de41936e4c8e244ca",
+      "type": "includes_observation",
+      "source": "TL-20261102-COMMON",
+      "target": "TL-20261102-CASCADE-ACQUISITION",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-FIELD"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-000682ca67b8185ae35c",
       "type": "cites",
       "source": "FPP-LINE-SPE4A626PW775-0001",
@@ -56675,6 +58651,19 @@
       "status": "documented_fact",
       "source_ids": [
         "src-HC-S12"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-04ce22fba802eaf2a299",
+      "type": "cites",
+      "source": "TL-20261102-COLLECTION",
+      "target": "TL-20261102-SRC-REVIEW",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-REVIEW"
       ],
       "properties": {
         "visibility": "public"
@@ -58530,6 +60519,19 @@
       }
     },
     {
+      "id": "edge-122fc4e1c224b44e3e24",
+      "type": "cites",
+      "source": "TL-20261102-QUOTE-PAIR-11140-000102",
+      "target": "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-1243745588929f0b28da",
       "type": "cites",
       "source": "FPP-OBLIGATION-CONT_AWD_SPE4A626F266Y_9700_SPE4A626D0111_9700",
@@ -59393,6 +61395,19 @@
       }
     },
     {
+      "id": "edge-17822a14320512586876",
+      "type": "cites",
+      "source": "TL-20261102-DEFIB",
+      "target": "TL-20261102-SRC-DEFIB-PACKET",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-179de361455c35bfbd1d",
       "type": "cites",
       "source": "workstream-HC-07",
@@ -59452,6 +61467,19 @@
       "status": "documented_fact",
       "source_ids": [
         "DME-SRC-PUF-2022-A4353"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-17f7b5f1b720af6d3aca",
+      "type": "cites",
+      "source": "TL-20261102-SPECIAL-APPROVED-SOURCES",
+      "target": "TL-20261102-SRC-SPECIAL-APPROVED-SOURCES-CONTINUED",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-APPROVED-SOURCES-CONTINUED"
       ],
       "properties": {
         "visibility": "public"
@@ -60606,6 +62634,19 @@
       }
     },
     {
+      "id": "edge-2260922f434cc0721c75",
+      "type": "cites",
+      "source": "TL-20261102-SUBURBAN-SERVICES",
+      "target": "TL-20261102-SRC-COMMON-N2-CB-S-DEFENSE",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-DEFENSE"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-226aeab1c01f52603428",
       "type": "has_research_hypothesis",
       "source": "sector-agriculture-food",
@@ -61624,6 +63665,19 @@
       }
     },
     {
+      "id": "edge-29198939084a26cb14fa",
+      "type": "cites",
+      "source": "TL-20261102-COMMON",
+      "target": "TL-20261102-SRC-COMMON-PACKET",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-2928b2e2a6d697636271",
       "type": "cites",
       "source": "PA-W1-PRICE-DLA-PILOT",
@@ -61668,6 +63722,19 @@
       "status": "documented_fact",
       "source_ids": [
         "src-XS-S33"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-29a21ddd9045d46cd338",
+      "type": "cites",
+      "source": "TL-20261102-MUNICIPAL-QUOTE-PATTERN",
+      "target": "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01"
       ],
       "properties": {
         "visibility": "public"
@@ -62683,6 +64750,19 @@
       }
     },
     {
+      "id": "edge-30244c11b0fdbb01cf16",
+      "type": "cites",
+      "source": "TL-20261102-DEFIB-COMPARISON-BOUNDARY",
+      "target": "TL-20261102-SRC-DEFIB-PACKET",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-303c3ed646562ff15684",
       "type": "cites",
       "source": "PA-W1-COHORT-VA",
@@ -62938,6 +65018,19 @@
       "properties": {
         "visibility": "public",
         "scope": "Published source association; does not independently assign liability"
+      }
+    },
+    {
+      "id": "edge-31cec09db8a492cd41ad",
+      "type": "cites",
+      "source": "TL-20261102-QUOTE-11244904",
+      "target": "TL-20261102-SRC-MUNICIPAL-PACKET",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
       }
     },
     {
@@ -63928,6 +66021,19 @@
       }
     },
     {
+      "id": "edge-39a03a55ace1452b8050",
+      "type": "cites",
+      "source": "TL-20261102-SPECIAL-APPROVED-SOURCES",
+      "target": "FPP-TP-S-ORDER",
+      "status": "documented_fact",
+      "source_ids": [
+        "FPP-TP-S-ORDER"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-39a5057ffac97dd29e91",
       "type": "cites",
       "source": "BOLT-PRICE-FAIRNESS-AUDIT",
@@ -64587,6 +66693,19 @@
       "status": "documented_fact",
       "source_ids": [
         "BOLT-MKT-SRC-MF"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-3e5d1af872add2f33b48",
+      "type": "cites",
+      "source": "TL-20261102-QUOTE-PAIR-11335-000001",
+      "target": "TL-20261102-SRC-MUNICIPAL-PACKET",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
       ],
       "properties": {
         "visibility": "public"
@@ -65554,6 +67673,19 @@
       }
     },
     {
+      "id": "edge-44e7f416d05df654d7f7",
+      "type": "cites",
+      "source": "TL-20261102-SPECIAL-APPROVED-SOURCES",
+      "target": "TL-20261102-SRC-SPECIAL-APPROVED-SOURCES",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-APPROVED-SOURCES"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-4504b5af5850fadd11c6",
       "type": "cites",
       "source": "award-c14e49908c231bfd9e0ab551",
@@ -65650,6 +67782,19 @@
       "status": "documented_fact",
       "source_ids": [
         "FPP-SRC-usaspending-search-hhs-medical"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-4594f08f1455a1f6c383",
+      "type": "cites",
+      "source": "TL-20261102-DEFIB-COMPARISON-BOUNDARY",
+      "target": "TL-20261102-SRC-DEFIB-DF-S07",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S07"
       ],
       "properties": {
         "visibility": "public"
@@ -68657,6 +70802,19 @@
       }
     },
     {
+      "id": "edge-59e0a84bd16d4f717ac9",
+      "type": "cites",
+      "source": "TL-20261102-QUOTE-PAIR-11335-000001",
+      "target": "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-5a2865ff54932a197fad",
       "type": "depends_on",
       "source": "task-WP-023",
@@ -68688,6 +70846,19 @@
       "status": "documented_fact",
       "source_ids": [
         "BOLT-SRC-award-SPE4A626V138W"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-5a5c04b6829e517d5b3b",
+      "type": "cites",
+      "source": "TL-20261102-AWARD-75N98026F00301",
+      "target": "TL-20261102-SRC-DEFIB-DF-S02",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S02"
       ],
       "properties": {
         "visibility": "public"
@@ -69129,6 +71300,19 @@
       }
     },
     {
+      "id": "edge-5dd6521baca72452e8c5",
+      "type": "cites",
+      "source": "TL-20261102-FREEDOM",
+      "target": "TL-20261102-SRC-SPECIAL-SPETA618P1329",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-SPETA618P1329"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-5de5bfc07c0f3a53dedb",
       "type": "cites",
       "source": "DME-COHORT-2023-A4352",
@@ -69514,6 +71698,19 @@
       }
     },
     {
+      "id": "edge-6140ce19f46d10d65843",
+      "type": "cites",
+      "source": "TL-20261102-TRILLAMED-SCHEDULE",
+      "target": "TL-20261102-SRC-DEFIB-DF-S04",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S04"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-6143b733f68010714765",
       "type": "catalogues_source",
       "source": "bibliography-healthcare",
@@ -69624,6 +71821,19 @@
       "status": "documented_fact",
       "source_ids": [
         "DME-SRC-PUF-2023-A4353"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-6280803dbaf0767521bf",
+      "type": "cites",
+      "source": "TL-20261102-STRYKER-OEM-LABEL",
+      "target": "TL-20261102-SRC-DEFIB-DF-S05",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S05"
       ],
       "properties": {
         "visibility": "public"
@@ -71628,6 +73838,19 @@
       }
     },
     {
+      "id": "edge-6fc6be1ade3c86a2fe8f",
+      "type": "cites",
+      "source": "TL-20261102-QUOTE-PAIR-11140-000102",
+      "target": "TL-20261102-SRC-MUNICIPAL-MUN-S03",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S03"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-6ff68e58bcbc66fcb2d0",
       "type": "cites",
       "source": "geo-us-NC",
@@ -71788,6 +74011,19 @@
       "status": "documented_fact",
       "source_ids": [
         "DISC-NAME-SRC-profile-04"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-71140c0cd4fe9f44930b",
+      "type": "cites",
+      "source": "TL-20261102-CASCADE-ACQUISITION",
+      "target": "TL-20261102-SRC-COMMON-N2-CB-S-FIELD",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-FIELD"
       ],
       "properties": {
         "visibility": "public"
@@ -72683,6 +74919,19 @@
       }
     },
     {
+      "id": "edge-78b0529d33307bd6f8d4",
+      "type": "cites",
+      "source": "TL-20261102-QUOTE-11063850",
+      "target": "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-78b7cfbb3b11e648b332",
       "type": "assigned_reviewer_specification",
       "source": "sector-it-services",
@@ -72791,6 +75040,19 @@
       "status": "documented_fact",
       "source_ids": [
         "src-HC-S16"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-7932f448e44c015afde5",
+      "type": "cites",
+      "source": "TL-20261102-AWARD-SPETA618P1329",
+      "target": "TL-20261102-SRC-SPECIAL-SPETA618P1329",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-SPETA618P1329"
       ],
       "properties": {
         "visibility": "public"
@@ -73918,6 +76180,19 @@
       }
     },
     {
+      "id": "edge-7fad363c9738cd0c4db4",
+      "type": "cites",
+      "source": "TL-20261102-QUOTE-PAIR-11140-000102",
+      "target": "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-7fd01d1460f1668afcf1",
       "type": "cites",
       "source": "workstream-HC-02-hyp-1",
@@ -74233,6 +76508,19 @@
       "status": "documented_fact",
       "source_ids": [
         "src-XS-S42"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-822f8533fdb45291bb00",
+      "type": "cites",
+      "source": "TL-20261102-QUOTE-PAIR-11140-000131",
+      "target": "TL-20261102-SRC-MUNICIPAL-MUN-S03",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S03"
       ],
       "properties": {
         "visibility": "public"
@@ -77168,6 +79456,19 @@
       }
     },
     {
+      "id": "edge-95c5a2d994979db4788f",
+      "type": "cites",
+      "source": "TL-20261102-QUOTE-PAIR-11140-000131",
+      "target": "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-95d09db99eb84af9f2b9",
       "type": "cites",
       "source": "BOLT-PC-T08",
@@ -77731,6 +80032,19 @@
       "status": "documented_fact",
       "source_ids": [
         "BOLT-PC-METHOD-S02"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-9878b6d9cc6d78b8eb66",
+      "type": "cites",
+      "source": "TL-20261102-QUOTE-11244904",
+      "target": "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02"
       ],
       "properties": {
         "visibility": "public"
@@ -78584,6 +80898,19 @@
       }
     },
     {
+      "id": "edge-9e7080c42c564fbb5fe2",
+      "type": "cites",
+      "source": "TL-20261102-SPECIAL",
+      "target": "TL-20261102-SRC-SPECIAL-PACKET",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-9e72d9984d2160d53586",
       "type": "cites",
       "source": "HC-C10-amount-1",
@@ -78771,6 +81098,19 @@
       "status": "documented_fact",
       "source_ids": [
         "src-HC-S01"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-9f212ef0f10a5e6eb273",
+      "type": "cites",
+      "source": "TL-20261102-QUOTE-PAIR-11140-000131",
+      "target": "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01"
       ],
       "properties": {
         "visibility": "public"
@@ -80315,6 +82655,19 @@
       }
     },
     {
+      "id": "edge-aa092ea6f4aee97b846b",
+      "type": "cites",
+      "source": "TL-20261102-SUBURBAN-OFFER-REJECTED",
+      "target": "TL-20261102-SRC-COMMON-N2-CB-S-CATALOG",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-CATALOG"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-aa4a6cedbd4304648e37",
       "type": "awards",
       "source": "agency-036",
@@ -80322,6 +82675,19 @@
       "status": "documented_fact",
       "source_ids": [
         "src-live-medical-supplies"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-aa7120bcf332ef8e9426",
+      "type": "cites",
+      "source": "TL-20261102-SUBURBAN-QUALIFICATION",
+      "target": "TL-20261102-SRC-COMMON-N2-CB-S-QSL",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-QSL"
       ],
       "properties": {
         "visibility": "public"
@@ -80764,6 +83130,19 @@
       "properties": {
         "visibility": "public",
         "runtime_active": false
+      }
+    },
+    {
+      "id": "edge-ad28edf9a78a0f12ff8d",
+      "type": "cites",
+      "source": "TL-20261102-DLA-OKLAHOMA",
+      "target": "TL-20261102-SRC-SPECIAL-SPETA618P1329",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-SPETA618P1329"
+      ],
+      "properties": {
+        "visibility": "public"
       }
     },
     {
@@ -81344,6 +83723,19 @@
       }
     },
     {
+      "id": "edge-b03b50ee207f5b6bfbe6",
+      "type": "cites",
+      "source": "TL-20261102-MUNICIPAL-QUOTE-PATTERN",
+      "target": "TL-20261102-SRC-MUNICIPAL-MUN-S02",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S02"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-b03cc05864db3e43376e",
       "type": "cites",
       "source": "FPP-OFFICE-1431906028b00c58",
@@ -81390,6 +83782,19 @@
       "status": "documented_fact",
       "source_ids": [
         "DME-SRC-CT-S015"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-b052a64b2ae7161e064c",
+      "type": "cites",
+      "source": "TL-20261102-AWARD-36C25926P0313",
+      "target": "TL-20261102-SRC-DEFIB-DF-S03",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S03"
       ],
       "properties": {
         "visibility": "public"
@@ -81636,6 +84041,19 @@
       "status": "documented_fact",
       "source_ids": [
         "src-live-defense-parts"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-b1e35426f922f64e5238",
+      "type": "cites",
+      "source": "TL-20261102-DEFIB-COMPARISON-BOUNDARY",
+      "target": "TL-20261102-SRC-DEFIB-DF-S06",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S06"
       ],
       "properties": {
         "visibility": "public"
@@ -81942,6 +84360,19 @@
       "target": "task-WP-008",
       "status": "planned",
       "source_ids": [],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-b3f8191479edab19234f",
+      "type": "cites",
+      "source": "TL-20261102-DLA-OKLAHOMA",
+      "target": "TL-20261102-SRC-SPECIAL-SPETA618P0906",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-SPETA618P0906"
+      ],
       "properties": {
         "visibility": "public"
       }
@@ -82677,6 +85108,19 @@
       }
     },
     {
+      "id": "edge-b9d8ef460414b51748e4",
+      "type": "cites",
+      "source": "TL-20261102-QUOTE-PAIR-11335-000001",
+      "target": "TL-20261102-SRC-MUNICIPAL-MUN-S01",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S01"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-b9d95c550eb5ef060768",
       "type": "catalogues_source",
       "source": "bibliography-procurement",
@@ -83156,6 +85600,19 @@
       }
     },
     {
+      "id": "edge-bd47b7972557dcccdaee",
+      "type": "cites",
+      "source": "TL-20261102-FIELD",
+      "target": "TL-20261102-SRC-COMMON-N2-CB-S-FIELD",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-FIELD"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-bd65bbf740dee0b61494",
       "type": "catalogues_source",
       "source": "bibliography-procurement",
@@ -83571,6 +86028,19 @@
       }
     },
     {
+      "id": "edge-c1140d455c8cc64da5fc",
+      "type": "cites",
+      "source": "TL-20261102-QUOTE-PAIR-11335-000001",
+      "target": "TL-20261102-SRC-MUNICIPAL-MUN-S03",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-MUN-S03"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-c11a90b4694d6cb28b98",
       "type": "cites",
       "source": "DME-NATIONAL-CHECK-2024-A4351",
@@ -83745,6 +86215,19 @@
       "status": "documented_fact",
       "source_ids": [
         "BOLT-SRC-BI-S-PROFILE-6ZF42"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-c237d5e41027cd5b94e5",
+      "type": "cites",
+      "source": "TL-20261102-STRYKER-SALES",
+      "target": "TL-20261102-SRC-DEFIB-DF-S02",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S02"
       ],
       "properties": {
         "visibility": "public"
@@ -84454,6 +86937,19 @@
       }
     },
     {
+      "id": "edge-c7128512f783271bf637",
+      "type": "cites",
+      "source": "TL-20261102-QUOTE-PAIR-11140-000102",
+      "target": "TL-20261102-SRC-MUNICIPAL-PACKET",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-c71494fb7621d449d504",
       "type": "catalogues_source",
       "source": "bibliography-procurement",
@@ -85114,6 +87610,19 @@
       }
     },
     {
+      "id": "edge-cbfba32b02a283c05d6f",
+      "type": "cites",
+      "source": "TL-20261102-SUBURBAN-SERVICES",
+      "target": "TL-20261102-SRC-COMMON-N2-CB-S-CAPABILITY",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-CAPABILITY"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-cc0732e7c2a25942d8c6",
       "type": "cites",
       "source": "FPP-AWARD-CONT_AWD_75N98026F00268_7529_36F79720D0041_3600",
@@ -85535,6 +88044,19 @@
       "status": "documented_fact",
       "source_ids": [
         "BOLT-SRC-IDENTITY-QUERY-6ZF42-recipient-page-2"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-cf19575fb45adf355043",
+      "type": "cites",
+      "source": "TL-20261102-QUOTE-PAIR-11140-000131",
+      "target": "TL-20261102-SRC-MUNICIPAL-PACKET",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
       ],
       "properties": {
         "visibility": "public"
@@ -86207,6 +88729,19 @@
       }
     },
     {
+      "id": "edge-d3cb68a09102af7690ca",
+      "type": "cites",
+      "source": "TL-20261102-AWARD-SPETA618P0906",
+      "target": "TL-20261102-SRC-SPECIAL-SPETA618P0906",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-SPETA618P0906"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-d3ea99d545487daf9e80",
       "type": "cites",
       "source": "FPP-TP-AWARD-W775",
@@ -86865,6 +89400,19 @@
       "status": "documented_fact",
       "source_ids": [
         "BOLT-CUR-S01"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-d7e08a368a77463e0a06",
+      "type": "cites",
+      "source": "TL-20261102-STRYKER-CORPORATION",
+      "target": "TL-20261102-SRC-DEFIB-DF-S02",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S02"
       ],
       "properties": {
         "visibility": "public"
@@ -88750,6 +91298,19 @@
       }
     },
     {
+      "id": "edge-e57bfef86196a0a058fa",
+      "type": "cites",
+      "source": "TL-20261102-DERRY",
+      "target": "TL-20261102-SRC-COMMON-N2-CB-S-FIELD",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-COMMON-N2-CB-S-FIELD"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-e597946baeba1ab9e674",
       "type": "cites",
       "source": "BOLT-AWARD-SPE4A625V4508",
@@ -89422,6 +91983,19 @@
       }
     },
     {
+      "id": "edge-ec77ff9a547101d13050",
+      "type": "cites",
+      "source": "TL-20261102-DEFIB-COMPARISON-BOUNDARY",
+      "target": "TL-20261102-SRC-DEFIB-DF-S08",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-DEFIB-DF-S08"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-ecabfb51a1da55dfd791",
       "type": "cites",
       "source": "FPP-UEI-XN9HKU6LUM59",
@@ -89509,6 +92083,19 @@
       "properties": {
         "visibility": "public",
         "scope": "Published source association; does not independently assign liability"
+      }
+    },
+    {
+      "id": "edge-ed5f23faee81b32b9cfe",
+      "type": "cites",
+      "source": "TL-20261102-FREEDOM",
+      "target": "TL-20261102-SRC-SPECIAL-SPETA618P0906",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-SPECIAL-SPETA618P0906"
+      ],
+      "properties": {
+        "visibility": "public"
       }
     },
     {
@@ -91327,6 +93914,19 @@
       }
     },
     {
+      "id": "edge-fa83a332d065098a8151",
+      "type": "cites",
+      "source": "TL-20261102-QUOTE-11063850",
+      "target": "TL-20261102-SRC-MUNICIPAL-PACKET",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
       "id": "edge-faa283d3da448ef9cfbb",
       "type": "cites",
       "source": "DME-CT-F001-money-5",
@@ -91649,6 +94249,19 @@
       "status": "documented_fact",
       "source_ids": [
         "DISC-NAME-SRC-profile-02"
+      ],
+      "properties": {
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "edge-fbdb34ed777a9627f991",
+      "type": "cites",
+      "source": "TL-20261102-MUNICIPAL-QUOTE-PATTERN",
+      "target": "TL-20261102-SRC-MUNICIPAL-PACKET",
+      "status": "documented_fact",
+      "source_ids": [
+        "TL-20261102-SRC-MUNICIPAL-PACKET"
       ],
       "properties": {
         "visibility": "public"

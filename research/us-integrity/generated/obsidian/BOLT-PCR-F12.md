@@ -4,7 +4,7 @@ type: "review_assessment"
 title: "Seller margin itself is not a mandatory input to a price comparison; documented material service/term adjustments may be needed."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

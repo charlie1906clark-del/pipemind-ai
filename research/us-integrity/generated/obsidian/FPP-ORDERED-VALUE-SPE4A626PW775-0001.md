@@ -4,7 +4,7 @@ type: "money_measure"
 title: "SPE4A626PW775-0001: awarded extended line value"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

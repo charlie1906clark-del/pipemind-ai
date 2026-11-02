@@ -4,7 +4,7 @@ type: "historical_price_observation"
 title: "SPE4A625V346U: printed history unit cost 1.05000"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

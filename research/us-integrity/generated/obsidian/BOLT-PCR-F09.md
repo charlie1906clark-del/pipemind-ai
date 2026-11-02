@@ -4,7 +4,7 @@ type: "review_assessment"
 title: "The anonymous annual illustration is algebraically correct and synthetic: increment 100000 at 12 percent implies baseline 2500000/3, gross 2800000/3 and 75/7 percent of gross."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

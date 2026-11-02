@@ -4,7 +4,7 @@ type: "source"
 title: "Combating Fraud: Managing Risks in Federally Funded, State-Administered Programs"
 status: "source"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

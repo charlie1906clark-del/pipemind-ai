@@ -1,0 +1,53 @@
+{
+  "base_commit": "66e42c07a72eda7b5b8a1cca322540cff4411610",
+  "inputs": [
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/awards/observations.json",
+      "sha256": "90a2a69d999028899a86737857cac308e78633ab4963190e7c41b66550f7f22d"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/identity/entity_records.json",
+      "sha256": "bf6e0fa95b2371545d02991b1a40e5f1d76f610f0e195088c42e84e70bbbf0d7"
+    },
+    {
+      "path": "research/us-integrity/investigations/discovery-policy-2026-10-30/pricing/snapshots/selected_evidence.json",
+      "sha256": "052d394c9aeca30e9220436b70fe40a3518233b1f4aabf36a97dd7c6b9c958d8"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/current/observations.json",
+      "sha256": "76c3978c4d9cff03bfcbbadc019fd27699761ef0b0833a8df3e065026f21b401"
+    },
+    {
+      "path": "research/us-integrity/investigations/single-case-followup-2026-10-30/market-terms/observations.json",
+      "sha256": "7556e452fb2b6034523fdad602c08256d8f7ae1e60e9ac13430066959681de47"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/awards/capture-success/award-SPE4A625PK654.json",
+      "sha256": "eb4c322574b11011abf4251f9a851df5436e2d01ee79b5f1abfd2ddafcb6edd6"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/awards/capture-success/award-SPE4A625V208Q.json",
+      "sha256": "a62d41f787c1f1a7f1bbf02f9d5ed780482c0fa74e086993d45545d734761859"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/awards/capture-success/award-SPE4A625V252D.json",
+      "sha256": "35aac13f2921de6499c7070232ae531b08d209e1c3b97fd39a8a61ee2eaaf309"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/awards/capture-success/award-SPE4A625V346U.json",
+      "sha256": "91b533975efd0c4f0dc3d33e33569004f2ba2979887c0013e6bcff87135d688c"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/awards/capture-success/award-SPE4A625V4508.json",
+      "sha256": "9c20cdfd1dfbb67ef26b98b90dd24088f3c295b90dde0b8562ab41144c5f508f"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/awards/capture-success/award-SPE4A626P5931.json",
+      "sha256": "46829719b252ea402198a5c6f25ac0f6bdeee3255aea82e05fc3340624351317"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/awards/capture-success/award-SPE4A626V138W.json",
+      "sha256": "bbbd3762d933913f279e9147d5aa792fa1bdf86f7523ba7075b61c0949112f1c"
+    }
+  ]
+}

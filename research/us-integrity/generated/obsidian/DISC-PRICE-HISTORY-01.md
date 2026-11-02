@@ -4,7 +4,7 @@ type: "historical_price_observation"
 title: "SPE4A626V138W: printed history unit cost 0.93000"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

@@ -4,7 +4,7 @@ type: "finding"
 title: "150 and 12 award keyword results overlap by 12; dot query is not a literal recipient-punctuation cohort. Three UEIs remain separate; six P/C profiles are not six companies."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

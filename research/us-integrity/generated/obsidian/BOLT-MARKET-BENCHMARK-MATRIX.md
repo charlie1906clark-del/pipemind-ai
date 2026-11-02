@@ -4,7 +4,7 @@ type: "benchmark_review"
 title: "Three provisional catalog candidates; zero qualified DLA price comparators"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

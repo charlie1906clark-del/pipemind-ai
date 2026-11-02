@@ -4,7 +4,7 @@ type: "policy_observation"
 title: "$10,000–$30,000 per distinct tip, generally following unsealed charges; no conviction or recovery prerequisite."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

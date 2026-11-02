@@ -4,7 +4,7 @@ type: "mechanism_calibration"
 title: "USAID contracting-officer bribery involving Apprio and Vistant"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

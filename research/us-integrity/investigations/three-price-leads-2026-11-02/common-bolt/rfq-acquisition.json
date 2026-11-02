@@ -1,0 +1,114 @@
+{
+  "records": [
+    {
+      "id": "SPE4A625T131Y",
+      "source_url": "https://dibbs2.bsm.dla.mil/Downloads/RFQ/Y/SPE4A625T131Y.PDF",
+      "url_lineage": "Derived from original known RFQ route convention and exact historical solicitation identifier in retained USAspending award; not an observed attachment link",
+      "observed_at": "2026-11-02T12:13:46.062385+00:00",
+      "operations": [
+        {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://dibbs2.bsm.dla.mil/Downloads/RFQ/Y/SPE4A625T131Y.PDF",
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "method": "POST ordinary public notice consent",
+          "outcome": "failed",
+          "error": "TimeoutError: timed out"
+        }
+      ],
+      "max_operations": 2,
+      "hidden_form_values_retained": false,
+      "original_body_archived_publicly": false,
+      "outcome": "failed_no_retry",
+      "error": "TimeoutError: timed out"
+    },
+    {
+      "id": "SPE4A625T61G7",
+      "source_url": "https://dibbs2.bsm.dla.mil/Downloads/RFQ/7/SPE4A625T61G7.PDF",
+      "url_lineage": "Derived from original known RFQ route convention and exact historical solicitation identifier in retained USAspending award; not an observed attachment link",
+      "observed_at": "2026-11-02T12:14:20.665107+00:00",
+      "operations": [
+        {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://dibbs2.bsm.dla.mil/Downloads/RFQ/7/SPE4A625T61G7.PDF",
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "method": "POST ordinary public notice consent",
+          "status": 200,
+          "final_url": "https://dibbs2.bsm.dla.mil/dodwarning.aspx?goto=%2fdownloads%2frfq%2f7%2fspe4a625t61g7.pdf",
+          "content_type": "text/html; charset=utf-8"
+        }
+      ],
+      "max_operations": 2,
+      "hidden_form_values_retained": false,
+      "original_body_archived_publicly": false,
+      "outcome": "html_acquired",
+      "original_sha256": "696d544cef280fc6dcd4399818a3e9201383065c88269e44800729054c06a1a9",
+      "original_bytes": 5570,
+      "scratch_filename": "SPE4A625T61G7.html"
+    },
+    {
+      "id": "SPE4A626T52U3",
+      "source_url": "https://dibbs2.bsm.dla.mil/Downloads/RFQ/3/SPE4A626T52U3.PDF",
+      "url_lineage": "Derived from original known RFQ route convention and exact historical solicitation identifier in retained USAspending award; not an observed attachment link",
+      "observed_at": "2026-11-02T12:14:29.660303+00:00",
+      "operations": [
+        {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://dibbs2.bsm.dla.mil/Downloads/RFQ/3/SPE4A626T52U3.PDF",
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "method": "POST ordinary public notice consent",
+          "status": 200,
+          "final_url": "https://dibbs2.bsm.dla.mil/dodwarning.aspx?goto=%2fdownloads%2frfq%2f3%2fspe4a626t52u3.pdf",
+          "content_type": "text/html; charset=utf-8"
+        }
+      ],
+      "max_operations": 2,
+      "hidden_form_values_retained": false,
+      "original_body_archived_publicly": false,
+      "outcome": "html_acquired",
+      "original_sha256": "1a061abc3bb2f6da66683343234a2a8a5484dddd0765b567a350f82d1c5e0e61",
+      "original_bytes": 5570,
+      "scratch_filename": "SPE4A626T52U3.html"
+    },
+    {
+      "id": "SPE4A625T825F",
+      "source_url": "https://dibbs2.bsm.dla.mil/Downloads/RFQ/F/SPE4A625T825F.PDF",
+      "url_lineage": "Derived from original known RFQ route convention and exact historical solicitation identifier in retained USAspending award; not an observed attachment link",
+      "observed_at": "2026-11-02T12:14:38.096092+00:00",
+      "operations": [
+        {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://dibbs2.bsm.dla.mil/Downloads/RFQ/F/SPE4A625T825F.PDF",
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "method": "POST ordinary public notice consent",
+          "status": 200,
+          "final_url": "https://dibbs2.bsm.dla.mil/dodwarning.aspx?goto=%2fdownloads%2frfq%2ff%2fspe4a625t825f.pdf",
+          "content_type": "text/html; charset=utf-8"
+        }
+      ],
+      "max_operations": 2,
+      "hidden_form_values_retained": false,
+      "original_body_archived_publicly": false,
+      "outcome": "html_acquired",
+      "original_sha256": "a68f4f10e67daeee0abdfd7bf2e618d618c61db611149e235ee9fd221fb4e0c1",
+      "original_bytes": 5570,
+      "scratch_filename": "SPE4A625T825F.html"
+    }
+  ],
+  "operation_count": 8,
+  "counter_scope": "urllib opener operations; redirects may issue additional HTTP requests; no hidden form values retained",
+  "helper_path": "research/us-integrity/investigations/single-case-followup-2026-10-30/bids/acquire_public_records.py",
+  "helper_sha256": "1e0b8342a34eda02eb8bf9e17b4f34cc613d06835fa2267dc246c82c40d3a48e",
+  "raw_outside_public_repository": true
+}

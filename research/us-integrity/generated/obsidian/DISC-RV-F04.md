@@ -4,7 +4,7 @@ type: "finding"
 title: "Analytically new is distinct from unknown to government or reward-eligible. Public-data analysis is not categorically excluded by written WHIP terms."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

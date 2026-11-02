@@ -4,7 +4,7 @@ type: "finding"
 title: "Data cover final-action FFS DME-MAC line items; supplier and referrer files are separately aggregated."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

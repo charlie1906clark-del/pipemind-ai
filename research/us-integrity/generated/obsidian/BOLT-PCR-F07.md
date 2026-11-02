@@ -4,7 +4,7 @@ type: "review_assessment"
 title: "Reported three-to-five-offer counts are insufficient to test bid spread or independence; actual bid/evaluation records are the discriminating next evidence."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

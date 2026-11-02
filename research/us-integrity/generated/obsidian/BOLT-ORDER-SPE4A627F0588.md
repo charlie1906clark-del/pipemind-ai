@@ -4,7 +4,7 @@ type: "order_observation"
 title: "SPE4A627F0588: 906 EA ordered at USD 0.91 each"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

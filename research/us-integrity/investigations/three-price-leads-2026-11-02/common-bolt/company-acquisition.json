@@ -1,0 +1,45 @@
+{
+  "records": [
+    {
+      "id": "field-acquisition",
+      "url": "https://www.fieldfastener.com/blog/field-acquires-cascade-nut-and-bolt-inc",
+      "observed_at": "2026-11-02T12:17:00.165108+00:00",
+      "opener_operations": 1,
+      "max_bytes": 6000000,
+      "original_body_publicly_archived": false,
+      "status": 200,
+      "final_url": "https://www.fieldfastener.com/blog/field-acquires-cascade-nut-and-bolt-inc",
+      "content_type": "text/html; charset=UTF-8",
+      "outcome": "body_acquired",
+      "bytes": 50844,
+      "original_sha256": "acd238c73f52cae6c6676594ee7a5e5461667a72d2a96dc45aa668313046bab4",
+      "scratch_filename": "field-acquisition.html"
+    },
+    {
+      "id": "suburban-qsl-letter",
+      "url": "https://www.suburbanbolt.com/images/pdf/Approval%20-%20ReApp%20Suburban%20Bolt%20and%20Supply%207W108.pdf",
+      "observed_at": "2026-11-02T12:17:04.422118+00:00",
+      "opener_operations": 1,
+      "max_bytes": 6000000,
+      "original_body_publicly_archived": false,
+      "outcome": "failed",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "id": "suburban-grade8",
+      "url": "https://shop.suburbanbolt.com/category/psearch/18?webdesc=grade-8",
+      "observed_at": "2026-11-02T12:17:09.581787+00:00",
+      "opener_operations": 1,
+      "max_bytes": 6000000,
+      "original_body_publicly_archived": false,
+      "status": 200,
+      "final_url": "https://shop.suburbanbolt.com/category/psearch/18?webdesc=grade-8",
+      "content_type": "text/html; charset=utf-8",
+      "outcome": "body_acquired",
+      "bytes": 5791940,
+      "original_sha256": "6eff2972e0cb6c408e2387cfde106dfc82c896efaae7c7577ef74100b7c79feb",
+      "scratch_filename": "suburban-grade8.html"
+    }
+  ],
+  "counter_scope": "Three urllib opener operations, redirect hops not separately counted; no account or form submission"
+}

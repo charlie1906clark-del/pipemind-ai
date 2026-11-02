@@ -4,7 +4,7 @@ type: "source"
 title: "FAR 52.204-10: Executive compensation and first-tier subcontract awards"
 status: "source"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

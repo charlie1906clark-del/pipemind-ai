@@ -4,7 +4,7 @@ type: "finding"
 title: "A4353 code entry compared with other catheter codes, 2023–2024"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

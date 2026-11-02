@@ -47,6 +47,21 @@
         "path": "investigations/single-case-followup-2026-10-30/review/graph-review.json",
         "sha256": "94730afe32b83a962e77ed6c596144fb07a7bb1eef8e0713b5241ccc63c19a8e"
       }
+    },
+    {
+      "path": "investigations/three-price-leads-2026-11-02/graph-extension.json",
+      "sha256": "10644a91afa43403a487c78a2b1dc161c71c413c74e1139b03657a7872751063",
+      "review_status": "accepted_for_public_graph",
+      "reviewed_at": "2026-11-02",
+      "review_note": "Independent source and graph reviews accept three bounded price questions. Three exact accessory-SKU municipal quote pairs share a 7/6 ratio, but dates, quantities and package/finance terms differ; no accepted invoice, paid premium or federal order-line join is established. Four new official award observations retain aggregate obligation and unknown outlay/quantity scope. Dated issuer acquisition statements and intended supplier roles are not beneficial ownership or actual cash transfers. Previously retained evidence is reused with original dates; page-4 approved-source provenance is explicit. All 91 producer-review pins and 93 extension pins verified. No new additive money measure, person allegation, loss, benefit, fraud probability or external-model execution is introduced. Historical extension bytes remain unchanged.",
+      "independent_review": {
+        "path": "investigations/three-price-leads-2026-11-02/review/review.json",
+        "sha256": "604449f9656d9d722113b4bfd1d2f5c935a9602ae7e64c0c89177132b7e9ee5e"
+      },
+      "independent_projection_review": {
+        "path": "investigations/three-price-leads-2026-11-02/review/graph-review.json",
+        "sha256": "3bb3abffc59ae367ffa0e764b93d5fbe36826c071410c49f0b31e8413e69946d"
+      }
     }
   ]
 }

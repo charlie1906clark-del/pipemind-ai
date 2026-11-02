@@ -4,7 +4,7 @@ type: "research_question"
 title: "Solicitation quote abstracts, all actual submitted prices/delivery terms, evaluation and price-reasonableness records"
 status: "planned"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

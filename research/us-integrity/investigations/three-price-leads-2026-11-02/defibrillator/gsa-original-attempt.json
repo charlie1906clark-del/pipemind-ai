@@ -1,0 +1,11 @@
+{
+  "url": "https://www.gsaadvantage.gov/ref_text/36F79720D0041/1124H2.3WSHBQ_36F79720D0041_TRILLAMEDFSSPRICELIST5152026.PDF",
+  "method": "GET",
+  "observed_at": "2026-11-02T12:17:40.657400+00:00",
+  "timeout_seconds": 20,
+  "max_bytes": 20000000,
+  "purpose": "Attempt complete original PDF after web-rendered indexed extract showed partial schedule rows",
+  "original_archived_in_repository": false,
+  "error_type": "HTTPError",
+  "error": "HTTP Error 404: Not Found"
+}

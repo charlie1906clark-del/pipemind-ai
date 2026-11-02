@@ -4,7 +4,7 @@ type: "supplier_identity_record"
 title: "SUBURBAN BOLT & SUPPLY CO"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 
@@ -60,3 +60,6 @@ This note records supplied sources; it does not independently establish fraud.
 
 - [[BOLT-AWARD-SPE4A625V346U]]: source_reports_award_recipient — documented_fact (BOLT-E-7ba3f9d10355b2000936)
 - [[BOLT-TRACE-20261030]]: includes_supplier_observation — documented_fact (BOLT-E-e2449b339f085e1c5a44)
+- [[TL-20261102-SUBURBAN-SERVICES]]: concerns_supplier_record — documented_fact (TL-20261102-E-08b76184a761fe34d5d3)
+- [[TL-20261102-SUBURBAN-OFFER-REJECTED]]: concerns_supplier_record — documented_fact (TL-20261102-E-8c33ec2c5bdbc8a577d3)
+- [[TL-20261102-SUBURBAN-QUALIFICATION]]: concerns_supplier_record — documented_fact (TL-20261102-E-9963698fe8fb8aeb37f4)

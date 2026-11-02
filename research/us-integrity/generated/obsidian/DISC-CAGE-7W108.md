@@ -4,7 +4,7 @@ type: "supplier_identifier_reference"
 title: "History-table CAGE 7W108"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

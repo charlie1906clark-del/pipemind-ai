@@ -1,8 +1,14 @@
 # US public-funds integrity research — start here
 
-Research updated **30 October 2026**, in a separate domain of PipeMind. This is a source-led research bank with real data captures, completed catheter and discovery-method investigations, and executable local tools. It does not identify a newly proved fraud case or promise a reward.
+Research updated **2 November 2026**, in a separate domain of PipeMind. This is a source-led research bank with real data captures, completed catheter and discovery-method investigations, and executable local tools. It does not identify a newly proved fraud case or promise a reward.
 
-## Current single-case follow-up
+## Current three-lead price investigation
+
+Read the [three-lead continuation](investigations/three-price-leads-2026-11-02/REPORT.md). Three specialist researchers, a separate reviewer and a graph integrator followed the common bolt, specialty bolt and federal medical-equipment paths. The coordinator added two municipal Stryker quotations with three identical accessory SKUs: each Fairview unit price is exactly **7/6 of Cedar's**, or **16.6667% higher using Cedar as denominator**. Dates, quantities and package terms differ; accepted invoices, applicable discounts and a link to the NIH order's lines are unverified. This is the clearest new comparison to resolve, not an established overcharge.
+
+The pass also acquires four additional official award records, identifies Field's acquisition of Cascade before its retained DLA award, and rejects a Suburban retail candidate with a finish mismatch. Obligations, quotations, original ordered prices, intended supplier roles and actual payments remain distinct. [Independent source review](investigations/three-price-leads-2026-11-02/review/REPORT.md), [graph review](investigations/three-price-leads-2026-11-02/review/graph-review.json) and [execution ledger](investigations/three-price-leads-2026-11-02/RUN-LEDGER.md) record the work and precise next records. There are three observed quote pairs and zero newly qualified excessive-price comparators; no new fraud or cash loss is established.
+
+## Earlier single-case follow-up
 
 Read the [single common-bolt case](investigations/single-case-followup-2026-10-30/REPORT.md). After the user reported Claude usage exhausted, five native specialists focused on NSN 5306016864912. New evidence resolves a seller's 1,100-piece pack, adds a $190.49 advertised carton price, acquires original RFQ/award-record links, and establishes the exact technical-document route. Parent H06 distinguishes annual-demand price evaluation from individual order-quantity pricing.
 
@@ -24,7 +30,7 @@ Read the [DLA bolt price and buyer-independence investigation](investigations/dl
 
 The user reports assigning Claude the prepared pricing task. The [shared ownership note](collaboration/ADJACENT-WORK.md) and [updated Claude handoff](collaboration/CLAUDE-UPDATE.md) keep both sessions in this one area, with exact source and commit receipts. No Claude result has yet been received or authenticated. Grok's external route remains pending; specialist workers executing in this session are separate from those external-model states.
 
-The evidence bank contains **1,500 nodes, 3,733 edges and 448 source records**, with details in [coverage-summary.json](data/coverage-summary.json). Each source preserves its actual archive scope. The Obsidian vault includes separate market candidates, buyer-benefit questions, evidence requests and synthetic 12% controls. A real supplier and a reconciled invoice do not establish reasonable pricing or independent procurement.
+The evidence bank contains **1,553 nodes, 3,829 edges and 473 source records**, with details in [coverage-summary.json](data/coverage-summary.json). Each source preserves its actual archive scope. The Obsidian vault includes separate market candidates, buyer-benefit questions, evidence requests and synthetic 12% controls. A real supplier and a reconciled invoice do not establish reasonable pricing or independent procurement.
 
 ## Reward authority and earlier discovery controls
 

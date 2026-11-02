@@ -4,7 +4,7 @@ type: "synthetic_calibration_observation"
 title: "Synthetic four-line 12% example exercises the recurrence calculator"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

@@ -4,7 +4,7 @@ type: "finding"
 title: "Six broad-query recipient profiles represent three exact UEIs, each at P and C profile levels."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

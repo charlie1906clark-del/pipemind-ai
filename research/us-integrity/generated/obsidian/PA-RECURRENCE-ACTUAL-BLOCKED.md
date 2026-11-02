@@ -4,7 +4,7 @@ type: "arithmetic_screen_observation"
 title: "No real repeated premium established: actual comparison is blocked"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

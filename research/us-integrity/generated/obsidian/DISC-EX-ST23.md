@@ -4,7 +4,7 @@ type: "policy_observation"
 title: "No blanket U.S. citizenship or residence requirement located in reviewed WHIP terms/FAQ. Foreign-government-official and law-enforcement exclusions are explicit."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

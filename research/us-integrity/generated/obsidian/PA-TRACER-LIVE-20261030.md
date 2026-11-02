@@ -4,7 +4,7 @@ type: "local_execution_observation"
 title: "Direct tracer: 3 logical attempts, 0 HTTP requests and 0 acquired documents"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

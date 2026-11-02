@@ -4,7 +4,7 @@ type: "aggregate_estimate_observation"
 title: "FY2025 estimated improper payments are a distinct measure"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

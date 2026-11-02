@@ -4,7 +4,7 @@ type: "finding"
 title: "All five reporting-parent fields are self-UEI records; beneficial ownership remains unresolved"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 
@@ -44,3 +44,4 @@ This note records supplied sources; it does not independently establish fraud.
 ## Backlinks
 
 - [[BOLT-TRACE-20261030]]: records_finding — documented_fact (BOLT-E-d84eeb36c989de3b00c2)
+- [[TL-20261102-CASCADE-ACQUISITION]]: adds_dated_corporate_evidence — documented_fact (TL-20261102-E-0c095070a4cc4cb65a55)

@@ -1,10 +1,27 @@
 # US public-funds research bank
 
-Research updated: 30 October 2026. These notes record evidence and planning; no new fraud is established.
+Research updated: 2 November 2026. These notes record evidence and planning; no new fraud is established.
 
 Open the built-in graph, or use these indexes. Source details and legal status are in each note.
 
-## Current single common-bolt follow-up
+## Current three-lead price continuation
+
+- [[TL-20261102-COLLECTION|Three price questions and reviewed follow-up]]
+- [[TL-20261102-DEFIB|Medical buyer and supplier paths]]
+- [[TL-20261102-MUNICIPAL-QUOTE-PATTERN|Three exact accessory SKUs share a 7:6 quoted-price ratio]]
+- [[TL-20261102-QUOTE-11063850|Fairview Park: dated Stryker quotation]]
+- [[TL-20261102-QUOTE-11244904|Cedar Lake: dated Stryker EMS+ quotation]]
+- [[TL-20261102-DEFIB-COMPARISON-BOUNDARY|Federal line quantities and exact model joins remain unverified]]
+- [[TL-20261102-SPECIAL|Specialty bolt: two historical award summaries]]
+- [[TL-20261102-SPECIAL-APPROVED-SOURCES|Eight approved sources and the intended SPS supplier]]
+- [[TL-20261102-COMMON|Common bolt: historical prices and new corporate evidence]]
+- [[TL-20261102-CASCADE-ACQUISITION|Field's dated acquisition announcement]]
+- [[TL-20261102-SUBURBAN-OFFER-REJECTED|Why Suburban's advertised item remains excluded]]
+- [[TL-20261102-SRC-REVIEW|Independent evidence-review receipt]]
+
+Fairview's quoted accessory prices are 16.6667% above Cedar's, using Cedar as denominator. These are three line pairs across two quotations, not verified payments or three independent purchase events. Different dates, quantities, schedules and packages remain material. No qualified excessive-price comparator, paid loss, buyer benefit or fraud is established. The updated view contains 1,553 node notes; historical evidence dates remain inside the records.
+
+## Earlier single common-bolt follow-up
 
 - [[SC-20261030-CASE|One case: deeper price and decision research]]
 - [[SC-20261030-SELECTION|Why this is a testable lead, not a guilt ranking]]

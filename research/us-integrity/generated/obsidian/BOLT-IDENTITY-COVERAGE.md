@@ -4,7 +4,7 @@ type: "dataset_cohort"
 title: "Five current CAGE–UEI crosswalks corroborate the seven historical award joins"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

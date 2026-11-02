@@ -1,0 +1,426 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-11-02",
+  "baseline_commit": "66e42c07a72eda7b5b8a1cca322540cff4411610",
+  "reviewer": "/root/nov2_price_review",
+  "independence_scope": "Separate native reviewer session, source and arithmetic checks; not an external audit",
+  "status": "accepted_with_explicit_evidence_limits",
+  "scope": "Three producer packets, municipal comparison and coordinator aggregate; graph outputs excluded pending separate review",
+  "producer_manifest_sha256": {
+    "common-bolt/manifest.json": "d542239c4766e895312366dd28f703070d886c710b43649415dca5e869334ff0",
+    "special-bolt/bundle-manifest.json": "334b2ca4f97b4a4680530b4e0d4c53e0ea9c04b961e006ad54434b1d70d155fb",
+    "defibrillator/bundle-manifest.json": "4c4a54f1fb1820be82dc5d447fcb32e17b02cf3b4cb9c1e3c9f344dbbabde108",
+    "municipal-benchmarks/manifest.json": "48bbcf6d41520f3acd995e9507cbee314cb95126809c644d7a3429464b96fa07"
+  },
+  "accepted_new_facts": {
+    "new_primary_award_records": 4,
+    "refreshed_medical_target_records": 1,
+    "same_sku_municipal_quote_pairs": 3,
+    "municipal_quotation_documents": 2,
+    "municipal_exact_price_ratio": "7/6",
+    "common_bolt_corporate_announcement": "Issuer-reported Field acquisition of Cascade; 2024-09-01 is announcement date",
+    "suburban_plain_finish_offer": "Current advertised offer excluded from qualified comparison"
+  },
+  "reused_facts": {
+    "common_bolt_history_awards": 7,
+    "common_bolt_current_original_order": true,
+    "specialty_current_original_order": true,
+    "specialty_approved_source_cages": 8
+  },
+  "qualified_paid_price_comparators": 0,
+  "new_qualified_excessive_price_comparators": 0,
+  "fraud_established": false,
+  "paid_loss": null,
+  "buyer_benefit": null,
+  "supplier_margin": null,
+  "limitations": [
+    "Quotation differences are not payment evidence or proof of wrongful markup",
+    "Secondary requirement and historical line pointers remain secondary even when totals reconcile",
+    "API obligation and null outlay are not paid cash or zero payment",
+    "Corporate, dealer and intended-source relationships are not demonstrated cash transfers",
+    "Incomplete technical and contract terms prevent qualified federal price comparisons",
+    "No nationwide completeness or probability-of-fraud ranking",
+    "Manifest pins bind selected retained artifacts, not unarchived whole source bodies"
+  ],
+  "corrections_before_freeze": [
+    "Medical GSA source view does contain product-price rows; no matched defibrillator row acquired",
+    "Medical requirement pointers now carry explicit secondary provenance and unverified awarded-content flags",
+    "Common history currency not explicitly printed; USD corroborated through matched obligations"
+  ],
+  "unresolved_blocking_errors": [],
+  "verification": {
+    "script": "research/us-integrity/investigations/three-price-leads-2026-11-02/review/verify_case.py",
+    "captured_result": "research/us-integrity/investigations/three-price-leads-2026-11-02/review/verification.json",
+    "captured_stage": "before receipt binding; rerun verifies final receipt pins without rewriting output",
+    "grouped_case_checks": 5,
+    "producer_artifact_pins_checked": 48,
+    "prior_input_pin_occurrences_checked": 27
+  },
+  "artifact_pin_scope": "All four producer manifests and listed files, declared prior dependencies, aggregate three files and reviewer evidence/script/report/result. Excludes this receipt and future graph outputs to avoid circular pins.",
+  "artifacts": [
+    {
+      "path": "research/us-integrity/investigations/discovery-policy-2026-10-30/pricing/snapshots/selected_evidence.json",
+      "sha256": "052d394c9aeca30e9220436b70fe40a3518233b1f4aabf36a97dd7c6b9c958d8"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/awards/capture-success/award-SPE4A625PK654.json",
+      "sha256": "eb4c322574b11011abf4251f9a851df5436e2d01ee79b5f1abfd2ddafcb6edd6"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/awards/capture-success/award-SPE4A625V208Q.json",
+      "sha256": "a62d41f787c1f1a7f1bbf02f9d5ed780482c0fa74e086993d45545d734761859"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/awards/capture-success/award-SPE4A625V252D.json",
+      "sha256": "35aac13f2921de6499c7070232ae531b08d209e1c3b97fd39a8a61ee2eaaf309"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/awards/capture-success/award-SPE4A625V346U.json",
+      "sha256": "91b533975efd0c4f0dc3d33e33569004f2ba2979887c0013e6bcff87135d688c"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/awards/capture-success/award-SPE4A625V4508.json",
+      "sha256": "9c20cdfd1dfbb67ef26b98b90dd24088f3c295b90dde0b8562ab41144c5f508f"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/awards/capture-success/award-SPE4A626P5931.json",
+      "sha256": "46829719b252ea402198a5c6f25ac0f6bdeee3255aea82e05fc3340624351317"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/awards/capture-success/award-SPE4A626V138W.json",
+      "sha256": "bbbd3762d933913f279e9147d5aa792fa1bdf86f7523ba7075b61c0949112f1c"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/awards/observations.json",
+      "sha256": "90a2a69d999028899a86737857cac308e78633ab4963190e7c41b66550f7f22d"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/current/observations.json",
+      "sha256": "76c3978c4d9cff03bfcbbadc019fd27699761ef0b0833a8df3e065026f21b401"
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/identity/entity_records.json",
+      "sha256": "bf6e0fa95b2371545d02991b1a40e5f1d76f610f0e195088c42e84e70bbbf0d7"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/REPORT.md",
+      "sha256": "366a10e2c65cbd5a7346e3af192c74367d566d4227dc9709811ae9308c43d9ab"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/acquire.py",
+      "sha256": "34afaa31917d79161198a955112569e3a564852493c7b4861a89079fcb634e7f"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/detail-capture/detail-75N98026F00268.json",
+      "sha256": "533fd57d983ca645a533502f48df537134ba6bad969a3dbcf063a7c03ea9e2e2"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/missingness.json",
+      "sha256": "30012f14df6cd907dbc3a5ba917b9674414bde0e37273443eee152e48113f66f"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/parties/REPORT.md",
+      "sha256": "306d89544144c3fac6d13d8a6af1ee5771d7a2a8d768b190d82388642ceba191"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/rejected_comparators.json",
+      "sha256": "88de962fb4bf609a9549746ac6341a63b96b20fe06d5a24890ed040590df3aa6"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/request_ledger.json",
+      "sha256": "9c2668941111446e23f1f6fbdbbe8052cc0e02081e01cf6dcea067b6f7ba2894"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/selected/dla-award-page2.txt",
+      "sha256": "817827da5cf774defca599bd9432fb012427eb95ebbcabc1759ea127334e06ff"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/selected/dla-award-page3.txt",
+      "sha256": "ea890b6d25f7ff983162d71de16b265ba4fa88ea9c627b673d7e41ae99e95beb"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/selected/dla-award-page4.txt",
+      "sha256": "2a4198fba2fed895b47fa557d763af8beb819f915b8ed875fd849ea2e6500d9b"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/selected/dla-award-page5-selected.txt",
+      "sha256": "264772e6c86d41d608cf76c57c11cd3cb7344ad55ef80dc0f8b8a54791fbb857"
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30/sources.json",
+      "sha256": "705d5deb265e77bbc5ec18c69e90deb309f4f5b175662dbf3e7b1dd20d7e448c"
+    },
+    {
+      "path": "research/us-integrity/investigations/single-case-followup-2026-10-30/bids/acquire_public_records.py",
+      "sha256": "1e0b8342a34eda02eb8bf9e17b4f34cc613d06835fa2267dc246c82c40d3a48e"
+    },
+    {
+      "path": "research/us-integrity/investigations/single-case-followup-2026-10-30/market-terms/observations.json",
+      "sha256": "7556e452fb2b6034523fdad602c08256d8f7ae1e60e9ac13430066959681de47"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/REPORT.md",
+      "sha256": "be917e974d379e9e741f988c4cdeb7c328d8d293637f554abb5be58c111705cd"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/RUN-LEDGER.md",
+      "sha256": "e7d22450a892b125e9e243775fbb7297c3a8d3bfac798531615aa80f0223ea24"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/SELECTION.json",
+      "sha256": "77fc3aebe5435620b7e8c3dd5b6dabc3e9b81cd9c534a6c30a33904b74a98de5"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/common-bolt/REPORT.md",
+      "sha256": "079e9fe8ab55d04866cb40bf196ab5d77d5338463690e459a248e35bb49d4590"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/common-bolt/VALIDATION.json",
+      "sha256": "61cffdbe79f1330f1a87ce2a33f3213bde5e3216562c74ecc691df57aac28bab"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/common-bolt/company-acquisition.json",
+      "sha256": "832d2de4342c6bb9acae4235feb5891c22f6ea2625b38e90806eea45813742be"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/common-bolt/manifest.json",
+      "sha256": "d542239c4766e895312366dd28f703070d886c710b43649415dca5e869334ff0"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/common-bolt/observations.json",
+      "sha256": "ee1ef0a5bb438822151d948be5889557fea3d5632cbc4a851b17de0ff5fd0c62"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/common-bolt/prior-inputs.json",
+      "sha256": "9ec045844e2a163f7ea2b7de8b6fd13933b1c3a8486cd5553d84a6d9e51618af"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/common-bolt/query-log.json",
+      "sha256": "8ee66de978fe27ce903966d85e51f5cc2202fed0b0705eeb4f8295551ff899f0"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/common-bolt/rfq-acquisition.json",
+      "sha256": "276fa27883428a696fca6b8f4de05a1efff7ff8d9df3214449c39d1ca7799cf1"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/common-bolt/selected/suburban-product.json",
+      "sha256": "afb323ffbb32871aaac28c88d58e26e46240c45b7930fbcc194d7fa3d62d1650"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/common-bolt/sources.json",
+      "sha256": "02202b43bdf18ad2062e2fb6878b60c15cb31bdd3f8ceca34241cd5b1dd01f28"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/defibrillator/REPORT.md",
+      "sha256": "84366c1967a775fe98e121291196b83c60207aaa8bb45a5fa554a394d06b58b2"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/defibrillator/VALIDATION.json",
+      "sha256": "acafb0932399a7fd5cfa411fb9fcf7023f2354e476ad5e07181f33d00bc8e635"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/defibrillator/award-capture/detail-36C25926P0313.json",
+      "sha256": "e1b52dae998a0cff447a61c7eae61be747ccd98cde5cad1df335fa0702b968e3"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/defibrillator/award-capture/detail-75N98026F00268.json",
+      "sha256": "533fd57d983ca645a533502f48df537134ba6bad969a3dbcf063a7c03ea9e2e2"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/defibrillator/award-capture/detail-75N98026F00301.json",
+      "sha256": "9b5afbe904b8d660bafcfbe5148f3888f6d1c33b7fb482ffed23d043981e278c"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/defibrillator/award-capture/manifest.json",
+      "sha256": "5238bbdb60f65d646c9f83607e8796af7bd9d8315e2b41d1f9d85686899effb2"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/defibrillator/bundle-manifest.json",
+      "sha256": "4c4a54f1fb1820be82dc5d447fcb32e17b02cf3b4cb9c1e3c9f344dbbabde108"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/defibrillator/gsa-original-attempt.json",
+      "sha256": "6893277e6c77d49a6b7b937247bce45356837c49498a958f9442cd1133c141f2"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/defibrillator/observations.json",
+      "sha256": "2d71d1a46cafee7ce4fca3faa2ef32ddb37cc53ec3111917b928646e2f89b39f"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/defibrillator/prior-inputs.json",
+      "sha256": "8253e0f2b58a2371ae919ff90d63700b64b674f84ea9ba216cfe2c887c0b6f21"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/defibrillator/query-log.json",
+      "sha256": "db87e46189bb08782209482b4b818ca099f79d4a6416594a2b6d8c11b47e0ea4"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/defibrillator/sam-route-attempts.json",
+      "sha256": "541f0af077e4b21782962d972424a3e07468f5179ec9cc5564ed440d38ae9dbf"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/defibrillator/selected/web-observations.json",
+      "sha256": "10d0ea4764d9df04ad9ca5e26e9c5ae4f0b160d17e591995351aec4098defb73"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/defibrillator/sources.json",
+      "sha256": "7f381c2b4c529c1295d4fba035a27b1ef95d32bb559196abc97a0bc783e9b6c4"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/municipal-benchmarks/REPORT.md",
+      "sha256": "238945ad73840db88d6bf2a5c9d794b737f5247a5113739e3c3d71316efe994c"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/municipal-benchmarks/acquisition.json",
+      "sha256": "19e8cffd4dc0ce340def81385db557e75ea4779607c64d8e063aa33115a1563a"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/municipal-benchmarks/manifest.json",
+      "sha256": "48bbcf6d41520f3acd995e9507cbee314cb95126809c644d7a3429464b96fa07"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/municipal-benchmarks/observations.json",
+      "sha256": "967a689008dcd179210332392b6ac68f6599d2b33385ae2d1e84d8fae209273c"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/municipal-benchmarks/query-log.json",
+      "sha256": "3d3dfce5c4f336c80180e566bcbdd79267afc914f3bce1e02915672bdc4d036d"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/municipal-benchmarks/selected/cedar-accessory-rows.txt",
+      "sha256": "175130365f2dc44676f1cb0a475f1e862b8b73e61463cb751e1160a56701fd9d"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/municipal-benchmarks/selected/fairview-quote-accessory-table.png",
+      "sha256": "db14d2987b86099c3829b856dfb5d395b95e52b990e74a7add15ce5fa1b9744b"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/municipal-benchmarks/sources.json",
+      "sha256": "4ff618a441cf37e0f5324c19463a1071c86ecaf5f446b27a62e5f7d26dbf60fa"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/municipal-benchmarks/verify.py",
+      "sha256": "a606d82b53e59b012b7e0b095ac8c867a06a4c90c5cfb5959521f4d75a3ca7fc"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/review/36C25926P0313-independent.json",
+      "sha256": "87022cc01f0c0ac12b19dc4fb0b5e921991b55bd2cc316d42d8498561d66fa9b"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/review/75N98026F00301-independent.json",
+      "sha256": "9d4950786d109ca5a6fb8bc80564443a2c3c3c784d5f92ab6c36e6b22654335c"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/review/75N98026F00301-wrong-agency-attempt.json",
+      "sha256": "b4d94e5e499426c8724a6317fde87fb5f7d8a9eee1b16de9b231d95d5ef8adf7"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/review/REPORT.md",
+      "sha256": "6fa403e4a3fed6c71f981aeb71bb95032782e5fbfd7e01bb524f24b301461b8b"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/review/SPETA618P0906-independent.json",
+      "sha256": "891edaa257a5d8f7adefef640705de6707b5b266a8e6664dda0aa4a9f9cbe8e5"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/review/SPETA618P1329-independent.json",
+      "sha256": "18a57dcc253dfa8ea1e1c71f1c597be6549893b0de6355333f72259a8d5a8890"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/review/independent-rechecks.json",
+      "sha256": "143186259e9d6d62dda05b4de27f187e627b4d86e9312283e939e18a82b6f610"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/review/municipal-independent-observations.json",
+      "sha256": "1b833a87af70acf952da59c8ca0edfd0fc059a06bcb0af50574f65184df32e4c"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/review/verification.json",
+      "sha256": "726350b7ffbc41b142e29439f470a53101a913227f2269540bced17afd67f176"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/review/verify_case.py",
+      "sha256": "5b214c8431bb074d1142d559e40bdfadc7a1ba65111de62e1e6b1df4341e422a"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/REPORT.md",
+      "sha256": "777d2b4c61e7f3b3066aa77a93a4e7172996fee984e65554b8fb6c25e1115136"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/VALIDATION.json",
+      "sha256": "34e09de38280228c6be610bb2d27e6f66456181ca0223c32e992d49c51237847"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/acquisition/api-SPETA618P0906.json",
+      "sha256": "2ae0649cc938ee0e0b0a609c4f168b2723d9f9334001ab0a2ce2fff627caefab"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/acquisition/api-SPETA618P1329.json",
+      "sha256": "1d8ecea1165cbbe0f7dc1fd52a3252d1ea7988185edec55b825971051086e5b0"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/acquisition/api-manifest.json",
+      "sha256": "311e1047d423df7622f358c242fbdd0fffd7dc7f9872349df91c18b76790280a"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/acquisition/dibbs-1.json",
+      "sha256": "068b26cca7d090d8fc88db6b3cdeaa203052875b9ecc6740cab5731e5fc818a7"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/acquisition/dibbs-2.json",
+      "sha256": "41bbc48c1a52e29bb4fe07673d3f8b0c8b416baa36a8982e7153689f1442269e"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/acquisition/dibbs-3.json",
+      "sha256": "02add27e917c2377595b1b3471d21a12d517c05d6a56ebcc7673b54e016cc7fa"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/acquisition/failed-search-SPE4A623F212Y.request.json",
+      "sha256": "80ad9a9dbbbfddb45d3334245cbfdd9b009d65e0072bc5780ea0e0ad35ed578e"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/acquisition/failed-search-SPE4A623F244T.request.json",
+      "sha256": "56a8b3141874ff97785fbead94ab8ca005be11b502cfa9244d0ca7c07f4dc5a6"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/acquisition/failed-search-manifest.json",
+      "sha256": "904c71ed4431dc779c37192438ee7f514ee21fff71e49203e0307a6ba70c2e53"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/bundle-manifest.json",
+      "sha256": "334b2ca4f97b4a4680530b4e0d4c53e0ea9c04b961e006ad54434b1d70d155fb"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/observations.json",
+      "sha256": "8215f800171d170c3cf94992333c3367cea736ee6c9bac7d3836738d62b44783"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/prior-inputs.json",
+      "sha256": "6c6ab2e7cfddd5bf5d9d6a100c77b5be147b188c6e34dcec78374222c99d1f04"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/query-log.json",
+      "sha256": "7c62a7e6bc8a6c60c6b8ab1d6c4c2570fd5586440b205c50298c1161664a5f66"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/selected/dibbs-access-results.json",
+      "sha256": "683e5d622943ef3cb14e0b16a36214c7ad32514eb1d23a7de6cbd9df48854916"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/selected/other-pointers.json",
+      "sha256": "133d9017b3fcfc7807179cd9c4d6018d9ecdefae64b8fc8db0fc1619bbfe4dd1"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/selected/secondary-history-pointers.json",
+      "sha256": "11ffe02c8c72c2b998af238d821eb657ae0d0398ddfdf352962ff033a9ff50a0"
+    },
+    {
+      "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/special-bolt/sources.json",
+      "sha256": "fa5a1d0b00ceb9198d41fe374876c4dfbd0cb452c3ac278ac1c82c19b6b18e70"
+    },
+    {
+      "path": "research/us-integrity/price-agents/research-market/REPORT.md",
+      "sha256": "1fe1d9958bf11fa29026af655a53132340f426331596defdb28877751a6a5cd4"
+    }
+  ]
+}

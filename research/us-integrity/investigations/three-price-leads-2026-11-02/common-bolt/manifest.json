@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-02",
+  "scope": "Exact written public packet bytes; not a hash of every consulted website",
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "079e9fe8ab55d04866cb40bf196ab5d77d5338463690e459a248e35bb49d4590",
+      "bytes": 9230
+    },
+    {
+      "path": "VALIDATION.json",
+      "sha256": "61cffdbe79f1330f1a87ce2a33f3213bde5e3216562c74ecc691df57aac28bab",
+      "bytes": 861
+    },
+    {
+      "path": "company-acquisition.json",
+      "sha256": "832d2de4342c6bb9acae4235feb5891c22f6ea2625b38e90806eea45813742be",
+      "bytes": 1874
+    },
+    {
+      "path": "observations.json",
+      "sha256": "ee1ef0a5bb438822151d948be5889557fea3d5632cbc4a851b17de0ff5fd0c62",
+      "bytes": 15549
+    },
+    {
+      "path": "prior-inputs.json",
+      "sha256": "9ec045844e2a163f7ea2b7de8b6fd13933b1c3a8486cd5553d84a6d9e51618af",
+      "bytes": 2690
+    },
+    {
+      "path": "query-log.json",
+      "sha256": "8ee66de978fe27ce903966d85e51f5cc2202fed0b0705eeb4f8295551ff899f0",
+      "bytes": 2408
+    },
+    {
+      "path": "rfq-acquisition.json",
+      "sha256": "276fa27883428a696fca6b8f4de05a1efff7ff8d9df3214449c39d1ca7799cf1",
+      "bytes": 4993
+    },
+    {
+      "path": "selected/suburban-product.json",
+      "sha256": "afb323ffbb32871aaac28c88d58e26e46240c45b7930fbcc194d7fa3d62d1650",
+      "bytes": 943
+    },
+    {
+      "path": "sources.json",
+      "sha256": "02202b43bdf18ad2062e2fb6878b60c15cb31bdd3f8ceca34241cd5b1dd01f28",
+      "bytes": 5366
+    }
+  ]
+}

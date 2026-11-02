@@ -4,7 +4,7 @@ type: "standards_reference_observation"
 title: "ASME PIN system and edition do not supply the exact NSN crosswalk"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

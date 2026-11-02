@@ -4,7 +4,7 @@ type: "research_question"
 title: "Unrestricted authoritative item characteristics and applicable drawing/specification revision for NSN 5306016864912"
 status: "planned"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

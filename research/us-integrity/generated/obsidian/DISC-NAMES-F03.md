@@ -4,7 +4,7 @@ type: "finding"
 title: "The two AWS names differ by terminal punctuation and have different reported UEIs and VA/WA profile states."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

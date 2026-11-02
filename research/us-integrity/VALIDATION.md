@@ -1,6 +1,14 @@
 # Validation and remaining limits
 
-Verified 30 October 2026 against the files in this branch. This record concerns the research software and supplied evidence, not a forensic conclusion about the sampled recipients.
+Latest verification: **2 November 2026**. This record concerns the research software and supplied evidence, not a forensic conclusion about the sampled recipients.
+
+The [three-lead continuation](investigations/three-price-leads-2026-11-02/REPORT.md) passed **223 tests in a clean staged Git export**, the separate source/arithmetic verifier, public graph validation, deterministic assembly and all **1,554 note/wiki-link checks**. Its [validation receipt](investigations/three-price-leads-2026-11-02/VALIDATION.json) records the tested tree and exact scope. All 1,500 prior nodes, 3,733 prior semantic relationships and five historical extension files remain unchanged. The graph now contains **1,553 nodes, 3,829 edges and 473 sources**: 53 new nodes, 47 explicit relationships and 49 generated source relationships.
+
+The independent producer review pins 91 artifacts; the graph extension pins 93. Three exact-SKU municipal quotation pairs reproduce a 7/6 ratio across dates 405 days apart. Four newly captured official award observations retain aggregate obligation scope. There are zero newly qualified excessive-price comparators, additive money measures, paid-loss estimates or new person allegations. Quotation differences, contract-designated suppliers, issuer acquisition statements and reported parents are not cash-transfer or beneficial-ownership proofs. The graph reviewer corrected the approved-source citation to include its original page-4 continuation before acceptance.
+
+Current canonical serialization digest: `bdc413010f31384ae0664df2ff903a615fe6da0180f9071a2384dc07001ed33e`. Current formatted graph file SHA256: `9bb3910ca211f9ad74b593bb3b0bf8a4f83b07daf0db6598c16bcb9fb8a17d4d`. The graph view date advanced to 2 November; historical source consultation dates did not change.
+
+The following table and sections preserve the earlier **30 October 2026** verification record and its historical counts.
 
 | Check | Result |
 |---|---|

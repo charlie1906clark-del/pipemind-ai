@@ -1,0 +1,179 @@
+{
+  "as_of": "2026-11-02",
+  "reviewer": "native separate reviewer session /root/nov2_price_review",
+  "independence_scope": "Separate agent reading primary source views and retained evidence, not an authenticated external audit or independently acquired raw bytes unless explicitly recorded.",
+  "operations": [
+    {
+      "id": "RECHECK-01",
+      "kind": "web_open_url",
+      "url": "https://www.gsaadvantage.gov/ref_text/36F79720D0041/1124H2.3WSHBQ_36F79720D0041_TRILLAMEDFSSPRICELIST5152026.PDF",
+      "result": "404 reported by web tool",
+      "ref": "turn329view0"
+    },
+    {
+      "id": "RECHECK-02",
+      "kind": "web_open_existing_source_ref",
+      "input_ref": "turn308view0",
+      "result_ref": "turn330view0",
+      "result": "Official GSA-hosted PDF parsed source view available; 300 lines returned. This is an independent read of the retrievable source view, not an independent original-byte download.",
+      "observations": [
+        {
+          "locator": "lines 8-10",
+          "claim": "Contract 36F79720D0041; contract period Jan 1 2020-Dec 31 2029; updated May 15 2026, modification 25."
+        },
+        {
+          "locator": "lines 67-76",
+          "claim": "Terms name Stryker entities among suppliers and say quantity discounts none; no actual NIH item or supplier invoice established."
+        },
+        {
+          "locator": "lines 242-249",
+          "claim": "UEI GW9FLBWB5625; FSS products and pricing rows do appear after the terms. Visible product rows include hoses and anesthesia equipment; do not describe the entire retrieved view as lacking product prices."
+        }
+      ]
+    },
+    {
+      "id": "RECHECK-03",
+      "kind": "in_document_find",
+      "pattern": "LIFEPAK",
+      "source_ref": "turn330view0",
+      "result_ref": "turn331view0",
+      "result": "No matching text in available parsed source view; does not establish absence from complete underlying PDF."
+    },
+    {
+      "id": "RECHECK-04",
+      "kind": "in_document_find",
+      "pattern": "11141",
+      "source_ref": "turn330view0",
+      "result_ref": "turn331view1",
+      "result": "No matching text in available parsed source view; does not establish absence from complete underlying PDF."
+    },
+    {
+      "id": "RECHECK-05",
+      "kind": "in_document_find",
+      "pattern": "defibrillator",
+      "source_ref": "turn330view0",
+      "result_ref": "turn331view2",
+      "result": "No matching text in available parsed source view; does not establish absence from complete underlying PDF."
+    },
+    {
+      "id": "RECHECK-06",
+      "kind": "in_document_find",
+      "pattern": "99577",
+      "source_ref": "turn330view0",
+      "result_ref": "turn331view3",
+      "result": "No matching text in available parsed source view; does not establish absence from complete underlying PDF."
+    },
+    {
+      "id": "RECHECK-07",
+      "kind": "direct_public_api_get",
+      "path": "SPETA618P1329-independent.json",
+      "result": "HTTP200; original response independently received. Obligations/recipient/office confirmed; no primary NSN/quantity acquired."
+    },
+    {
+      "id": "RECHECK-08",
+      "kind": "direct_public_api_get",
+      "path": "SPETA618P0906-independent.json",
+      "result": "HTTP200; original response independently received. Obligations/recipient/office confirmed; no primary NSN/quantity acquired."
+    },
+    {
+      "id": "RECHECK-09",
+      "kind": "web_open_url",
+      "url": "https://cedarlakein.gov/Documents/Agenda_Minutes/Town_Council/2026/2026-04-21_Town_Council_Packet.html",
+      "ref": "turn336view0",
+      "result": "Municipal published accessible-HTML packet read."
+    },
+    {
+      "id": "RECHECK-10",
+      "kind": "web_open_url",
+      "url": "https://www.fairviewparkohio.gov/AgendaCenter/ViewFile/ArchivedAgenda/_05192025-318",
+      "ref": "turn336view1",
+      "result": "Web tool reported400; no source contents acquired through this URL open."
+    },
+    {
+      "id": "RECHECK-11",
+      "kind": "in_document_find",
+      "source_ref": "turn336view0",
+      "pattern": "11335-000001",
+      "result_ref": "turn337view0",
+      "result": "Exact SKU, three prices and bundled terms found in municipal accessible-HTML source."
+    },
+    {
+      "id": "RECHECK-12",
+      "kind": "in_document_find",
+      "source_ref": "turn336view0",
+      "pattern": "11244904",
+      "result_ref": "turn337view1",
+      "result": "Quote identity/date and scope read."
+    },
+    {
+      "id": "RECHECK-13",
+      "kind": "web_open_existing_source_ref",
+      "input_ref": "turn334view1",
+      "result_ref": "turn338view0",
+      "result": "Municipal PDF parsed view independently read;quote11063850 March7,2025; three matching SKUs and 2025pricing-schedule statement."
+    },
+    {
+      "id": "RECHECK-14",
+      "kind": "web_open_url",
+      "url": "https://www.fieldfastener.com/blog/field-acquires-cascade-nut-and-bolt-inc",
+      "result_ref": "turn341view0",
+      "result": "Issuer September1,2024 announcement of Cascade acquisition; AboutField reports Derry acquisition of Field in1990. No acquisition consideration or current beneficial-owner verification."
+    },
+    {
+      "id": "RECHECK-15",
+      "kind": "direct_public_api_get_derived_url_error",
+      "path": "75N98026F00301-wrong-agency-attempt.json",
+      "result": "Reviewer initially constructed URL using top-tier075 instead of observed subtier7529.404 retained; not evidence of absent award. Correct observed producer URL used next."
+    },
+    {
+      "id": "RECHECK-16",
+      "kind": "direct_public_api_get",
+      "path": "36C25926P0313-independent.json",
+      "result": "HTTP200; exact VA peer recipient,obligation and description confirmed; quantities/lineprices unavailable."
+    },
+    {
+      "id": "RECHECK-17",
+      "kind": "direct_public_api_get",
+      "path": "75N98026F00301-independent.json",
+      "result": "HTTP200 using observed exact URL; direct Stryker recipient/parent/obligation/description confirmed; quantities/lineprices unavailable."
+    },
+    {
+      "id": "RECHECK-18",
+      "kind": "local_original_document_hash_and_image_read",
+      "paths": [
+        "/workspace/scratch/1ee7d7525a37/nov2-municipal-raw/fairview-park.pdf",
+        "/workspace/scratch/1ee7d7525a37/nov2-municipal-raw/fairview-page-104.png",
+        "/workspace/scratch/1ee7d7525a37/nov2-municipal-raw/fairview-page-105.png"
+      ],
+      "result": "Checked original retained PDF hash, visually inspected root-rendered pages104/105, and confirmed threeprice rows, ownSKU042, trade-in, positive modemline, total and2025pricing-schedule statement. Root acquired original; reviewer did not independently download it."
+    },
+    {
+      "id": "RECHECK-19",
+      "kind": "web_open_url",
+      "url": "https://www.stryker.com/content/dam/stryker/ems/resources/accessory-catalogs/LIFEPAK%2035%20Accessory%20Catalogue.pdf",
+      "result_ref": "turn344view0",
+      "result": "Manufacturer PDF parsed view, physical page2 lines4-16, independently corroborates exact battery11335-000001, charger11140-000102 and North American hospital-grade cord11140-000131. Charger excludes AC cord. This is identity corroboration; no price. Document footer12/2025 means it is not a contemporaneous March2025 price source."
+    }
+  ],
+  "counts": {
+    "search_queries": 0,
+    "web_open_operations": 7,
+    "in_document_find_operations": 6,
+    "direct_public_api_get_attempts": 5,
+    "direct_public_api_get_successes": 4,
+    "confirmed_http_hops": "redirects and search-tool internals not measured",
+    "reviewer_original_api_response_bodies_received": 4,
+    "reviewer_original_api_response_bodies_archived": 0,
+    "selected_api_projections_retained": 4,
+    "local_quote_page_images_inspected": 2,
+    "local_original_pdf_hash_checks": 1
+  },
+  "budget": {
+    "initial_document_or_api_reads": 12,
+    "expanded_document_or_api_reads": 18,
+    "reason": "Root added a concrete two-municipality same-SKU quote comparison requiring independent source and image review; bounded expansion reported to root.",
+    "document_or_api_reads_used": 12,
+    "in_document_finds_reported_separately": 6
+  },
+  "local_pdf_sha256": "3d213de14532c8f1925ddb56f5bd035e43c0b0d945ddea09c8f7bd59ed25d7ac"
+}

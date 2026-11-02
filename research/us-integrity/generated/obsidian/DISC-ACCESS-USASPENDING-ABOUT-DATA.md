@@ -4,7 +4,7 @@ type: "source_access_observation"
 title: "award and financial context: documentation read; existing connector separately available"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

@@ -4,7 +4,7 @@ type: "market_product_observation"
 title: "Cox Hardware and Lumber: HB8F38.34"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

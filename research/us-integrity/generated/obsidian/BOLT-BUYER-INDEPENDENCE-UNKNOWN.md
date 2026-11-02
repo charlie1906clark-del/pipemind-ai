@@ -4,7 +4,7 @@ type: "research_question"
 title: "Buyer decision roles, bid independence and benefit relationships remain unverified"
 status: "unknown"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

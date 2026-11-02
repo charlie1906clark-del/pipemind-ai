@@ -1,0 +1,58 @@
+{
+  "sources": [
+    {
+      "id": "MUN-S01",
+      "title": "Fairview Park public agenda and Stryker quotation11063850",
+      "url": "https://www.fairviewparkohio.gov/AgendaCenter/ViewFile/ArchivedAgenda/_05192025-318",
+      "publisher": "City of Fairview Park",
+      "accessed_at": "2026-11-02",
+      "event_date": "2025-03-07",
+      "locator": "PhysicalPDFpages104\u2013105; accessorylines2\u20134page104",
+      "source_kind": "government-hosted seller quotation",
+      "original_body_sha256": "3d213de14532c8f1925ddb56f5bd035e43c0b0d945ddea09c8f7bd59ed25d7ac",
+      "original_body_in_public_repo": false,
+      "selected_path": "selected/fairview-quote-accessory-table.png",
+      "hash_scope": "Rendered crop physicalpage104 rectangle[45,448,582,545]scale2; not fullPDF",
+      "scope": "Quoted prices; no verified signedacceptance/payment",
+      "selected_sha256": "db14d2987b86099c3829b856dfb5d395b95e52b990e74a7add15ce5fa1b9744b"
+    },
+    {
+      "id": "MUN-S02",
+      "title": "Cedar Lake official accessible packet and quote11244904",
+      "url": "https://cedarlakein.gov/Documents/Agenda_Minutes/Town_Council/2026/2026-04-21_Town_Council_Packet.html",
+      "publisher": "Town of Cedar Lake",
+      "accessed_at": "2026-11-02",
+      "event_date": "2026-04-16",
+      "locator": "Stryker EMS+Finance Quote section equipmentlines11\u201313",
+      "source_kind": "government-owned accessibleHTML conversion",
+      "original_body_sha256": "603ce17cdf9838c82d74a33ecc2d79fdfdebf9047e173c7a12125f34bcae9c8d",
+      "original_body_in_public_repo": false,
+      "selected_path": "selected/cedar-accessory-rows.txt",
+      "hash_scope": "Three HTML table rows stripped totext, entitiesdecoded, whitespacecollapsed, cellsjoined; not wholeHTML or originalPDF",
+      "scope": "Quoted prices; originalunderlyingPDF notacquired; signedorder/paymentunverified",
+      "selected_sha256": "175130365f2dc44676f1cb0a475f1e862b8b73e61463cb751e1160a56701fd9d"
+    },
+    {
+      "id": "MUN-S03",
+      "title": "Stryker LIFEPAK35 accessory guide",
+      "url": "https://www.stryker.com/content/dam/stryker/ems/resources/accessory-catalogs/LIFEPAK%2035%20Accessory%20Catalogue.pdf",
+      "publisher": "Stryker",
+      "accessed_at": "2026-11-02",
+      "locator": "Power options section",
+      "source_kind": "manufacturer publication",
+      "original_body_in_public_repo": false,
+      "scope": "ThreeSKUidentities; chargerexcludescord; no price"
+    },
+    {
+      "id": "MUN-S04",
+      "title": "Stryker own battery catalogue",
+      "url": "https://shop.stryker.com/lifepak-flex-lithium-ion-battery/",
+      "publisher": "Stryker",
+      "accessed_at": "2026-11-02",
+      "locator": "Productnumber11335-000001 and price-login label",
+      "source_kind": "manufacturer catalogue",
+      "original_body_in_public_repo": false,
+      "scope": "SKU/usecorroboration; no executablehistoricalquote. Embeddedcurrentprice metadata notadopted asbenchmark."
+    }
+  ]
+}

@@ -4,7 +4,7 @@ type: "contract_line_observation"
 title: "SPE4A626PW775-0001"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 
@@ -103,3 +103,4 @@ This note records supplied sources; it does not independently establish fraud.
 ## Backlinks
 
 - [[FPP-AWARD-CONT_AWD_SPE4A626PW775_9700_-NONE-_-NONE-]]: awarded_clin — documented_fact (PA-E-7ec7baa4ef4c5a4b6586470c)
+- [[TL-20261102-SPECIAL]]: examines_documented_line — documented_fact (TL-20261102-E-1c2754808fdb189b5660)

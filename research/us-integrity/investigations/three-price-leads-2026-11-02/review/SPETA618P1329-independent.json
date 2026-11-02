@@ -1,0 +1,52 @@
+{
+  "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_SPETA618P1329_9700_-NONE-_-NONE-/",
+  "retrieved_at": "2026-11-02",
+  "http_status": 200,
+  "raw_sha256": "df4671bbe80f4e06a6120a20e0de0ecae8c4fe02f73c83a8e2f0d1d9d5146289",
+  "raw_bytes_archived": false,
+  "hash_scope": "Original response received in memory; selected projection retained separately",
+  "selected": {
+    "id": 342048169,
+    "generated_unique_award_id": "CONT_AWD_SPETA618P1329_9700_-NONE-_-NONE-",
+    "piid": "SPETA618P1329",
+    "date_signed": "2018-07-12",
+    "description": "8505677178!BOLT,EXTERNALLY REL",
+    "total_obligation": 6422.0,
+    "total_outlay": null,
+    "base_and_all_options_value": null,
+    "base_exercised_options_val": null,
+    "period_of_performance": {
+      "start_date": "2018-07-12",
+      "end_date": "2018-08-10",
+      "last_modified_date": "2019-05-11",
+      "potential_end_date": "2018-08-10 00:00:00"
+    },
+    "recipient": {
+      "recipient_name": "FREEDOM MILITARY SUPPLY AND SERVICE COMPANY",
+      "recipient_uei": "PXBXKS1W38L3"
+    },
+    "awarding_agency": {
+      "id": 1219,
+      "has_agency_page": true,
+      "toptier_agency": {
+        "name": "Department of Defense",
+        "code": "097",
+        "abbreviation": "DOD",
+        "slug": "department-of-defense"
+      },
+      "subtier_agency": {
+        "name": "Defense Logistics Agency",
+        "code": "97AS",
+        "abbreviation": "DLA"
+      },
+      "office_agency_name": "DLA OKLAHOMA CITY"
+    },
+    "latest_transaction_contract_data": {
+      "contract_award_type": null,
+      "extent_competed": "F",
+      "number_of_offers_received": "1",
+      "type_of_contract_pricing": "J",
+      "solicitation_identifier": null
+    }
+  }
+}

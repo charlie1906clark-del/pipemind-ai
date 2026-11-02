@@ -4,7 +4,7 @@ type: "source_access_observation"
 title: "catalog and packaging references: official search index available; direct requests 403"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

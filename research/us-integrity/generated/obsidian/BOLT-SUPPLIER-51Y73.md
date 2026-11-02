@@ -4,7 +4,7 @@ type: "supplier_identity_record"
 title: "CASCADE NUT & BOLT, INC"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 
@@ -61,3 +61,4 @@ This note records supplied sources; it does not independently establish fraud.
 
 - [[BOLT-AWARD-SPE4A625PK654]]: source_reports_award_recipient — documented_fact (BOLT-E-06b8f665184da581798e)
 - [[BOLT-TRACE-20261030]]: includes_supplier_observation — documented_fact (BOLT-E-cda0f14714ba9db1fad2)
+- [[TL-20261102-FIELD]]: issuer_reports_acquisition — documented_fact (TL-20261102-E-72ac484ff27f50bed711)

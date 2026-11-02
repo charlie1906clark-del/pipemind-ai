@@ -4,7 +4,7 @@ type: "source"
 title: "DLA original order page 2"
 status: "source"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 
@@ -39,5 +39,6 @@ None recorded.
 
 ## Backlinks
 
+- [[TL-20261102-SPECIAL-APPROVED-SOURCES]]: cites — documented_fact (edge-39a03a55ace1452b8050)
 - [[FPP-TP-AWARD-W775]]: cites — documented_fact (edge-831b8de348e32d51c000)
 - [[FPP-TP-PART-39-8820-501]]: cites — documented_fact (edge-a5d3fea34ac9495cff28)

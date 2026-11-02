@@ -15,7 +15,7 @@ from investigation_extensions import load_approved_extensions
 ROOT = Path(__file__).resolve().parents[1]
 DAY = '2026-10-29'
 # Keep historical source consultation dates unchanged when adding a later run.
-GRAPH_AS_OF = '2026-10-30'
+GRAPH_AS_OF = '2026-11-02'
 nodes, edges, by_id, aliases, urls = [], [], {}, {}, {}
 
 # Reviewed legal events, never inferred from keywords inside prose/negations.

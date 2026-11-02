@@ -1,0 +1,60 @@
+{
+  "records": [
+    {
+      "id": "rfq-Q0688",
+      "source_url": "https://www.dibbs.bsm.dla.mil/rfq/rfqrec.aspx?sn=SPE4A626Q0688",
+      "url_lineage": "Exact solicitation ID from primary SAM search text; standard observed public RFQ record URL pattern",
+      "observed_at": "2026-11-02T12:12:36.864053+00:00",
+      "operations": [
+        {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.dibbs.bsm.dla.mil/dodwarning.aspx?goto=/rfq/rfqrec.aspx?sn=spe4a626q0688",
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "method": "POST ordinary public notice consent",
+          "status": 200,
+          "final_url": "https://www.dibbs.bsm.dla.mil//rfq/rfqrec.aspx?sn=spe4a626q0688",
+          "content_type": "text/html; charset=utf-8"
+        }
+      ],
+      "max_operations": 2,
+      "hidden_form_values_retained": false,
+      "original_body_archived_publicly": false,
+      "outcome": "html_acquired",
+      "original_sha256": "1f7c074087989938c2eb1ae8b8fac7c7a5dd3e49c9bc37d0222322cdafa7216a",
+      "original_bytes": 41157,
+      "scratch_filename": "rfq-Q0688.html"
+    },
+    {
+      "id": "rfq-T41QH",
+      "source_url": "https://www.dibbs.bsm.dla.mil/rfq/rfqrec.aspx?sn=SPE4A625T41QH",
+      "url_lineage": "Official link observed on HigherGov pointer",
+      "observed_at": "2026-11-02T12:12:54.700705+00:00",
+      "operations": [
+        {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.dibbs.bsm.dla.mil/dodwarning.aspx?goto=/rfq/rfqrec.aspx?sn=spe4a625t41qh",
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "method": "POST ordinary public notice consent",
+          "status": 200,
+          "final_url": "https://www.dibbs.bsm.dla.mil//rfq/rfqrec.aspx?sn=spe4a625t41qh",
+          "content_type": "text/html; charset=utf-8"
+        }
+      ],
+      "max_operations": 2,
+      "hidden_form_values_retained": false,
+      "original_body_archived_publicly": false,
+      "outcome": "html_acquired",
+      "original_sha256": "59e1aeaa116a97fc3c198de40b5259d7d0e96b99f6c78e7b066a49d07171bd03",
+      "original_bytes": 41157,
+      "scratch_filename": "rfq-T41QH.html"
+    }
+  ],
+  "operation_count": 4,
+  "counter_scope": "urllib opener operations; redirects may issue additional HTTP requests; no hidden form values retained"
+}

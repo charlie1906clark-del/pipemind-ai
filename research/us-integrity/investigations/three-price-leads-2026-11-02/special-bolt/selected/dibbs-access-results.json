@@ -1,0 +1,56 @@
+[
+  {
+    "id": "rfq-Q0688",
+    "source_url": "https://www.dibbs.bsm.dla.mil/rfq/rfqrec.aspx?sn=SPE4A626Q0688",
+    "observed_at": "2026-11-02T12:12:36.864053+00:00",
+    "original_sha256": "1f7c074087989938c2eb1ae8b8fac7c7a5dd3e49c9bc37d0222322cdafa7216a",
+    "selected_message": "No Public RFQs are on file for this search criteria.",
+    "interpretation": "Current endpoint result only; does not establish historical absence, concealment, or cancellation.",
+    "original_body_archived_publicly": false
+  },
+  {
+    "id": "rfq-T41QH",
+    "source_url": "https://www.dibbs.bsm.dla.mil/rfq/rfqrec.aspx?sn=SPE4A625T41QH",
+    "observed_at": "2026-11-02T12:12:54.700705+00:00",
+    "original_sha256": "59e1aeaa116a97fc3c198de40b5259d7d0e96b99f6c78e7b066a49d07171bd03",
+    "selected_message": "No Public RFQs are on file for this search criteria.",
+    "interpretation": "Current endpoint result only; does not establish historical absence, concealment, or cancellation.",
+    "original_body_archived_publicly": false
+  },
+  {
+    "id": "RFQ-Q0688",
+    "source_url": "https://dibbs2.bsm.dla.mil/Downloads/RFQ/8/SPE4A626Q0688.PDF",
+    "observed_at": "2026-11-02T12:14:54.213616+00:00",
+    "original_sha256": "7b076851b9f7c85b0922766abefd713499f0cfaeed5609a3c801fb3114ef7705",
+    "selected_message": "File was not found",
+    "interpretation": "Current endpoint result only; does not establish historical absence, concealment, or cancellation.",
+    "original_body_archived_publicly": false
+  },
+  {
+    "id": "RFQ-T41QH",
+    "source_url": "https://dibbs2.bsm.dla.mil/Downloads/RFQ/H/SPE4A625T41QH.PDF",
+    "observed_at": "2026-11-02T12:15:04.267524+00:00",
+    "original_sha256": "8f89844407f898aa1eb99ca89c0e34b1909ccaeac531adf3197b7fb5ac0b8a91",
+    "selected_message": "File was not found",
+    "interpretation": "Current endpoint result only; does not establish historical absence, concealment, or cancellation.",
+    "original_body_archived_publicly": false
+  },
+  {
+    "id": "award-SPETA618P1329",
+    "source_url": "https://www.dibbs.bsm.dla.mil/Awards/AwdRec.aspx?contract=SPETA618P1329&dlv=",
+    "observed_at": "2026-11-02T12:16:42.082837+00:00",
+    "original_sha256": "95fbdb7d1d7fb68c05f7377fb4dfb42f77b7f1fc788cc62ccd4f7b8e6f1e6407",
+    "selected_message": "No Awards are on file for this search criteria.",
+    "interpretation": "Current endpoint result only; does not establish historical absence, concealment, or cancellation.",
+    "original_body_archived_publicly": false
+  },
+  {
+    "id": "award-SPETA618P0906",
+    "source_url": "https://www.dibbs.bsm.dla.mil/Awards/AwdRec.aspx?contract=SPETA618P0906&dlv=",
+    "observed_at": "2026-11-02T12:17:00.652024+00:00",
+    "original_sha256": "1c1ad8d6efd321bbb8151a26ae4e27f32603a6331bac243195e0c74a329df83b",
+    "selected_message": "No Awards are on file for this search criteria.",
+    "interpretation": "Current endpoint result only; does not establish historical absence, concealment, or cancellation.",
+    "original_body_archived_publicly": false
+  }
+]

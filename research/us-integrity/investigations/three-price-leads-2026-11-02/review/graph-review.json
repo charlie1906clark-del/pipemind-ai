@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-11-02",
+  "reviewer": "/root/nov2_price_review",
+  "status": "accepted_with_evidence_limits",
+  "scope": "Separate review of additive graph projection; does not modify original producer-review receipt",
+  "producer_review_sha256": "604449f9656d9d722113b4bfd1d2f5c935a9602ae7e64c0c89177132b7e9ee5e",
+  "graph_extension": {
+    "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/graph-extension.json",
+    "sha256": "10644a91afa43403a487c78a2b1dc161c71c413c74e1139b03657a7872751063",
+    "nodes": 53,
+    "explicit_edges": 47,
+    "source_nodes": 25,
+    "input_pins_verified": 93
+  },
+  "builder": {
+    "path": "research/us-integrity/investigations/three-price-leads-2026-11-02/build_graph_extension.py",
+    "sha256": "856f216c06cba7e7bbbd9d865e690371ae77fdae534a0a482d101178e4086146"
+  },
+  "checks": [
+    "All93 declared input pins and all archived selection hashes match current bytes",
+    "All53 node IDs and47 explicit edge IDs unique; all source references and endpoints resolve in proposed plus existing graph",
+    "No new additive money properties; quotes and obligations not represented as paid transfers",
+    "Three quote-pair values match reviewed municipal selections and exact7/6 arithmetic; quote acceptance/payment and federal joins remain unverified",
+    "Four new official award observations preserve unverified unit prices, quantities or item identity and no cash assertion",
+    "Secondary medical pointers retain unverified original/as-awarded contents and division prohibitions",
+    "Field/Derry issuer relationships remain distinct from current beneficial ownership or cash; Stryker generic OEM label remains distinct from precise legal-entity UEIs",
+    "Eight approved CAGE observation now cites retained pages2,3,4 with exact source hashes and does not imply eight bidders"
+  ],
+  "correction_before_acceptance": {
+    "initial_graph_sha256": "ff87d132ed808d7ba2863a391104a60ed178e413078c29af8e77ffed0045e391",
+    "issue": "Initial eight-CAGE observation cited pages2 and3; seven of eight CAGE entries are on page4",
+    "resolution": "Integrator added separately hashed page4 source and attached it to the observation and related edges; reviewer verified page4 contents and final projection"
+  },
+  "limitations": [
+    "This review checks projection fidelity; it does not establish fraud, paid loss or qualified overpricing",
+    "Existing full-graph preservation and integration are separately checked by coordinator",
+    "Source bytes archived flags describe retained selections where scope explicitly says selected projection; original full-source archive not inferred",
+    "Graph and builder changes after the pinned hashes require another review"
+  ]
+}

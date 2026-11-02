@@ -1,0 +1,42 @@
+{
+  "queries": [
+    {
+      "engine": "system1",
+      "query": "\"70335000046\" price purchase"
+    },
+    {
+      "engine": "system1",
+      "query": "\"LIFEPAK 35\" \"quote\" \"2026\" site:gov"
+    },
+    {
+      "engine": "system1",
+      "query": "\"LIFEPAK 35\" \"unit price\" site:gov"
+    },
+    {
+      "engine": "system2",
+      "query": "\"11335-000001\" \"1,000\" Stryker"
+    },
+    {
+      "engine": "system2",
+      "query": "\"11140-000102\" \"3,000\" Stryker contract"
+    },
+    {
+      "engine": "system1",
+      "query": "\"11335-000001\" \"discount\" Stryker"
+    },
+    {
+      "engine": "system1",
+      "query": "\"11140-000102\" \"Sell Price\" site:gov"
+    }
+  ],
+  "operations": {
+    "search_queries": 7,
+    "web_opens": 7,
+    "web_finds": 4,
+    "direct_public_GET_attempts": 2,
+    "direct_public_GET_successes": 2
+  },
+  "scope": "Webopens includeFieldcorporateverification and2latercontextopens; redirecthopsunknown. Finds notclaimed asHTTPrequests. Localrendersnotnetwork.",
+  "result_scope": "Twoquotes andmanufactureridentitiesadmitted; unrelatedhitsnotinvestigated. SecondaryFSSmirrorpointer notverifieddiscountschedule.",
+  "local_processing_note": "Initial extraction attempted unavailablebs4 import and stoppedbeforeartifactcreation; rerun usedPythonstdlib regex/html for fixed observedtable layout."
+}

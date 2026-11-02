@@ -1,0 +1,3 @@
+11.0 | 11335-000001 | LIFEPAK FLEX Lithium-Ion Battery | 3 | $600.00 | $1,800.00
+12.0 | 11140-000102 | LIFEPAK FLEX Battery Charger | 2 | $1,800.00 | $3,600.00
+13.0 | 11140-000131 | AC Power Cord (North America, hospital grade) | 2 | $64.80 | $129.60

@@ -4,7 +4,7 @@ type: "finding"
 title: "Current USD 0.91/EA is verified in priced documents; historical like-for-like comparison remains unresolved"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

@@ -4,7 +4,7 @@ type: "congressional_statement"
 title: "The False Claims Act remains the government’s single greatest tool to fight waste."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

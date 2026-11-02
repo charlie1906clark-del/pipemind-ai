@@ -4,7 +4,7 @@ type: "acquisition_observation"
 title: "The public catalog archive is accessible; its member inventory and reader instructions were inspected"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

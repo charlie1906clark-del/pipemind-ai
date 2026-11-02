@@ -4,7 +4,7 @@ type: "finding"
 title: "A universal specific-intent requirement would improperly exclude potential civil FCA theories; a price gap alone still establishes none."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

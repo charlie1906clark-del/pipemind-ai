@@ -4,7 +4,7 @@ type: "congressional_statement"
 title: "Proposal for 30-day notifications of covered noncompetitive-contract price increases: 25% versus bid/prior year or 50% versus five-year comparison."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

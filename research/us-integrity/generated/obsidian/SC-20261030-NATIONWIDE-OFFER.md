@@ -4,7 +4,7 @@ type: "market_product_observation"
 title: "Nationwide advertises a 1,100-piece carton at $190.49"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

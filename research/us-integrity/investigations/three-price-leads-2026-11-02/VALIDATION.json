@@ -1,0 +1,159 @@
+{
+  "as_of": "2026-11-02",
+  "clean_export_tested_tree": "70207ac3319b9dc9e33cc23f2035ff076e923c1c",
+  "baseline_commit": "66e42c07a72eda7b5b8a1cca322540cff4411610",
+  "test_groups": [
+    {
+      "path": "research/us-integrity/collaboration",
+      "tests": 17,
+      "exit_code": 0
+    },
+    {
+      "path": "research/us-integrity/connectors",
+      "tests": 8,
+      "exit_code": 0
+    },
+    {
+      "path": "research/us-integrity/engine",
+      "tests": 35,
+      "exit_code": 0
+    },
+    {
+      "path": "research/us-integrity/investigations/bolt-spec-followup-2026-10-30",
+      "tests": 11,
+      "exit_code": 0
+    },
+    {
+      "path": "research/us-integrity/investigations/discovery-policy-2026-10-30/names",
+      "tests": 16,
+      "exit_code": 0
+    },
+    {
+      "path": "research/us-integrity/investigations/discovery-policy-2026-10-30/pricing",
+      "tests": 6,
+      "exit_code": 0
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/awards",
+      "tests": 7,
+      "exit_code": 0
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/identity",
+      "tests": 4,
+      "exit_code": 0
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/price-controls",
+      "tests": 12,
+      "exit_code": 0
+    },
+    {
+      "path": "research/us-integrity/investigations/dla-bolt-trace-2026-10-30/review",
+      "tests": 7,
+      "exit_code": 0
+    },
+    {
+      "path": "research/us-integrity/investigations/dme-catheter-2026-10-29/data-audit",
+      "tests": 6,
+      "exit_code": 0
+    },
+    {
+      "path": "research/us-integrity/investigations/federal-price-pilot-2026-10-30",
+      "tests": 11,
+      "exit_code": 0
+    },
+    {
+      "path": "research/us-integrity/price-agents/analysis",
+      "tests": 12,
+      "exit_code": 0
+    },
+    {
+      "path": "research/us-integrity/price-agents/review",
+      "tests": 9,
+      "exit_code": 0
+    },
+    {
+      "path": "research/us-integrity/price-agents/runtime",
+      "tests": 21,
+      "exit_code": 0
+    },
+    {
+      "path": "research/us-integrity/price-agents/tracing",
+      "tests": 16,
+      "exit_code": 0
+    },
+    {
+      "path": "research/us-integrity/tools",
+      "tests": 25,
+      "exit_code": 0
+    }
+  ],
+  "unit_tests_passed": 223,
+  "case_verifier": {
+    "status": "pass",
+    "scope": "Case-specific offline evidence and arithmetic checks, not proof of fraud or payment",
+    "checks": [
+      "Four producer manifests and all declared prior inputs match exact local bytes",
+      "Seven reused common-bolt rows match retained RFQ; products, totals and exclusions preserved",
+      "Two specialty award API projections independently agree; secondary price arithmetic remains unqualified",
+      "Medical target is retained refresh; two new API peers agree; no invented awarded units or price division",
+      "Three municipal quote pairs match independent transcription; six extensions, exact ratios, dates and full Fairview total reconcile"
+    ],
+    "counts": {
+      "producer_artifact_pins": 48,
+      "prior_input_pins": 27
+    },
+    "receipt_artifact_pins_verified": 91,
+    "same_sku_quotation_pairs": 3,
+    "fully_qualified_paid_price_comparators": 0
+  },
+  "municipal_verifier": {
+    "pairs": 3,
+    "unit_ratio": "7/6",
+    "line_multiplications_checked": 6,
+    "gap_days": 405,
+    "qualified_overpricing_comparators": 0
+  },
+  "public_validation": {
+    "edges": 3829,
+    "nodes": 1553,
+    "sources": 473
+  },
+  "deterministic_reassembly": true,
+  "formatted_graph_file_sha256": "9bb3910ca211f9ad74b593bb3b0bf8a4f83b07daf0db6598c16bcb9fb8a17d4d",
+  "previous_nodes_preserved": 1500,
+  "previous_semantic_edges_preserved": 3733,
+  "previous_extension_bytes_preserved": 5,
+  "vault_notes_including_navigation": 1554,
+  "wiki_links": "passed",
+  "graph_nodes": 1553,
+  "graph_edges": 3829,
+  "graph_sources": 473,
+  "canonical_graph_sha256": "bdc413010f31384ae0664df2ff903a615fe6da0180f9071a2384dc07001ed33e",
+  "extension_input_pins_verified": 93,
+  "extension_sha256": "10644a91afa43403a487c78a2b1dc161c71c413c74e1139b03657a7872751063",
+  "new_actual_money_measures": 0,
+  "same_sku_quote_pairs": 3,
+  "new_qualified_excessive_price_comparators": 0,
+  "new_fraud_established": false,
+  "new_cash_loss_estimate": null,
+  "validation_scope": "Clean staged public export, source pins, arithmetic, unchanged historical observations and graph rendering; not a forensic determination",
+  "independent_producer_review": {
+    "path": "review/review.json",
+    "sha256": "604449f9656d9d722113b4bfd1d2f5c935a9602ae7e64c0c89177132b7e9ee5e"
+  },
+  "independent_projection_review": {
+    "path": "review/graph-review.json",
+    "sha256": "3bb3abffc59ae367ffa0e764b93d5fbe36826c071410c49f0b31e8413e69946d"
+  },
+  "export_scope": "Code, selected public source evidence and generated graph were tested from the staged Git tree. Immutable historical Git objects remained readable. Ignored full current PDFs, raw HTML, operational databases and credentials were not copied. This final validation receipt and the current navigation validation paragraph were written after tests.",
+  "new_extension": {
+    "nodes": 53,
+    "explicit_edges": 47,
+    "source_edges_added_by_assembly": 49,
+    "sources": 25,
+    "retained_source_selections": 19
+  },
+  "authored_whitespace_check": "passed"
+}

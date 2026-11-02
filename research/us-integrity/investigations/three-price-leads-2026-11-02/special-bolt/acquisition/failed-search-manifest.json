@@ -1,0 +1,32 @@
+[
+  {
+    "id": "SPE4A623F244T",
+    "url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "method": "POST",
+    "observed_at": "2026-11-02T12:14:16.186743+00:00",
+    "timeout_seconds": 20,
+    "max_response_bytes": 4194304,
+    "success": false,
+    "wire_bytes_archived": false,
+    "request_path": "SPE4A623F244T.request.json",
+    "request_sha256": "56a8b3141874ff97785fbead94ab8ca005be11b502cfa9244d0ca7c07f4dc5a6",
+    "http_status": 503,
+    "error_type": "HTTPError",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "id": "SPE4A623F212Y",
+    "url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "method": "POST",
+    "observed_at": "2026-11-02T12:14:21.650892+00:00",
+    "timeout_seconds": 20,
+    "max_response_bytes": 4194304,
+    "success": false,
+    "wire_bytes_archived": false,
+    "request_path": "SPE4A623F212Y.request.json",
+    "request_sha256": "80ad9a9dbbbfddb45d3334245cbfdd9b009d65e0072bc5780ea0e0ad35ed578e",
+    "http_status": 503,
+    "error_type": "HTTPError",
+    "error": "HTTP Error 503: Service Unavailable"
+  }
+]

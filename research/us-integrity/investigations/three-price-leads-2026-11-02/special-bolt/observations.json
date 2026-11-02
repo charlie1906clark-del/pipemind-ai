@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-11-02",
+  "task": "nov2_special_bolt",
+  "base_commit": "66e42c07a72eda7b5b8a1cca322540cff4411610",
+  "prior_original_order": {
+    "piid": "SPE4A626PW775",
+    "nsn": "5306004457358",
+    "part": "39-8820-501",
+    "production_quantity": "2243",
+    "unit": "EA",
+    "unit_price_usd": "272.99",
+    "production_value_usd": "612316.57",
+    "first_article_test_usd": "3500.00",
+    "ordered_total_usd": "615816.57",
+    "basis": "Retained original July 2026 order; local source reuse, no fresh download",
+    "test_due": "2027-08-13",
+    "production_due": "2028-04-10",
+    "actual_payment_verified": false
+  },
+  "new_primary_awards": [
+    {
+      "piid": "SPETA618P1329",
+      "date_signed": "2018-07-12",
+      "primary_source_id": "N2SB-S-SPETA618P1329",
+      "awarding_office": "DLA OKLAHOMA CITY",
+      "recipient_name": "FREEDOM MILITARY SUPPLY AND SERVICE COMPANY",
+      "recipient_uei": "PXBXKS1W38L3",
+      "obligation_usd": "6422.0",
+      "total_outlay": null,
+      "secondary_quantity": "38",
+      "secondary_unit_price_usd": "169.00000",
+      "secondary_row_product_usd": "6422.00000",
+      "arithmetic_reconciles": true,
+      "nsn_verified_from_primary": false,
+      "quantity_verified_from_primary": false,
+      "unit_price_verified_from_primary": false,
+      "historical_line_terms_verified": false,
+      "qualified_benchmark": false,
+      "reported_offer_count": "1",
+      "offer_independence_verified": false
+    },
+    {
+      "piid": "SPETA618P0906",
+      "date_signed": "2018-04-11",
+      "primary_source_id": "N2SB-S-SPETA618P0906",
+      "awarding_office": "DLA OKLAHOMA CITY",
+      "recipient_name": "FREEDOM MILITARY SUPPLY AND SERVICE COMPANY",
+      "recipient_uei": "PXBXKS1W38L3",
+      "obligation_usd": "900.0",
+      "total_outlay": null,
+      "secondary_quantity": "3",
+      "secondary_unit_price_usd": "300.00000",
+      "secondary_row_product_usd": "900.00000",
+      "arithmetic_reconciles": true,
+      "nsn_verified_from_primary": false,
+      "quantity_verified_from_primary": false,
+      "unit_price_verified_from_primary": false,
+      "historical_line_terms_verified": false,
+      "qualified_benchmark": false,
+      "reported_offer_count": "1",
+      "offer_independence_verified": false
+    }
+  ],
+  "approved_manufacturer_list_reinspection": {
+    "source_id": "N2SB-S-PRIOR-ORDER",
+    "part": "39-8820-501",
+    "entries": [
+      {
+        "cage": "06950",
+        "source_name": "HOWMET GLOBAL FASTENING SYSTEMS INC"
+      },
+      {
+        "cage": "17446",
+        "source_name": "HUCK INTERNATIONAL, INC"
+      },
+      {
+        "cage": "27624",
+        "source_name": "SPS TECHNOLOGIES LLC"
+      },
+      {
+        "cage": "56878",
+        "source_name": "SPS TECHNOLOGIES, LLC"
+      },
+      {
+        "cage": "81205",
+        "source_name": "THE BOEING COMPANY"
+      },
+      {
+        "cage": "82918",
+        "source_name": "THE BOEING COMPANY"
+      },
+      {
+        "cage": "0E0Z8",
+        "source_name": "AEROSPACE MANUFACTURING CORPORATION"
+      },
+      {
+        "cage": "0HDW7",
+        "source_name": "HUCK INTERNATIONAL, INC."
+      }
+    ],
+    "intended_manufacturer_cage": "27624",
+    "dealer_cage": "745V4",
+    "supplier_relationship_scope": "Contract-designated dealer and intended source, not evidence of actual delivery, payment or eight bidders."
+  },
+  "comparison_disposition": "No newly qualified price comparator. Secondary 2018 price rows remain pointers despite exact aggregate obligation reconciliation.",
+  "buyer_chain": {
+    "current": "DLA Aviation -> Don Industrial Group LLC -> contractually intended SPS Technologies LLC CAGE27624",
+    "historical_primary": "DLA Oklahoma City -> Freedom Military Supply and Service Company UEI PXBXKS1W38L3",
+    "historical_upstream_supplier": null,
+    "cash_transfers_verified": false,
+    "beneficial_owner_established": false
+  },
+  "price_premium": null,
+  "supplier_margin": null,
+  "paid_loss": null,
+  "buyer_benefit": null,
+  "fraud_established": false,
+  "next_records": [
+    "Original 2018 SPETA618P1329 and SPETA618P0906 CLINs with NSN, condition, source and terms",
+    "Accessible exact-NSN historical RFQ with purchase-history rows and original award terms",
+    "Current SPE4A626Q0688 actual quotes and price-reasonableness record",
+    "Dealer supplier invoice, credits and accepted-delivery/payment records when available"
+  ]
+}

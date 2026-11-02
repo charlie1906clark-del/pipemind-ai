@@ -4,7 +4,7 @@ type: "coordination_assignment"
 title: "Prepared bounded Claude bid and role assignments"
 status: "planned"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

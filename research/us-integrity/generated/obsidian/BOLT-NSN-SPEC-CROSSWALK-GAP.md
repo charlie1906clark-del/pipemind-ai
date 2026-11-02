@@ -4,7 +4,7 @@ type: "research_question"
 title: "An exact primary NSN-to-commercial-specification bridge has not been acquired"
 status: "unknown"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

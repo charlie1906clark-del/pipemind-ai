@@ -4,7 +4,7 @@ type: "money_measure"
 title: "CMS reported revoking fifteen unnamed recently transferred suppliers and stopping over99% of their payments. — prevented_payments"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

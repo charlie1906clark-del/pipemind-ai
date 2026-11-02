@@ -4,7 +4,7 @@ type: "review_assessment"
 title: "Current original order establishes USD0.91 per EA"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

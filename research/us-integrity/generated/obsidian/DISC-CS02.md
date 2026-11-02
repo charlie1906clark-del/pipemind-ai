@@ -4,7 +4,7 @@ type: "congressional_statement"
 title: "Asked Attorney General Bondi to review pending qui tam dismissals."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

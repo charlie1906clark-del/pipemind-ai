@@ -4,7 +4,7 @@ type: "review_assessment"
 title: "Catalog differences cannot be converted into a kickback, recoverable loss or price-fairness finding under the present evidence."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

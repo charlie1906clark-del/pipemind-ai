@@ -4,7 +4,7 @@ type: "research_question"
 title: "Dated compliant seller offers for the actual order quantity and delivery terms, with accepted certificates, freight and pack units"
 status: "planned"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

@@ -4,7 +4,7 @@ type: "finding"
 title: "No same-UEI multiple-name variation was observed in the six profiles and 150 award records."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

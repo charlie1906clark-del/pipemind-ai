@@ -4,7 +4,7 @@ type: "research_question"
 title: "Receipts, acceptance, invoices, credits/returns and corresponding disbursement records"
 status: "planned"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

@@ -4,7 +4,7 @@ type: "policy_observation"
 title: "Portal is preferred; alternate-channel submissions may be rejected. Anonymous tips require counsel; confidentiality has exceptions."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

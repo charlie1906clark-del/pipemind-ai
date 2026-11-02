@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-10-30",
-  "edges": 3733,
-  "graph_sha256": "551504520976f5a85d236b55c8f4cb67145482085b76d02c2dd5f9d1a6cb0e13",
+  "as_of": "2026-11-02",
+  "edges": 3829,
+  "graph_sha256": "bdc413010f31384ae0664df2ff903a615fe6da0180f9071a2384dc07001ed33e",
   "hash_scope": "canonical supplied JSON, not downloaded source content",
-  "nodes": 1500,
-  "obsidian_notes": 1500,
+  "nodes": 1553,
+  "obsidian_notes": 1553,
   "public_export": true,
-  "sources": 448,
+  "sources": 473,
   "tasks_imported": 24,
   "version": "1.0"
 }

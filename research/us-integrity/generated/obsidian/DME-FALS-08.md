@@ -4,7 +4,7 @@ type: "finding"
 title: "Gold Rush allegations cover $941 million received from Medicare and secondary payers."
 status: "allegation"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

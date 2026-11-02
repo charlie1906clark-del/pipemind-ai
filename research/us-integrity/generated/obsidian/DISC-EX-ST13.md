@@ -4,7 +4,7 @@ type: "policy_observation"
 title: "Eligibility requires voluntary, truthful, complete written original information, cooperation and criminal charges."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

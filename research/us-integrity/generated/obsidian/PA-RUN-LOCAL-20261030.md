@@ -4,7 +4,7 @@ type: "local_runtime_observation"
 title: "Local ledger: 4 accepted packets, 5 blocked tasks, 11 queued"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

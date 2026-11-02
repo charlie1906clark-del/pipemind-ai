@@ -4,7 +4,7 @@ type: "review_assessment"
 title: "The offline calculator reproduces the declared arithmetic and blocks the actual DLA comparison; its flags cannot authenticate the evidence."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 

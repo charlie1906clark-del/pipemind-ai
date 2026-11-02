@@ -4,7 +4,7 @@ type: "research_collection"
 title: "Single-NSN DLA bolt award and supplier trace — 2026-10-30"
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 
@@ -248,3 +248,4 @@ This note records supplied sources; it does not independently establish fraud.
 ## Backlinks
 
 - [[SC-20261030-CASE]]: follows_existing_case — documented_fact (SC-20261030-E-bf049520b10939dbea9f)
+- [[TL-20261102-COMMON]]: reuses_prior_history — documented_fact (TL-20261102-E-6130fe85b4b2a3fe5765)

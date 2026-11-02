@@ -4,7 +4,7 @@ type: "attributed_statement"
 title: "Asserted that over 99% of fraud being found falls outside the False Claims Act."
 status: "documented_fact"
 visibility: public
-as_of: "2026-10-30"
+as_of: "2026-11-02"
 ---
 <!-- generated-by: us-integrity-engine-v1 -->
 
