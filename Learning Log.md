@@ -52,3 +52,22 @@ Open for 2026-10-16:
 - Typefully key still missing. Do not grade posts until `analytics:posts:list` can run.
 - Record whether V1–V3 were armed, and whether any specialist reply arrived.
 - Re-read the home-mixer header. If it is still 5 Oct, flag the snapshot stale rather than copying blog weights.
+
+## 2026-11-27 — W48 Friday analytics
+
+Context: 7-day review. Typefully still has no API key, so `analytics:posts:list` with metrics did not run and the scheduled queue was not readable. PostHog `x_organic` is not connected. X search for 20–27 Nov returned no PipeMind posts. No engagement numbers were filled in. Ranker header now `last sync 2026-11-24T16:00:39Z`. Core weights unchanged.
+
+Grades: carried themes all F / untested (not shipped). H1–H9 all untested. Nothing marked A. Kill rule did not fire because the sample is zero posts. FULL KILL blocked on auth.
+
+Decision applied:
+
+- Wrote `research/weekly/2026-W48-analytics.md` and `reviews/x/2026-W48 Review.md`.
+- FULL KILL not executed. Losing themes listed for deletion on the next authenticated pass.
+- Next week only: three unscheduled variants (H1 number, H2 correction, H3 build log) for 1–3 Dec. No W50 pack. No IG/TikTok. Friday 4 Dec stays empty unless one variant earns a specialist reply.
+- Stage assumption unchanged: early / specialist. Do not treat silence as product-market rejection.
+
+Open for 2026-12-04:
+
+- Connect Typefully and rerun `analytics:posts:list` with metrics before grading anything A.
+- Delete scheduled drafts matching losing themes.
+- If PostHog `x_organic` appears, log sessions beside profile visits. Do not substitute it for replies.
